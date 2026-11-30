@@ -2075,5 +2075,25 @@
     "basedInEstonia": true,
     "addedAt": "2026-11-23",
     "addedBy": "discovery"
+  },
+  {
+    "name": "Topia",
+    "careersUrl": "https://topia.com/careers",
+    "careersLinkOnly": true,
+    "inEstonia": true,
+    "description": "Workplace platform for hybrid teams, with a Tallinn office.",
+    "basedInEstonia": true,
+    "addedAt": "2026-11-30",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "Producement",
+    "careersUrl": "https://producement.com/careers",
+    "careersLinkOnly": true,
+    "inEstonia": true,
+    "description": "Procurement software company with a Tallinn team.",
+    "basedInEstonia": true,
+    "addedAt": "2026-11-30",
+    "addedBy": "discovery"
   }
 ]

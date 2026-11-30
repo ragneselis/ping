@@ -142,6 +142,62 @@
           "reason": "gambling, betting or iGaming: Ping does not list them"
         }
       ]
+    },
+    {
+      "at": "2026-11-30T12:57:52.052Z",
+      "model": "claude-haiku-5-5",
+      "searches": 2,
+      "usage": {
+        "input": 24342,
+        "output": 3610,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "costUsd": 0.0242,
+      "added": [
+        {
+          "name": "Topia",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://topia.com/careers",
+          "reason": "no supported job system found on the careers page"
+        },
+        {
+          "name": "Producement",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://producement.com/careers",
+          "reason": "no supported job system found on the careers page"
+        }
+      ],
+      "skipped": [
+        {
+          "name": "MindPal",
+          "reason": "careers page could not be loaded (HTTP 404 for https://mindpal.io/careers)"
+        },
+        {
+          "name": "Sensorfact",
+          "reason": "careers page could not be loaded (HTTP 403 for https://sensorfact.com/careers)"
+        },
+        {
+          "name": "RallyFeed (Yelve Holdings)",
+          "reason": "careers page could not be loaded (HTTP 404 for https://rallyfeed.com/careers)"
+        },
+        {
+          "name": "RnD Labz",
+          "reason": "careers page could not be loaded (HTTP 521 for https://rndlabz.com/careers)"
+        },
+        {
+          "name": "INFUSEmedia",
+          "reason": "careers page could not be loaded (HTTP 403 for https://infusemedia.com/careers)"
+        },
+        {
+          "name": "Breakwater Technology",
+          "reason": "careers page could not be loaded (HTTP 404 for https://breakwater.tech/careers)"
+        }
+      ]
     }
   ]
 }
