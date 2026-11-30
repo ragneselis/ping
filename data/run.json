@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-11-28T12:28:37.353Z",
+  "lastRun": "2026-11-30T05:36:49.853Z",
   "lastStatus": "success",
-  "trigger": "schedule",
-  "nextRun": "2026-11-29T03:47:00.000Z",
-  "schedule": "daily, cron \"47 3 * * *\" (UTC), with backups",
+  "trigger": "vercel-cron",
+  "nextRun": "2026-12-03T03:47:00.000Z",
+  "schedule": "Monday and Thursday, cron \"47 3 * * 1,4\" (UTC), with backups",
   "failedSources": [
     "Telia board"
   ],
@@ -37,6 +37,11 @@
       "at": "2026-11-28T12:28:37.353Z",
       "startedAt": "2026-11-28T12:24:17Z",
       "trigger": "schedule"
+    },
+    {
+      "at": "2026-11-30T05:36:49.853Z",
+      "startedAt": "2026-11-30T05:31:49Z",
+      "trigger": "vercel-cron"
     }
   ]
 }

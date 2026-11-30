@@ -32383,6 +32383,966 @@
     "cacheRead": 1906,
     "cacheWrite": 0
    }
+  },
+  "himalayas:https://himalayas.app/companies/clearer-io/jobs/ux-ui-designer-i": {
+   "id": "himalayas:https://himalayas.app/companies/clearer-io/jobs/ux-ui-designer-i",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Owns end-to-end product UX/UI for eCommerce SaaS apps, including design systems and AI features",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:25.165Z",
+   "usage": {
+    "input": 3140,
+    "output": 68,
+    "cacheRead": 0,
+    "cacheWrite": 1906
+   }
+  },
+  "arbeitnow:senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879": {
+   "id": "arbeitnow:senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Research engineering on event-based visual-inertial state estimation algorithms for aerial robotics; not design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:26.204Z",
+   "usage": {
+    "input": 792,
+    "output": 64,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:animator-gameplay-motion-matching-oberhaching-181145": {
+   "id": "arbeitnow:animator-gameplay-motion-matching-oberhaching-181145",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Animating characters and zombies with motion matching for a survival game",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:26.230Z",
+   "usage": {
+    "input": 2319,
+    "output": 51,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:piping-and-layout-design-engineer-berlin-250015": {
+   "id": "arbeitnow:piping-and-layout-design-engineer-berlin-250015",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Piping layout, pipe stress and CAD engineering for hydrogen electrolyser plants; engineering, not design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:26.311Z",
+   "usage": {
+    "input": 3628,
+    "output": 70,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/navigator-hr/jobs/senior-motion-graphics-designer": {
+   "id": "himalayas:https://himalayas.app/companies/navigator-hr/jobs/senior-motion-graphics-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing SaaS explainer videos and UI animation for product demos",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:26.364Z",
+   "usage": {
+    "input": 503,
+    "output": 58,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-technical-animator-unannounced-project-london-60193": {
+   "id": "arbeitnow:senior-technical-animator-unannounced-project-london-60193",
+   "isDesignRole": true,
+   "primary": "game",
+   "secondary": null,
+   "reason": "Building and maintaining character rigging and animation pipeline for mobile game characters",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:26.972Z",
+   "usage": {
+    "input": 2321,
+    "output": 56,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:creative-strategist-direct-response-nidderau-91231": {
+   "id": "arbeitnow:creative-strategist-direct-response-nidderau-91231",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Direct-response ad angles, hooks, copy and A/B testing for supplement marketing",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.103Z",
+   "usage": {
+    "input": 1535,
+    "output": 284,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/inv/jobs/visual-digital-arts-specialist-ai-trainer": {
+   "id": "himalayas:https://himalayas.app/companies/inv/jobs/visual-digital-arts-specialist-ai-trainer",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "AI training gig rating model outputs on art topics; not hands-on design work",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.126Z",
+   "usage": {
+    "input": 776,
+    "output": 54,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-electrical-design-engineer-berlin-122012": {
+   "id": "arbeitnow:senior-electrical-design-engineer-berlin-122012",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Electrical control cabinet and wiring design for hydrogen electrolysers; electrical engineering, not design practice",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.159Z",
+   "usage": {
+    "input": 2113,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:ux-ui-product-designer-munich-85504": {
+   "id": "arbeitnow:ux-ui-product-designer-munich-85504",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Leads UX/UI design of client digital products across lifecycle, research and prototyping",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.223Z",
+   "usage": {
+    "input": 1568,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/ge-vernova/jobs/senior-electrical-substation-design-project-engineering-manager-3": {
+   "id": "himalayas:https://himalayas.app/companies/ge-vernova/jobs/senior-electrical-substation-design-project-engineering-manager-3",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leads HV substation electrical engineering design and project delivery for utilities; engineering, not design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.462Z",
+   "usage": {
+    "input": 2521,
+    "output": 174,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:product-designer-ux-ui-digitale-gesundheitsplattform-munich-172493": {
+   "id": "arbeitnow:product-designer-ux-ui-digitale-gesundheitsplattform-munich-172493",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing screens, flows and design system for a digital health app and platform",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.484Z",
+   "usage": {
+    "input": 1100,
+    "output": 53,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:erfahrene-nageldesignerin-100-only-german-speaking-a2-zurich-247416": {
+   "id": "arbeitnow:erfahrene-nageldesignerin-100-only-german-speaking-a2-zurich-247416",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Nail technician performing gel nail modelling and manicures at a salon; beauty service work",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:27.690Z",
+   "usage": {
+    "input": 1103,
+    "output": 121,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:ai-agent-builder-intern-student-project-3-6-months-london-91002": {
+   "id": "arbeitnow:ai-agent-builder-intern-student-project-3-6-months-london-91002",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Building internal AI agents and automations for business workflows, not designing experiences",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:28.043Z",
+   "usage": {
+    "input": 1537,
+    "output": 55,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:environmental-graphic-designer-senior-london-370463": {
+   "id": "arbeitnow:environmental-graphic-designer-senior-london-370463",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": "other",
+   "reason": "Designing environmental graphics and art activating physical spaces for brands and institutions",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:28.172Z",
+   "usage": {
+    "input": 1509,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-design-researcher-user-science-london-233194": {
+   "id": "arbeitnow:senior-design-researcher-user-science-london-233194",
+   "isDesignRole": true,
+   "primary": "research-service",
+   "secondary": null,
+   "reason": "Conducting user research and sharing findings for open source Ubuntu product teams; research-led",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:28.263Z",
+   "usage": {
+    "input": 1868,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/ci-t/jobs/job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres": {
+   "id": "himalayas:https://himalayas.app/companies/ci-t/jobs/job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designs mobile UX/UI journeys and interfaces for connected vehicle services end-to-end",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:28.403Z",
+   "usage": {
+    "input": 1665,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:product-designer-london-5182": {
+   "id": "arbeitnow:product-designer-london-5182",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing end-to-end UX for B2B SaaS revenue platform, shipping product features",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:28.822Z",
+   "usage": {
+    "input": 1584,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-product-designer-munich-349358": {
+   "id": "arbeitnow:senior-product-designer-munich-349358",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing client portal and AI review interfaces for a digital tax firm; product design of software.",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:28.911Z",
+   "usage": {
+    "input": 2216,
+    "output": 59,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/devsu/jobs/ux-designer-sector-financiero-bancario": {
+   "id": "himalayas:https://himalayas.app/companies/devsu/jobs/ux-designer-sector-financiero-bancario",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing digital banking UX: research, information architecture, Figma prototypes, usability testing for financial products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:29.042Z",
+   "usage": {
+    "input": 1471,
+    "output": 64,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/blue-state/jobs/contract-ux-designer-evergreen": {
+   "id": "himalayas:https://himalayas.app/companies/blue-state/jobs/contract-ux-designer-evergreen",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing websites for mission-driven clients: UX strategy, research, wireframes, prototypes",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:29.127Z",
+   "usage": {
+    "input": 1359,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/concentrix/jobs/senior-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/concentrix/jobs/senior-graphic-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Visual brand design, marketing campaigns and social assets for a corporate brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:29.188Z",
+   "usage": {
+    "input": 1840,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:photonic-design-engineer-aachen-478578": {
+   "id": "arbeitnow:photonic-design-engineer-aachen-478578",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Designing photonic chip devices and components for manufacturing; electrical/photonic engineering, not product or UX design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:29.388Z",
+   "usage": {
+    "input": 1402,
+    "output": 67,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/natural-cycles/jobs/senior-art-director": {
+   "id": "himalayas:https://himalayas.app/companies/natural-cycles/jobs/senior-art-director",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Art directs brand and campaign visuals across film, packaging and launches for a health brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:29.468Z",
+   "usage": {
+    "input": 2187,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-design-manager-infrastructure-london-419194": {
+   "id": "arbeitnow:senior-design-manager-infrastructure-london-419194",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Leads design team shaping UX for cloud infrastructure and developer tools",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:29.839Z",
+   "usage": {
+    "input": 1719,
+    "output": 344,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "remoteok:1138334": {
+   "id": "remoteok:1138334",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Hands-on mobile and web product design for a travel platform's MVP launch",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.112Z",
+   "usage": {
+    "input": 2180,
+    "output": 57,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110": {
+   "id": "arbeitnow:senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Senior frontend engineering building accessible React web components for a design system; engineering-focused, not design.",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.198Z",
+   "usage": {
+    "input": 1622,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-product-designer-london-168928": {
+   "id": "arbeitnow:senior-product-designer-london-168928",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": "ai-behaviour",
+   "reason": "Designing human-agent decision surfaces and interaction patterns for expert AI software, prototyping in code",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.203Z",
+   "usage": {
+    "input": 2071,
+    "output": 72,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:creative-content-asthetik-longevity-pflichtpraktikum-berlin-266836": {
+   "id": "arbeitnow:creative-content-asthetik-longevity-pflichtpraktikum-berlin-266836",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Social media content creation and video production for a beauty clinic brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.318Z",
+   "usage": {
+    "input": 2907,
+    "output": 50,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:head-of-brand-marketing-manchester-278571": {
+   "id": "arbeitnow:head-of-brand-marketing-manchester-278571",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Brand marketing leadership: strategy, campaigns and performance for B2B SaaS; design is briefed, not done",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.356Z",
+   "usage": {
+    "input": 2647,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:praktikantin-brand-product-marketing-berlin-160456": {
+   "id": "arbeitnow:praktikantin-brand-product-marketing-berlin-160456",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Marketing internship: writing content, social media, messaging, and events; not hands-on design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.372Z",
+   "usage": {
+    "input": 1969,
+    "output": 58,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/quickbase-inc/jobs/lead-product-designer": {
+   "id": "himalayas:https://himalayas.app/companies/quickbase-inc/jobs/lead-product-designer",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": "design-engineer",
+   "reason": "Owning product design vision and shipping coded prototypes for an AI app builder",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.557Z",
+   "usage": {
+    "input": 2210,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/marshalls-plc/jobs/civil-engineering-design-manager": {
+   "id": "himalayas:https://himalayas.app/companies/marshalls-plc/jobs/civil-engineering-design-manager",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Civil engineering design of precast concrete solutions and transformation work; engineering, not design practice",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:30.940Z",
+   "usage": {
+    "input": 1734,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/companion-group-ltd/jobs/lead-audio-designer": {
+   "id": "himalayas:https://himalayas.app/companies/companion-group-ltd/jobs/lead-audio-designer",
+   "isDesignRole": true,
+   "primary": "game",
+   "secondary": null,
+   "reason": "Directing and implementing game audio for multiplayer titles, clients' games",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:31.392Z",
+   "usage": {
+    "input": 810,
+    "output": 54,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/emcd/jobs/design-lead": {
+   "id": "himalayas:https://himalayas.app/companies/emcd/jobs/design-lead",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Leads hands-on product UX/UI design for web and mobile crypto mining products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:31.403Z",
+   "usage": {
+    "input": 901,
+    "output": 59,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/just-hiring/jobs/grafikdesigner-creative-designer-e-commerce-m-w-d-100-remote": {
+   "id": "himalayas:https://himalayas.app/companies/just-hiring/jobs/grafikdesigner-creative-designer-e-commerce-m-w-d-100-remote",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Static and video ads, social graphics and shop banners for a fitness brand's e-commerce; visual craft",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:31.582Z",
+   "usage": {
+    "input": 1223,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:strategy-director-creative-strategy-financial-services-london-302482": {
+   "id": "arbeitnow:strategy-director-creative-strategy-financial-services-london-302482",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Creative strategy briefs and insight for bank brand campaigns; strategy role, not hands-on design.",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:31.594Z",
+   "usage": {
+    "input": 2189,
+    "output": 65,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/hadley-designs/jobs/junior-product-illustrator-3546084088": {
+   "id": "himalayas:https://himalayas.app/companies/hadley-designs/jobs/junior-product-illustrator-3546084088",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Illustrating original kid-friendly artwork, patterns and product art for a children's brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.026Z",
+   "usage": {
+    "input": 2435,
+    "output": 193,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/hargrovefirm/jobs/designer-sr": {
+   "id": "himalayas:https://himalayas.app/companies/hargrovefirm/jobs/designer-sr",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Electrical and instrumentation drafting and design for power plant drawings; not creative design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.095Z",
+   "usage": {
+    "input": 1388,
+    "output": 58,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/3500-square/jobs/ux-analyst-architect-levels-i-iv": {
+   "id": "himalayas:https://himalayas.app/companies/3500-square/jobs/ux-analyst-architect-levels-i-iv",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "User research, wireframing and prototyping of enterprise digital interfaces; UX analyst for government systems",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.190Z",
+   "usage": {
+    "input": 2135,
+    "output": 64,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/dcx-ph/jobs/home-based-graphic-designer-4747165099": {
+   "id": "himalayas:https://himalayas.app/companies/dcx-ph/jobs/home-based-graphic-designer-4747165099",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Creates store banners, product mockups, promotional graphics and branded collateral for eCommerce clients",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.215Z",
+   "usage": {
+    "input": 2006,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/servicetitan/jobs/ux-writer-3721756059": {
+   "id": "himalayas:https://himalayas.app/companies/servicetitan/jobs/ux-writer-3721756059",
+   "isDesignRole": true,
+   "primary": "research-service",
+   "secondary": null,
+   "reason": "Writing in-app UI copy, error messages and product tours for a SaaS product",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.581Z",
+   "usage": {
+    "input": 1411,
+    "output": 58,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/olsson-com/jobs/lead-project-manager-engineering-design-data-center": {
+   "id": "himalayas:https://himalayas.app/companies/olsson-com/jobs/lead-project-manager-engineering-design-data-center",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leads project management of engineering and architecture design packages for data centers; not hands-on design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.677Z",
+   "usage": {
+    "input": 1945,
+    "output": 59,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/4ds-corp/jobs/graphic-designer-remote": {
+   "id": "himalayas:https://himalayas.app/companies/4ds-corp/jobs/graphic-designer-remote",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Graphic design for e-commerce product images, posters, illustrations and vector art; brand-visual work.",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:32.892Z",
+   "usage": {
+    "input": 1014,
+    "output": 68,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/creative-art-director-2047807690": {
+   "id": "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/creative-art-director-2047807690",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Leads creative vision, concepts and visual direction for brand campaigns and marketing content",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.119Z",
+   "usage": {
+    "input": 746,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/visual-merchandisers-store-designers-4043233436": {
+   "id": "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/visual-merchandisers-store-designers-4043233436",
+   "isDesignRole": true,
+   "primary": "other",
+   "secondary": null,
+   "reason": "Designing retail store environments, fixtures and displays, plus CAD and merchandising execution, for enterprise brands",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.139Z",
+   "usage": {
+    "input": 884,
+    "output": 68,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/amo/jobs/trainee-ai-generation-designer": {
+   "id": "himalayas:https://himalayas.app/companies/amo/jobs/trainee-ai-generation-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Generating ad creatives and banners with AI tools for a publisher's marketing; brand/ad visual work",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.167Z",
+   "usage": {
+    "input": 1279,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-creative-social-london-440012": {
+   "id": "arbeitnow:senior-creative-social-london-440012",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Advertising concept ideation and social marketing content for client brands",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.381Z",
+   "usage": {
+    "input": 2668,
+    "output": 545,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/packaging-designers-3311316407": {
+   "id": "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/packaging-designers-3311316407",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing packaging, dielines and artwork for beauty brands, production-ready files",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.426Z",
+   "usage": {
+    "input": 616,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/curriculum-design-and-development-lead": {
+   "id": "himalayas:https://himalayas.app/companies/trilogy-federal/jobs/curriculum-design-and-development-lead",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leading instructional design and curriculum development for government training programs; not visual or product design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.749Z",
+   "usage": {
+    "input": 2245,
+    "output": 56,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/relex-solutions/jobs/lead-senior-product-designer-production": {
+   "id": "himalayas:https://himalayas.app/companies/relex-solutions/jobs/lead-senior-product-designer-production",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Owning UX of complex planning software for production planners and schedulers; digital product design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.804Z",
+   "usage": {
+    "input": 2047,
+    "output": 56,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/enercon-services-inc/jobs/3d-electrical-designer": {
+   "id": "himalayas:https://himalayas.app/companies/enercon-services-inc/jobs/3d-electrical-designer",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Electrical engineering drafting and Revit 3D modelling of data center drawings; engineering documentation, not design-led work",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:33.962Z",
+   "usage": {
+    "input": 1655,
+    "output": 71,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/careerswift/jobs/graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/careerswift/jobs/graphic-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Creating marketing graphics, social assets and brand visuals for campaigns and products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.180Z",
+   "usage": {
+    "input": 1010,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sagan-recruitment/jobs/product-ui-ux-designer-hr31536dp": {
+   "id": "himalayas:https://himalayas.app/companies/sagan-recruitment/jobs/product-ui-ux-designer-hr31536dp",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing UI and UX for AI-powered web and SaaS products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.229Z",
+   "usage": {
+    "input": 1196,
+    "output": 52,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/bjak/jobs/senior-graphic-designer-1002337231": {
+   "id": "himalayas:https://himalayas.app/companies/bjak/jobs/senior-graphic-designer-1002337231",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Creates marketing campaign visuals, social ads and motion content for brand promotion",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.261Z",
+   "usage": {
+    "input": 1447,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/codekeeper/jobs/product-designer-figma": {
+   "id": "himalayas:https://himalayas.app/companies/codekeeper/jobs/product-designer-figma",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing digital product UI, user journeys and prototypes for a software escrow app",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.267Z",
+   "usage": {
+    "input": 1026,
+    "output": 56,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/monhna/jobs/graphic-designer-remotely": {
+   "id": "himalayas:https://himalayas.app/companies/monhna/jobs/graphic-designer-remotely",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Creating social media graphics and static/motion posts for a marketing agency's brands",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.792Z",
+   "usage": {
+    "input": 1278,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/microsourcing/jobs/mid-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/microsourcing/jobs/mid-graphic-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Production layout of catalogs, email and web assets, and in-store tickets for a retail studio",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.869Z",
+   "usage": {
+    "input": 1505,
+    "output": 66,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/flexstaf-it/jobs/rq11395-ux-designer-intermediate": {
+   "id": "himalayas:https://himalayas.app/companies/flexstaf-it/jobs/rq11395-ux-designer-intermediate",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designs digital UX and mobile interfaces, plus user research, for client products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:34.958Z",
+   "usage": {
+    "input": 1187,
+    "output": 55,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/talentcross/jobs/production-designer": {
+   "id": "himalayas:https://himalayas.app/companies/talentcross/jobs/production-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Preparing print-ready packaging, catalog and display files, adapting layouts for print",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-11-30T05:36:36.127Z",
+   "usage": {
+    "input": 1448,
+    "output": 352,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
   }
  },
  "runs": [
@@ -32594,6 +33554,20 @@
     "cacheWrite": 1906
    },
    "costUsd": 0.0128,
+   "note": "classification v4"
+  },
+  {
+   "at": "2026-11-30T05:36:36.127Z",
+   "model": "claude-haiku-5-5",
+   "postings": 60,
+   "failed": 0,
+   "usage": {
+    "input": 100810,
+    "output": 5263,
+    "cacheRead": 112454,
+    "cacheWrite": 1906
+   },
+   "costUsd": 0.0141,
    "note": "classification v4"
   }
  ]
