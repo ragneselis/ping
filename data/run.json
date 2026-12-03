@@ -1,12 +1,10 @@
 {
-  "lastRun": "2026-12-03T17:13:47.883Z",
+  "lastRun": "2026-12-03T18:30:15.062Z",
   "lastStatus": "success",
   "trigger": "manual",
   "nextRun": "2026-12-07T03:47:00.000Z",
   "schedule": "Monday and Thursday, cron \"47 3 * * 1,4\" (UTC), with backups",
-  "failedSources": [
-    "Telia board"
-  ],
+  "failedSources": [],
   "history": [
     {
       "at": "2026-11-23T05:58:28.051Z",
@@ -51,6 +49,11 @@
     {
       "at": "2026-12-03T17:13:47.883Z",
       "startedAt": "2026-12-03T17:08:34Z",
+      "trigger": "manual"
+    },
+    {
+      "at": "2026-12-03T18:30:15.062Z",
+      "startedAt": "2026-12-03T18:28:21Z",
       "trigger": "manual"
     }
   ]

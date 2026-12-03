@@ -35631,6 +35631,54 @@
     "cacheRead": 0,
     "cacheWrite": 1906
    }
+  },
+  "arbeitnow:freelancer-organic-social-media-content-creative-stuttgart-25876": {
+   "id": "arbeitnow:freelancer-organic-social-media-content-creative-stuttgart-25876",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Creating and producing organic social media content for a finance client; marketing content, not product or brand identity design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-03T18:30:08.565Z",
+   "usage": {
+    "input": 1021,
+    "output": 61,
+    "cacheRead": 0,
+    "cacheWrite": 1906
+   }
+  },
+  "arbeitnow:remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-france-451332": {
+   "id": "arbeitnow:remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-france-451332",
+   "isDesignRole": true,
+   "primary": "game",
+   "secondary": null,
+   "reason": "Concept art for stylised game environments, props and vehicles in a racing game",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-03T18:30:09.365Z",
+   "usage": {
+    "input": 1109,
+    "output": 54,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:working-student-content-creation-design-hamburg-324382": {
+   "id": "arbeitnow:working-student-content-creation-design-hamburg-324382",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Visual graphics, presentations and brand templates for quantum computing marketing, plus content writing",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-03T18:30:11.260Z",
+   "usage": {
+    "input": 1065,
+    "output": 416,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
   }
  },
  "runs": [
@@ -35884,6 +35932,20 @@
     "cacheWrite": 1906
    },
    "costUsd": 0.0006,
+   "note": "classification v4"
+  },
+  {
+   "at": "2026-12-03T18:30:11.260Z",
+   "model": "claude-haiku-5-5",
+   "postings": 3,
+   "failed": 0,
+   "usage": {
+    "input": 3195,
+    "output": 531,
+    "cacheRead": 3812,
+    "cacheWrite": 1906
+   },
+   "costUsd": 0.0009,
    "note": "classification v4"
   }
  ]

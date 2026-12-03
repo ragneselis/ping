@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-03T17:13:44.569Z",
-  "totalInScope": 1709,
+  "fetchedAt": "2026-12-03T18:30:05.994Z",
+  "totalInScope": 1705,
   "duplicatesRemoved": 199,
-  "unique": 1510,
+  "unique": 1506,
   "sources": [
     {
       "source": "Remote OK",
@@ -42,8 +42,8 @@
       "sourceType": "board",
       "ok": true,
       "fetched": 2400,
-      "candidates": 86,
-      "inScope": 67,
+      "candidates": 84,
+      "inScope": 64,
       "notes": "first 8 pages of the general feed (no server-side search)"
     },
     {
@@ -59,10 +59,10 @@
       "source": "Greenhouse",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 3893,
+      "fetched": 3892,
       "candidates": 272,
       "inScope": 151,
-      "notes": "all open roles per company: Figma 135, Airbnb 190, Stripe 758, Discord 31, Dropbox 70, Pinterest 153, GitLab 237, Duolingo 56, Asana 107, Miro 14, Wise 19, Veriff 9, Intercom 129, Monzo 65, N26 27, Typeform 6, Vercel 83, Oura 96, Smartly.io 69, RELEX 29, Housemarque 4, Mentimeter 17, Cognite 53, Wolt 202, Testlio 20, Nortal 24, Bondora 0, Inbank 13, Wrike 58, LHV UK 6, Supermetrics 9, Remedy 12, Solita 59, Truecaller 33, Trustpilot 45, Boku 12, Whalar 12, Yousician 0, Cambridge Consultants 85, On 119, Map Project Office 4, Landor 59, Interbrand 15, IDEO 9, AKQA 44, DEPT 205, Helsing 173, Canonical 318"
+      "notes": "all open roles per company: Figma 134, Airbnb 190, Stripe 758, Discord 31, Dropbox 70, Pinterest 152, GitLab 237, Duolingo 56, Asana 107, Miro 14, Wise 19, Veriff 9, Intercom 129, Monzo 66, N26 27, Typeform 6, Vercel 82, Oura 96, Smartly.io 69, RELEX 29, Housemarque 4, Mentimeter 17, Cognite 53, Wolt 202, Testlio 20, Nortal 24, Bondora 0, Inbank 13, Wrike 59, LHV UK 6, Supermetrics 9, Remedy 12, Solita 59, Truecaller 33, Trustpilot 45, Boku 12, Whalar 12, Yousician 0, Cambridge Consultants 85, On 119, Map Project Office 4, Landor 59, Interbrand 15, IDEO 9, AKQA 44, DEPT 205, Helsing 173, Canonical 318"
     },
     {
       "source": "Lever",
@@ -77,10 +77,10 @@
       "source": "Ashby",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 1481,
+      "fetched": 1482,
       "candidates": 75,
       "inScope": 56,
-      "notes": "all open roles per company: Notion 176, Linear 31, Ramp 173, ElevenLabs 99, Supabase 83, Glia 26, Webflow 30, Restream 9, Supercell 27, Lovable 76, Legora 332, Hostinger 41, Surfshark 35, Zego 10, Katana 1, Gelato 3, Creem 2, Reaktor 12, Hoxhunt 15, Epidemic Sound 31, Trustly 44, Pleo 20, Too Good To Go 56, Corti 6, Eneba 27, Vesoma 22, Sereact 45, Tonies 17, Moss 32"
+      "notes": "all open roles per company: Notion 176, Linear 31, Ramp 173, ElevenLabs 99, Supabase 83, Glia 26, Webflow 31, Restream 9, Supercell 27, Lovable 76, Legora 332, Hostinger 41, Surfshark 35, Zego 10, Katana 1, Gelato 3, Creem 2, Reaktor 12, Hoxhunt 15, Epidemic Sound 31, Trustly 44, Pleo 20, Too Good To Go 56, Corti 6, Eneba 27, Vesoma 22, Sereact 45, Tonies 17, Moss 32"
     },
     {
       "source": "Teamtailor",
@@ -128,15 +128,6 @@
       "notes": "all open roles per company: Salv 1, Aivan 3, TwentyFour Industries 14, Phoenix Design 13, Fairphone 9, Cell Labs 1, eAgronom 1"
     },
     {
-      "source": "Workday",
-      "sourceType": "ats",
-      "ok": true,
-      "fetched": 0,
-      "candidates": 0,
-      "inScope": 0,
-      "notes": "all open roles per company: Telia FAILED"
-    },
-    {
       "source": "Teamdash",
       "sourceType": "ats",
       "ok": true,
@@ -149,18 +140,11 @@
       "source": "Own careers site",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 185,
+      "fetched": 183,
       "candidates": 3,
       "inScope": 3,
-      "notes": "all open roles per company: Bolt 185"
+      "notes": "all open roles per company: Bolt 183"
     }
   ],
-  "failedCompanies": [
-    {
-      "name": "Telia",
-      "ats": "workday",
-      "error": "HTTP 429 for https://teliacompany.wd3.myworkdayjobs.com/wday/cxs/teliacompany/Telia_careers/jobs",
-      "kept": 1
-    }
-  ]
+  "failedCompanies": []
 }

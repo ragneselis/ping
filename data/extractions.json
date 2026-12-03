@@ -87624,6 +87624,93 @@
     "cacheRead": 1179,
     "cacheWrite": 0
    }
+  },
+  "arbeitnow:remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-france-451332": {
+   "id": "arbeitnow:remote-senior-environment-concept-artist-6-month-freelance-ftc-lively-france-451332",
+   "skills": [
+    "Environment concept art",
+    "Concept art",
+    "Production art",
+    "Stylised world art",
+    "Composition",
+    "Perspective",
+    "Light and colour",
+    "Form language",
+    "Drawing",
+    "Design",
+    "Presenting ideas",
+    "Time management",
+    "Problem solving",
+    "Communication"
+   ],
+   "tools": [
+    "Photoshop",
+    "Maya",
+    "3ds Max",
+    "ZBrush"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 4,
+   "yearsMax": null,
+   "education": "First in Fine Art, Digital Media Design, or relevant degree (preferred)",
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Released AAA title required",
+    "Exceptional portfolio required",
+    "Game development experience",
+    "Freelance or fixed term contract"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-03T18:30:12.923Z",
+   "usage": {
+    "input": 1109,
+    "output": 220,
+    "cacheRead": 0,
+    "cacheWrite": 1179
+   }
+  },
+  "arbeitnow:working-student-content-creation-design-hamburg-324382": {
+   "id": "arbeitnow:working-student-content-creation-design-hamburg-324382",
+   "skills": [
+    "Visual design",
+    "Typography",
+    "Storytelling",
+    "Visual identity",
+    "Copywriting",
+    "Photo editing",
+    "Infographics",
+    "Research"
+   ],
+   "tools": [
+    "Canva",
+    "Adobe InDesign",
+    "Photoshop"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Communication design, media design, marketing, communications or related field (not strictly required)",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Working student role",
+    "Interest in technology",
+    "Attention to detail",
+    "Independent work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-03T18:30:14.736Z",
+   "usage": {
+    "input": 1065,
+    "output": 179,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
   }
  },
  "runs": [
@@ -87873,6 +87960,19 @@
     "cacheWrite": 1179
    },
    "costUsd": 0.0288
+  },
+  {
+   "at": "2026-12-03T18:30:14.736Z",
+   "model": "claude-haiku-5-5",
+   "postings": 2,
+   "failed": 0,
+   "usage": {
+    "input": 2174,
+    "output": 399,
+    "cacheRead": 1179,
+    "cacheWrite": 1179
+   },
+   "costUsd": 0.0006
   }
  ]
 }
