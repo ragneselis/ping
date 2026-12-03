@@ -411,9 +411,8 @@
   },
   {
     "name": "Nexos.ai",
-    "careersUrl": "https://jobs.lever.co/Nexos",
-    "ats": "lever",
-    "slug": "Nexos",
+    "careersUrl": "https://nexos.ai/careers/",
+    "careersLinkOnly": true,
     "basedInEstonia": false,
     "addedAt": "2026-11-20",
     "addedBy": "manual"

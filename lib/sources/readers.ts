@@ -5,15 +5,17 @@
  * and failure guards (scripts/fetch.ts). Checked before adding (docs/COMPANIES.md): robots.txt allows
  * the pages read, and the site terms do not forbid it. Never CV.ee or LinkedIn.
  *
- *   workday   any Workday careers site: the public JSON the site itself calls (/wday/cxs/...).
- *             slug "tenant.wdN/Site", e.g. "teliacompany.wd3/Telia_careers".
+ *   workday   any Workday careers site: the public JSON the site itself calls (/wday/cxs/...), asked
+ *             only for jobs that could be design work (one search per WORKDAY_TERMS word), since
+ *             Workday rate-limits paging through a whole tenant. slug "tenant.wdN/Site", e.g.
+ *             "teliacompany.wd3/Telia_careers".
  *   teamdash  Teamdash job pages (an Estonian hiring system) linked from the company's own careers
  *             page. slug: that careers page, e.g. "www.helmes.com/career/".
  *   custom    one reader per site, slug = its name: "bolt" (bolt.eu/careers, the position records the
  *             page renders).
  * Full descriptions are fetched only for titles that could be design work, to stay light on each site.
  */
-import { getJson, getText, pool } from "../http";
+import { getJson, getText, pool, sleep } from "../http";
 import { designCandidate } from "../classify";
 import { decodeEntities, toIso } from "../text";
 import type { RawPosting, RemoteStatus } from "../types";
@@ -115,6 +117,7 @@ const remoteOf = (s: string | undefined): RemoteStatus | undefined => {
   return v.includes("remote") ? "remote" : v.includes("hybrid") ? "hybrid" : v.includes("site") || v.includes("office") ? "onsite" : undefined;
 };
 
+/** Workday rate-limits by IP (HTTP 429, often with no Retry-After); shared CI runners hit it fast. */
 async function workdayPost<T>(url: string, body: unknown): Promise<T> {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, {
@@ -123,8 +126,10 @@ async function workdayPost<T>(url: string, body: unknown): Promise<T> {
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(30000),
     });
-    if (res.status === 429 && attempt < 3) {
-      await new Promise((r) => setTimeout(r, 5000 * 2 ** attempt));
+    // Rate limited: wait as long as the server asks, else 15s, 30s, 60s, 90s, then give up.
+    if (res.status === 429 && attempt < 4) {
+      const asked = Number(res.headers.get("retry-after")) * 1000;
+      await sleep(Math.min(asked || [15000, 30000, 60000, 90000][attempt], 120000));
       continue;
     }
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
@@ -132,18 +137,35 @@ async function workdayPost<T>(url: string, body: unknown): Promise<T> {
   }
 }
 
+/**
+ * What the reader asks Workday for, one search each: the words designCandidate() looks for in a title
+ * (lib/classify.ts CANDIDATE), as Workday's search understands them. Its search is full text (title and
+ * description), stems ("design" also finds "designer", "UX-designer") and joins several words with AND,
+ * so each term is its own request. Keep this in step with CANDIDATE.
+ */
+const WORKDAY_TERMS = ["design", "UX", "UI", "research", "creative", "art", "artist", "illustrator", "animator", "motion", "typography", "prototype", "brand", "visual", "CMF", "craft", "builder"];
+
 export async function workday(name: string, slug: string): Promise<RawPosting[]> {
   const [hostPart, site] = slug.split("/");
   const [tenant] = hostPart.split(".");
   const origin = `https://${hostPart}.myworkdayjobs.com`;
   const api = `${origin}/wday/cxs/${tenant}/${site}`;
-  const list: { title: string; externalPath: string; locationsText?: string; remoteType?: string }[] = [];
-  for (let offset = 0; offset < 2000; offset += 20) {
-    const d = await workdayPost<{ total: number; jobPostings: typeof list }>(`${api}/jobs`, { appliedFacets: {}, limit: 20, offset, searchText: "" });
-    list.push(...(d.jobPostings ?? []));
-    if (!d.jobPostings?.length || list.length >= d.total) break;
+  type Listed = { title: string; externalPath: string; locationsText?: string; remoteType?: string };
+  // Only the jobs that could be design work: one search per term, one at a time with a pause, deduped.
+  const found = new Map<string, Listed>();
+  for (const [t, searchText] of WORKDAY_TERMS.entries()) {
+    if (t) await sleep(1500);
+    for (let offset = 0, seen = 0; offset < 200; offset += 20) {
+      // Workday gives the total on the first page only.
+      const d = await workdayPost<{ total: number; jobPostings?: Listed[] }>(`${api}/jobs`, { appliedFacets: {}, limit: 20, offset, searchText });
+      if (offset === 0) seen = d.total;
+      for (const j of d.jobPostings ?? []) found.set(j.externalPath, j);
+      if ((d.jobPostings?.length ?? 0) < 20 || offset + 20 >= seen) break;
+      await sleep(1500);
+    }
   }
-  const details = await pool(list, 3, async (j) => {
+  const list = [...found.values()].filter((j) => designCandidate(j.title));
+  const details = await pool(list, 2, async (j) => {
     if (!designCandidate(j.title)) return null;
     try {
       return (await getJson<{ jobPostingInfo: { jobDescription?: string; location?: string; additionalLocations?: string[]; country?: { descriptor?: string }; startDate?: string; externalUrl?: string; remoteType?: string } }>(`${api}${j.externalPath}`, 30000)).jobPostingInfo;

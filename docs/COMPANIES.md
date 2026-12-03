@@ -24,7 +24,7 @@ Rules for a reader: the site serves its jobs to every visitor in a structured fo
 | Company | Result | How |
 |---|---|---|
 | Bolt | **Read** (custom reader `bolt`) | The careers page renders every position as a record (title, team, locations, date); the detail page holds the full description. robots.txt allows everything; no website terms about automated access found. |
-| Telia | **Read** (Workday, `teliacompany.wd3/Telia_careers`) | The public JSON the Workday careers site calls itself. robots.txt allows `/Telia_careers/`; no clause in Telia's terms. |
+| Telia | **Read** (Workday, `teliacompany.wd3/Telia_careers`) | The public JSON the Workday careers site calls itself. robots.txt allows `/Telia_careers/`; no clause in Telia's terms. Since 2026-12-03 the Workday reader searches for design terms instead of paging through every job, because Workday answered a full read from GitHub's runners with HTTP 429. |
 | Helmes | **Read** (Teamdash, `www.helmes.com/career/`) | Job pages on helmes.teamdash.com, linked from the careers page. Teamdash's robots.txt allows everything; no clause in Helmes's terms. |
 | Cybernetica | **Read** (Teamdash, `cyber.ee/careers/open-positions/`) | As Helmes. cyber.ee's robots.txt allows the careers page. |
 | SEB Estonia | Skipped | Its legal notice forbids reproducing site information without written permission, and its jobs are on CV.ee. |
@@ -34,6 +34,7 @@ Rules for a reader: the site serves its jobs to every visitor in a structured fo
 | Cleveron | Skipped | The "job offers" section has no job links or data. |
 | Net Group | Skipped | No job list or job data on the careers page (its structured data describes the website, not jobs). |
 | Lingvist | Skipped | No job list on the jobs page. |
+| Nexos.ai | Careers link only (checked 2026-12-03) | Left Lever (its board now returns 404) for its own careers page, nexos.ai/careers/, with its own application form. robots.txt only blocks archive bots, but the whole site sits behind a Cloudflare bot challenge that answers every non-browser request, robots.txt included, with HTTP 403, so it cannot be read without getting around bot protection. |
 
 ## Careers link only
 
