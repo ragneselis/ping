@@ -1590,8 +1590,7 @@
   {
     "name": "Telia",
     "careersUrl": "https://www.telia.ee/ettevottest/karjaar-telias",
-    "ats": "workday",
-    "slug": "teliacompany.wd3/Telia_careers",
+    "careersLinkOnly": true,
     "inEstonia": true,
     "description": "Mobile, internet, TV and IT services",
     "basedInEstonia": false,

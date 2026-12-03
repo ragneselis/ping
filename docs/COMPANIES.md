@@ -24,7 +24,7 @@ Rules for a reader: the site serves its jobs to every visitor in a structured fo
 | Company | Result | How |
 |---|---|---|
 | Bolt | **Read** (custom reader `bolt`) | The careers page renders every position as a record (title, team, locations, date); the detail page holds the full description. robots.txt allows everything; no website terms about automated access found. |
-| Telia | **Read** (Workday, `teliacompany.wd3/Telia_careers`) | The public JSON the Workday careers site calls itself. robots.txt allows `/Telia_careers/`; no clause in Telia's terms. Since 2026-12-03 the Workday reader searches for design terms instead of paging through every job, because Workday answered a full read from GitHub's runners with HTTP 429. |
+| Telia | Careers link only (since 2026-12-03) | Workday (`teliacompany.wd3/Telia_careers`) answers requests from GitHub's runners with HTTP 429, even a few paced design searches with long backoff, though the same requests work from elsewhere. robots.txt allows `/Telia_careers/`; no clause in Telia's terms. The Workday reader stays for other Workday companies. |
 | Helmes | **Read** (Teamdash, `www.helmes.com/career/`) | Job pages on helmes.teamdash.com, linked from the careers page. Teamdash's robots.txt allows everything; no clause in Helmes's terms. |
 | Cybernetica | **Read** (Teamdash, `cyber.ee/careers/open-positions/`) | As Helmes. cyber.ee's robots.txt allows the careers page. |
 | SEB Estonia | Skipped | Its legal notice forbids reproducing site information without written permission, and its jobs are on CV.ee. |
@@ -40,7 +40,7 @@ Rules for a reader: the site serves its jobs to every visitor in a structured fo
 
 The companies below have designers in Estonia but no board or careers site Ping can read (their own system, a page without a job list, or listings only on CV.ee or LinkedIn). They are in `data/companies.json` as careers link only and show on Discover. Checked 2026-11-21; revisit when they change systems.
 
-Cleveron, Clevon, Toggl, Lingvist, ESTO, Funderbeam, Insly, Ampler Bikes, Auve Tech, Elisa Eesti, SEB Estonia, Coop Pank, Bigbank, Tallink Grupp, Enefit, Ridango, Net Group, Mooncascade, Trinidad Wiseman, Fob Solutions, Mobi Lab, Velvet, celerart, CM Games, Playstack, Bercman Technologies, Woola, Karl Storz Video Endoscopy Estonia, DS Smith Packaging Estonia, Tarmeko, 1oT, Speakly, Äripäev, Omniva, SMIT, RIK, TEHIK, Zendesk.
+Cleveron, Clevon, Toggl, Lingvist, ESTO, Funderbeam, Insly, Ampler Bikes, Auve Tech, Elisa Eesti, SEB Estonia, Coop Pank, Bigbank, Tallink Grupp, Enefit, Ridango, Net Group, Mooncascade, Trinidad Wiseman, Fob Solutions, Mobi Lab, Velvet, celerart, CM Games, Playstack, Bercman Technologies, Woola, Karl Storz Video Endoscopy Estonia, DS Smith Packaging Estonia, Tarmeko, 1oT, Speakly, Äripäev, Omniva, SMIT, RIK, TEHIK, Zendesk, Telia.
 
 Also left out during research: Yolo Group (pausing operations), Ready Player Me (site did not respond), Torerro (registered in Malta, no listings), Wallester (lists jobs only on CV.ee, no careers page). Agencies without a careers page at all: Kontuur Leo Burnett, Tank, Identity, Division, and probably Rakett and Taevas Ogilvy. Game studios without one: Galaxy4Games, Placeholder Gameworks, Interactive Fate.
 
