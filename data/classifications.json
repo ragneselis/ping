@@ -35615,6 +35615,22 @@
     "cacheRead": 1906,
     "cacheWrite": 0
    }
+  },
+  "arbeitnow:creative-video-hamburg-77816": {
+   "id": "arbeitnow:creative-video-hamburg-77816",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Producing performance-marketing social video content for lottery brands; content creation",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-03T17:13:47.505Z",
+   "usage": {
+    "input": 3021,
+    "output": 215,
+    "cacheRead": 0,
+    "cacheWrite": 1906
+   }
   }
  },
  "runs": [
@@ -35854,6 +35870,20 @@
     "cacheWrite": 1906
    },
    "costUsd": 0.0344,
+   "note": "classification v4"
+  },
+  {
+   "at": "2026-12-03T17:13:47.505Z",
+   "model": "claude-haiku-5-5",
+   "postings": 1,
+   "failed": 0,
+   "usage": {
+    "input": 3021,
+    "output": 215,
+    "cacheRead": 0,
+    "cacheWrite": 1906
+   },
+   "costUsd": 0.0006,
    "note": "classification v4"
   }
  ]

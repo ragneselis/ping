@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-03T16:35:10.159Z",
-  "totalInScope": 1713,
-  "duplicatesRemoved": 200,
-  "unique": 1513,
+  "fetchedAt": "2026-12-03T17:13:44.569Z",
+  "totalInScope": 1709,
+  "duplicatesRemoved": 199,
+  "unique": 1510,
   "sources": [
     {
       "source": "Remote OK",
@@ -42,8 +42,8 @@
       "sourceType": "board",
       "ok": true,
       "fetched": 2400,
-      "candidates": 89,
-      "inScope": 69,
+      "candidates": 86,
+      "inScope": 67,
       "notes": "first 8 pages of the general feed (no server-side search)"
     },
     {
@@ -59,37 +59,37 @@
       "source": "Greenhouse",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 3892,
-      "candidates": 273,
+      "fetched": 3893,
+      "candidates": 272,
       "inScope": 151,
-      "notes": "all open roles per company: Figma 135, Airbnb 190, Stripe 757, Discord 31, Dropbox 70, Pinterest 153, GitLab 237, Duolingo 55, Asana 108, Miro 14, Wise 19, Veriff 9, Intercom 129, Monzo 64, N26 27, Typeform 6, Vercel 84, Oura 96, Smartly.io 69, RELEX 29, Housemarque 4, Mentimeter 17, Cognite 53, Wolt 202, Testlio 20, Nortal 24, Bondora 0, Inbank 13, Wrike 58, LHV UK 6, Supermetrics 9, Remedy 12, Solita 59, Truecaller 33, Trustpilot 45, Boku 12, Whalar 12, Yousician 0, Cambridge Consultants 85, On 119, Map Project Office 4, Landor 59, Interbrand 15, IDEO 9, AKQA 44, DEPT 205, Helsing 173, Canonical 318"
+      "notes": "all open roles per company: Figma 135, Airbnb 190, Stripe 758, Discord 31, Dropbox 70, Pinterest 153, GitLab 237, Duolingo 56, Asana 107, Miro 14, Wise 19, Veriff 9, Intercom 129, Monzo 65, N26 27, Typeform 6, Vercel 83, Oura 96, Smartly.io 69, RELEX 29, Housemarque 4, Mentimeter 17, Cognite 53, Wolt 202, Testlio 20, Nortal 24, Bondora 0, Inbank 13, Wrike 58, LHV UK 6, Supermetrics 9, Remedy 12, Solita 59, Truecaller 33, Trustpilot 45, Boku 12, Whalar 12, Yousician 0, Cambridge Consultants 85, On 119, Map Project Office 4, Landor 59, Interbrand 15, IDEO 9, AKQA 44, DEPT 205, Helsing 173, Canonical 318"
     },
     {
       "source": "Lever",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 126,
-      "candidates": 8,
-      "inScope": 5,
-      "notes": "all open roles per company: Spotify 107, Pipedrive 0, Nexos.ai FAILED, Omnisend 11, Tuum 1, NFQ 7"
+      "fetched": 125,
+      "candidates": 7,
+      "inScope": 4,
+      "notes": "all open roles per company: Spotify 106, Pipedrive 0, Omnisend 11, Tuum 1, NFQ 7"
     },
     {
       "source": "Ashby",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 1482,
+      "fetched": 1481,
       "candidates": 75,
       "inScope": 56,
-      "notes": "all open roles per company: Notion 176, Linear 31, Ramp 173, ElevenLabs 99, Supabase 83, Glia 26, Webflow 30, Restream 9, Supercell 27, Lovable 76, Legora 332, Hostinger 41, Surfshark 35, Zego 10, Katana 1, Gelato 3, Creem 2, Reaktor 12, Hoxhunt 15, Epidemic Sound 31, Trustly 44, Pleo 20, Too Good To Go 56, Corti 6, Eneba 27, Vesoma 22, Sereact 46, Tonies 17, Moss 32"
+      "notes": "all open roles per company: Notion 176, Linear 31, Ramp 173, ElevenLabs 99, Supabase 83, Glia 26, Webflow 30, Restream 9, Supercell 27, Lovable 76, Legora 332, Hostinger 41, Surfshark 35, Zego 10, Katana 1, Gelato 3, Creem 2, Reaktor 12, Hoxhunt 15, Epidemic Sound 31, Trustly 44, Pleo 20, Too Good To Go 56, Corti 6, Eneba 27, Vesoma 22, Sereact 45, Tonies 17, Moss 32"
     },
     {
       "source": "Teamtailor",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 948,
+      "fetched": 950,
       "candidates": 69,
       "inScope": 61,
-      "notes": "all open roles per company: Adcash 2, Swedbank 57, Printful 33, Embark Studios 13, Oda 1, Schibsted 37, Lunar 24, Starship 5, Lightyear 1, Monese 4, Comodule 2, Montonio 0, Scoro 5, Fractory 7, Mintos 9, Luminor 68, Bob W 6, Futurice 4, Vincit 2, Siili 6, Qvik 3, Holvi 2, Kry 51, Tibber 12, Storytel 1, Hemnet 3, Anyfin 15, Detectify 3, Quinyx 11, Bannerflow 7, Vipps 7, reMarkable 20, Templafy 2, Pactum 4, Outfunnel 0, Swappie 1, Vivino 0, Above 3, Nofence 4, Justera Group 100, Kurppa Hosk 8, Bold Scandinavia 4, Teenage Engineering 2, Eleiko 3, Marshall Group 17, Huawei Sweden 27, Flokk 8, Voi 90, X Shore 14, Knightec Group 100, Narbutas 19, Milrem Robotics 4, Frankenburg Technologies 15, Genelec 1, Rokoko 0, Kempower 0, Inventas 0, Huawei R&D UK 58, Huawei Italia 14, Koto 25, Thorgate 0, Plummy Games 4"
+      "notes": "all open roles per company: Adcash 2, Swedbank 57, Printful 35, Embark Studios 13, Oda 1, Schibsted 37, Lunar 24, Starship 5, Lightyear 1, Monese 4, Comodule 2, Montonio 0, Scoro 5, Fractory 7, Mintos 9, Luminor 68, Bob W 6, Futurice 4, Vincit 2, Siili 6, Qvik 3, Holvi 2, Kry 51, Tibber 12, Storytel 1, Hemnet 3, Anyfin 15, Detectify 3, Quinyx 11, Bannerflow 7, Vipps 7, reMarkable 20, Templafy 2, Pactum 4, Outfunnel 0, Swappie 1, Vivino 0, Above 3, Nofence 4, Justera Group 100, Kurppa Hosk 8, Bold Scandinavia 4, Teenage Engineering 2, Eleiko 3, Marshall Group 17, Huawei Sweden 27, Flokk 8, Voi 90, X Shore 14, Knightec Group 100, Narbutas 19, Milrem Robotics 4, Frankenburg Technologies 15, Genelec 1, Rokoko 0, Kempower 0, Inventas 0, Huawei R&D UK 58, Huawei Italia 14, Koto 25, Thorgate 0, Plummy Games 4"
     },
     {
       "source": "Workable",
@@ -156,12 +156,6 @@
     }
   ],
   "failedCompanies": [
-    {
-      "name": "Nexos.ai",
-      "ats": "lever",
-      "error": "HTTP 404 for https://api.lever.co/v0/postings/Nexos?mode=json",
-      "kept": 1
-    },
     {
       "name": "Telia",
       "ats": "workday",
