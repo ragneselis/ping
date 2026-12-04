@@ -6,8 +6,12 @@ name: Refresh
 #   04:41 UTC  a backup schedule
 #   05:20 UTC  Vercel cron, /api/cron/refresh dispatches this workflow (trigger: vercel-cron)
 #   by hand    Actions, "Refresh", Run workflow (trigger: manual), any day
-# Every trigger but manual first checks data/run.json and stops when today's run (Tallinn date) already
-# succeeded. The concurrency group never runs two at once: a later trigger waits, then finds today done.
+# Every trigger but manual first runs scripts/guard.ts (shouldRun in lib/schedule.ts, the same rule as the
+# Vercel route) and goes ahead only while a run day is owed. On a run day (Tallinn date) that is today's
+# run, unless it already succeeded. On any other day the trigger is a late event for the most recent run
+# day (GitHub can deliver schedules a day late): it runs only if that day has no successful run yet in
+# data/run.json, so an outage is still caught up, and otherwise logs that and stops. The concurrency group
+# never runs two at once: a later trigger waits, then finds the day done.
 # Weekly discovery (weekly-discovery.yml) runs on Mondays at 03:00 UTC, before the Monday run.
 on:
   schedule:
@@ -37,34 +41,20 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      # Backups and the Vercel cron do nothing when today's run already succeeded (data/run.json, Tallinn
-      # date). A manual run always goes ahead.
-      - name: Already done today?
-        id: guard
-        run: |
-          echo "RUN_STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
-          done=$(node -e '
-            const r = JSON.parse(require("fs").readFileSync("data/run.json", "utf8"));
-            const day = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Tallinn" }).format(d);
-            // run.json is only written by a successful run, so a lastRun today means today is done.
-            console.log((r.lastStatus ?? "success") === "success" && r.lastRun && day(new Date(r.lastRun)) === day(new Date()) ? "yes" : "no");
-          ')
-          if [ "$RUN_TRIGGER" != "manual" ] && [ "$done" = "yes" ]; then
-            echo "Today's run already succeeded; $RUN_TRIGGER has nothing to do."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "Running (trigger: $RUN_TRIGGER, today done: $done)."
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
+      - name: Start time
+        run: echo "RUN_STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
 
       - uses: actions/setup-node@v5
-        if: steps.guard.outputs.skip != 'true'
         with:
           node-version: 22
           cache: npm
 
       - run: npm ci
-        if: steps.guard.outputs.skip != 'true'
+
+      # Is a run day still owed? scripts/guard.ts logs why and sets skip. A manual run always goes ahead.
+      - name: Run owed?
+        id: guard
+        run: npx tsx scripts/guard.ts
 
       # Fetch every source and deduplicate. A failed source keeps its postings from the last good run
       # and is listed in the log; a run that loses everything (or over half) exits without writing,

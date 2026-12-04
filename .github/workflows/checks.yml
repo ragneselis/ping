@@ -32,6 +32,10 @@ jobs:
 
       - run: npm ci
 
+      # The refresh guard's rule (lib/schedule.ts shouldRun): which triggers run on which days.
+      - name: Guard tests
+        run: npm run check:guard
+
       - name: Install Chromium and WebKit
         run: npx playwright install --with-deps chromium webkit
 

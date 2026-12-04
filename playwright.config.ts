@@ -12,6 +12,7 @@ const baseURL = process.env.CHECK_BASE_URL ?? (ci ? "http://localhost:3100" : "h
 
 export default defineConfig({
   testDir: "tests",
+  testMatch: "*.spec.ts",
   timeout: 120_000,
   fullyParallel: true,
   workers: ci ? 2 : 4,
