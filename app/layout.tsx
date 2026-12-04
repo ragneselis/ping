@@ -30,6 +30,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-GB" className={`${quantico.variable} ${geist.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <body className="min-h-dvh antialiased">
+        <script src="https://www.ragne.me/beacon.js" async />
         <ThemeProvider>
           <TooltipProvider>
             <SoundEffects />
