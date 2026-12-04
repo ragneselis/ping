@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-03T18:30:15.062Z",
+  "lastRun": "2026-12-04T04:55:04.340Z",
   "lastStatus": "success",
-  "trigger": "manual",
+  "trigger": "schedule",
   "nextRun": "2026-12-07T03:47:00.000Z",
   "schedule": "Monday and Thursday, cron \"47 3 * * 1,4\" (UTC), with backups",
   "failedSources": [],
@@ -55,6 +55,11 @@
       "at": "2026-12-03T18:30:15.062Z",
       "startedAt": "2026-12-03T18:28:21Z",
       "trigger": "manual"
+    },
+    {
+      "at": "2026-12-04T04:55:04.340Z",
+      "startedAt": "2026-12-04T04:50:45Z",
+      "trigger": "schedule"
     }
   ]
 }

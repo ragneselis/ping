@@ -35679,6 +35679,982 @@
     "cacheRead": 1906,
     "cacheWrite": 0
    }
+  },
+  "arbeitnow:software-design-engineer-eindhoven-150830": {
+   "id": "arbeitnow:software-design-engineer-eindhoven-150830",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Building machine orchestration software for metrology equipment; C# control software, not design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:45.480Z",
+   "usage": {
+    "input": 1325,
+    "output": 56,
+    "cacheRead": 0,
+    "cacheWrite": 1906
+   }
+  },
+  "himalayas:https://himalayas.app/companies/lanteris-space-llc/jobs/sr-mechanical-configuration-design-engineer-5717450566": {
+   "id": "himalayas:https://himalayas.app/companies/lanteris-space-llc/jobs/sr-mechanical-configuration-design-engineer-5717450566",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Spacecraft layout and mechanical CAD drawings for engineering assembly, not design of user-facing things",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.040Z",
+   "usage": {
+    "input": 1797,
+    "output": 66,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:technical-design-manager-london-346520": {
+   "id": "arbeitnow:technical-design-manager-london-346520",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Manages technical due diligence, engineers, grid and highways consents for EV charging sites; not designing products or visuals",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.248Z",
+   "usage": {
+    "input": 1427,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/bjak/jobs/lead-brand-designer-6199821678": {
+   "id": "himalayas:https://himalayas.app/companies/bjak/jobs/lead-brand-designer-6199821678",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Brand identity, brand materials and guidelines for marketing and product surfaces; visual brand craft",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.283Z",
+   "usage": {
+    "input": 1124,
+    "output": 69,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sajoom-holding-company/jobs/art-director": {
+   "id": "himalayas:https://himalayas.app/companies/sajoom-holding-company/jobs/art-director",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Leads visual direction and brand aesthetics across media for creative projects",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.415Z",
+   "usage": {
+    "input": 142,
+    "output": 57,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/boosta/jobs/product-designer-logos": {
+   "id": "himalayas:https://himalayas.app/companies/boosta/jobs/product-designer-logos",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Owns end-to-end mobile and web UX for AI self-discovery app, including onboarding, paywall, and conversion.",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.491Z",
+   "usage": {
+    "input": 1814,
+    "output": 71,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/mia-aesthetics/jobs/director-of-creative-and-social-media": {
+   "id": "himalayas:https://himalayas.app/companies/mia-aesthetics/jobs/director-of-creative-and-social-media",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leads organic social strategy, content execution and team for a cosmetic surgery brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.716Z",
+   "usage": {
+    "input": 1809,
+    "output": 58,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/equus/jobs/service-designer": {
+   "id": "himalayas:https://himalayas.app/companies/equus/jobs/service-designer",
+   "isDesignRole": true,
+   "primary": "research-service",
+   "secondary": "other",
+   "reason": "Service blueprints, journeys, process docs and training collateral for workforce services; service design core",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.792Z",
+   "usage": {
+    "input": 2955,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:stagiair-ux-design-en-research-nunl-amsterdam-8936": {
+   "id": "arbeitnow:stagiair-ux-design-en-research-nunl-amsterdam-8936",
+   "isDesignRole": true,
+   "primary": "research-service",
+   "secondary": null,
+   "reason": "User research and UX analysis to improve NU.nl website and apps",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.924Z",
+   "usage": {
+    "input": 2085,
+    "output": 53,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/american-exchange-group/jobs/mid-level-designer-beauty": {
+   "id": "himalayas:https://himalayas.app/companies/american-exchange-group/jobs/mid-level-designer-beauty",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing beauty brand concepts and retail packaging graphics for consumer products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:46.938Z",
+   "usage": {
+    "input": 1461,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:staff-product-designer-global-public-sector-london-194600": {
+   "id": "arbeitnow:staff-product-designer-global-public-sector-london-194600",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing AI application UX and tools for public sector clients; hands-on product design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.367Z",
+   "usage": {
+    "input": 1687,
+    "output": 57,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:graduate-deep-learning-researcher-london-372417": {
+   "id": "arbeitnow:graduate-deep-learning-researcher-london-372417",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Deep learning model research for trading systems; ML research, not design work",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.368Z",
+   "usage": {
+    "input": 1482,
+    "output": 51,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:computational-design-of-biological-experiments-for-model-development-berlin-germany-or-palo-alto-ca-or-zurich-247376": {
+   "id": "arbeitnow:computational-design-of-biological-experiments-for-model-development-berlin-germany-or-palo-alto-ca-or-zurich-247376",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Computational biology analysis and ML evaluation of foundation models, not designing products or visuals",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.526Z",
+   "usage": {
+    "input": 1969,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-creative-london-407108": {
+   "id": "arbeitnow:senior-creative-london-407108",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Concepting and executing integrated marketing campaigns, visuals and copy for brands; agency creative",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.537Z",
+   "usage": {
+    "input": 1636,
+    "output": 67,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/power-digital-marketing/jobs/motion-graphics-video-editor-freelance": {
+   "id": "himalayas:https://himalayas.app/companies/power-digital-marketing/jobs/motion-graphics-video-editor-freelance",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Motion graphics and video ad editing for social performance marketing campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.734Z",
+   "usage": {
+    "input": 1722,
+    "output": 391,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-fares-co": {
+   "id": "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-fares-co",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing graphic, motion and video ad creatives for client marketing campaigns, optimised by performance data",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.838Z",
+   "usage": {
+    "input": 1091,
+    "output": 234,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-ux-manager-london-462397": {
+   "id": "arbeitnow:senior-ux-manager-london-462397",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Line managing designers, allocation, capacity planning and hiring; little hands-on design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.854Z",
+   "usage": {
+    "input": 1505,
+    "output": 412,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:director-performance-creative-strategy-casino-remote-leeds-london-manchester-385968": {
+   "id": "arbeitnow:director-performance-creative-strategy-casino-remote-leeds-london-manchester-385968",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Strategic direction and testing of performance ad creative for casino; briefs, not hands-on design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:47.864Z",
+   "usage": {
+    "input": 2386,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-product-designer-london-219281": {
+   "id": "arbeitnow:senior-product-designer-london-219281",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Senior UI/UX design of web and mobile sports fan products, end-to-end ownership",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.218Z",
+   "usage": {
+    "input": 1768,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-resende-hauffe-co": {
+   "id": "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-resende-hauffe-co",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing performance marketing creatives, motion graphics and landing pages for client campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.410Z",
+   "usage": {
+    "input": 1097,
+    "output": 243,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-ux-ui-designer-berlin-246451": {
+   "id": "arbeitnow:senior-ux-ui-designer-berlin-246451",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Owning UX/UI design, user research and design systems for a container terminal software product",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.413Z",
+   "usage": {
+    "input": 2027,
+    "output": 55,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-product-designer-post-booking-experience-rotterdam-295716": {
+   "id": "arbeitnow:senior-product-designer-post-booking-experience-rotterdam-295716",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Owns mobile app post-booking tenant and landlord experience; hands-on product UX design for a digital rental platform",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.429Z",
+   "usage": {
+    "input": 1525,
+    "output": 68,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/onzze/jobs/motion-designer-com-foco-em-ia": {
+   "id": "himalayas:https://himalayas.app/companies/onzze/jobs/motion-designer-com-foco-em-ia",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Motion and graphic pieces for social, email and client brands; brand-visual craft",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.467Z",
+   "usage": {
+    "input": 637,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/trytalenthackers/jobs/creative-strategist-graphic-designer-dtc-cpg-eastern-europe": {
+   "id": "himalayas:https://himalayas.app/companies/trytalenthackers/jobs/creative-strategist-graphic-designer-dtc-cpg-eastern-europe",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designs static and motion ad creatives for CPG brands, plus performance strategy; primarily ad graphics",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.727Z",
+   "usage": {
+    "input": 1576,
+    "output": 70,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/honu-services/jobs/graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/honu-services/jobs/graphic-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designs proposal graphics, marketing collateral and corporate templates for a services firm's brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:48.930Z",
+   "usage": {
+    "input": 1661,
+    "output": 67,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "teamtailor:lightyear.teamtailor.com:5447e754-6894-4016-9bfa-26cc7bc5ca7d": {
+   "id": "teamtailor:lightyear.teamtailor.com:5447e754-6894-4016-9bfa-26cc7bc5ca7d",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Owning brand identity, visual direction, marketing campaign and motion design for a fintech",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.098Z",
+   "usage": {
+    "input": 1519,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/leidos/jobs/mechanical-design-engineer-ii": {
+   "id": "himalayas:https://himalayas.app/companies/leidos/jobs/mechanical-design-engineer-ii",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Mechanical engineering drawings and calculations for pipeline and gas infrastructure projects; not design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.120Z",
+   "usage": {
+    "input": 1317,
+    "output": 64,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-acm-co": {
+   "id": "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-acm-co",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Creating graphic pieces, motion and video for marketing campaigns, plus performance testing",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.358Z",
+   "usage": {
+    "input": 1092,
+    "output": 219,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer": {
+   "id": "himalayas:https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Motion design and video editing for agency award films and social content",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.476Z",
+   "usage": {
+    "input": 1404,
+    "output": 51,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:director-of-brand-experience-london-342724": {
+   "id": "arbeitnow:director-of-brand-experience-london-342724",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leads flagship and external event experiences, strategy, budgets and vendors; mainly experiential marketing management",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.691Z",
+   "usage": {
+    "input": 2365,
+    "output": 350,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/precision-aq/jobs/art-director-healthcare-advertising": {
+   "id": "himalayas:https://himalayas.app/companies/precision-aq/jobs/art-director-healthcare-advertising",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing healthcare pharma advertising concepts and print/digital marketing visuals for clients",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.860Z",
+   "usage": {
+    "input": 2128,
+    "output": 65,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-dittert-meister-co": {
+   "id": "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-dittert-meister-co",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing graphic pieces, motion and video ad creatives for client marketing campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:49.862Z",
+   "usage": {
+    "input": 1095,
+    "output": 261,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-cwj-co": {
+   "id": "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-cwj-co",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designs performance marketing graphics, motion and video ads for client campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.029Z",
+   "usage": {
+    "input": 1092,
+    "output": 217,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/superside/jobs/creative-motion-design": {
+   "id": "himalayas:https://himalayas.app/companies/superside/jobs/creative-motion-design",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Motion graphics and animated ads for global brands, Rive and Lottie",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.208Z",
+   "usage": {
+    "input": 1221,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/4smart-cloud-ltda/jobs/ux-designer-senior": {
+   "id": "himalayas:https://himalayas.app/companies/4smart-cloud-ltda/jobs/ux-designer-senior",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing dashboards and interfaces for a public-sector data platform; product UX work",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.481Z",
+   "usage": {
+    "input": 1382,
+    "output": 57,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/worldwide-mission-critical/jobs/electrical-design-engineer": {
+   "id": "himalayas:https://himalayas.app/companies/worldwide-mission-critical/jobs/electrical-design-engineer",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Electrical building systems engineering for data centers; power design, codes, commissioning, not design-of-products",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.541Z",
+   "usage": {
+    "input": 1189,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/real-chemistry/jobs/21grams-new-business-design-director": {
+   "id": "himalayas:https://himalayas.app/companies/real-chemistry/jobs/21grams-new-business-design-director",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designs new business pitch decks, visual storytelling and data graphics for a healthcare agency",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.613Z",
+   "usage": {
+    "input": 3833,
+    "output": 234,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/surglogs/jobs/product-designer-mid-level": {
+   "id": "himalayas:https://himalayas.app/companies/surglogs/jobs/product-designer-mid-level",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing healthcare compliance SaaS interfaces and owning discovery-to-final design process",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.615Z",
+   "usage": {
+    "input": 1562,
+    "output": 63,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-barros-e-camargo-co": {
+   "id": "himalayas:https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-barros-e-camargo-co",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Creating graphic, motion and video ad creatives for client marketing campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.683Z",
+   "usage": {
+    "input": 1096,
+    "output": 232,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sympla/jobs/product-design-senior-seguranca-remoto": {
+   "id": "himalayas:https://himalayas.app/companies/sympla/jobs/product-design-senior-seguranca-remoto",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Senior product design of checkout and authentication flows for a ticketing platform's security",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.708Z",
+   "usage": {
+    "input": 1654,
+    "output": 56,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/heymondo/jobs/product-designer-mobile-web": {
+   "id": "himalayas:https://himalayas.app/companies/heymondo/jobs/product-designer-mobile-web",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing mobile and web digital product experiences, UX and UI, for travel insurance app",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.901Z",
+   "usage": {
+    "input": 1439,
+    "output": 59,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sme-careers/jobs/design-creative-professionals": {
+   "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/design-creative-professionals",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "AI training data production: recording design workflows and tasks for models",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:50.981Z",
+   "usage": {
+    "input": 1751,
+    "output": 386,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/darkroom/jobs/associate-director-creative-strategy-paid": {
+   "id": "himalayas:https://himalayas.app/companies/darkroom/jobs/associate-director-creative-strategy-paid",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leads performance ad creative strategy, briefing designers and editors on paid social ads; core is ad concepting for performance marketing",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.035Z",
+   "usage": {
+    "input": 3081,
+    "output": 72,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/softswiss/jobs/senior-product-designer": {
+   "id": "himalayas:https://himalayas.app/companies/softswiss/jobs/senior-product-designer",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Designing B2B and B2C casino platform journeys, interfaces and design systems for operators and players",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.156Z",
+   "usage": {
+    "input": 1259,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/precision-medicine-group/jobs/art-director-healthcare-advertising": {
+   "id": "himalayas:https://himalayas.app/companies/precision-medicine-group/jobs/art-director-healthcare-advertising",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing print and digital healthcare pharma advertising resources, visual and infographic work for clients",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.398Z",
+   "usage": {
+    "input": 2131,
+    "output": 65,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/superside/jobs/head-of-performance-creative": {
+   "id": "himalayas:https://himalayas.app/companies/superside/jobs/head-of-performance-creative",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": "product",
+   "reason": "Leads performance ad creative, landing page UX/UI and CRO for paid social; marketing-focused creative direction",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.467Z",
+   "usage": {
+    "input": 2092,
+    "output": 74,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/avalere-health/jobs/associate-art-director": {
+   "id": "himalayas:https://himalayas.app/companies/avalere-health/jobs/associate-art-director",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Agency art direction and layout design for pharma marketing and brand campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.708Z",
+   "usage": {
+    "input": 1693,
+    "output": 139,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/punchcut/jobs/interaction-design-intern-spring-2027": {
+   "id": "himalayas:https://himalayas.app/companies/punchcut/jobs/interaction-design-intern-spring-2027",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Hands-on interaction design of software interfaces for client projects, mobile and web focus",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.713Z",
+   "usage": {
+    "input": 1401,
+    "output": 60,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/pereira-o-dell/jobs/freelance-presentation-designer-brazil": {
+   "id": "himalayas:https://himalayas.app/companies/pereira-o-dell/jobs/freelance-presentation-designer-brazil",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing client presentation decks and display banners for an advertising agency's pitches",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:51.948Z",
+   "usage": {
+    "input": 955,
+    "output": 59,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/protect-democracy/jobs/freelance-designer-contract": {
+   "id": "himalayas:https://himalayas.app/companies/protect-democracy/jobs/freelance-designer-contract",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Freelance layout, charts, ads and brand assets for a nonprofit's reports and campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.028Z",
+   "usage": {
+    "input": 452,
+    "output": 67,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/flying-bisons/jobs/freelance-ux-designer": {
+   "id": "himalayas:https://himalayas.app/companies/flying-bisons/jobs/freelance-ux-designer",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": null,
+   "reason": "Freelance UX/UI design of digital products, flows, wireframes and interfaces for clients",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.076Z",
+   "usage": {
+    "input": 887,
+    "output": 61,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/real-chemistry/jobs/21grams-creative-director-art": {
+   "id": "himalayas:https://himalayas.app/companies/real-chemistry/jobs/21grams-creative-director-art",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Leads creative teams and pitches for healthcare advertising campaigns, overseeing art and copy",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.079Z",
+   "usage": {
+    "input": 2799,
+    "output": 282,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/macfor/jobs/motion-designer-editor": {
+   "id": "himalayas:https://himalayas.app/companies/macfor/jobs/motion-designer-editor",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Motion graphics and video editing for social, media and brand content",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.084Z",
+   "usage": {
+    "input": 1163,
+    "output": 234,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/truegenics-pte-ltd/jobs/senior-executive-graphic-web-design-385616932": {
+   "id": "himalayas:https://himalayas.app/companies/truegenics-pte-ltd/jobs/senior-executive-graphic-web-design-385616932",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": "product",
+   "reason": "Designing packaging, brand visuals and responsive ecommerce web pages with design-system templates for supplements",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.313Z",
+   "usage": {
+    "input": 1677,
+    "output": 71,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/boardroom-appointments/jobs/digital-designer": {
+   "id": "himalayas:https://himalayas.app/companies/boardroom-appointments/jobs/digital-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing brand websites, social graphics, banner ads and product visuals for marketing",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.539Z",
+   "usage": {
+    "input": 493,
+    "output": 236,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sterry/jobs/ad-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/sterry/jobs/ad-graphic-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing digital and print ad graphics and photo edits for growth marketing campaigns",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.585Z",
+   "usage": {
+    "input": 1294,
+    "output": 62,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer": {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Social-first motion, video and image content for crypto brand, mainly social posts and brand motion",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.710Z",
+   "usage": {
+    "input": 1450,
+    "output": 64,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/paired-so/jobs/head-of-creative-strategy-for-dtc-suplemment-brand-846541108": {
+   "id": "himalayas:https://himalayas.app/companies/paired-so/jobs/head-of-creative-strategy-for-dtc-suplemment-brand-846541108",
+   "isDesignRole": false,
+   "primary": null,
+   "secondary": null,
+   "reason": "Leading creative strategy and team for Meta DR supplement ads; management-focused, not hands-on design",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.738Z",
+   "usage": {
+    "input": 709,
+    "output": 65,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/graphic-designer-intern": {
+   "id": "himalayas:https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/graphic-designer-intern",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Graphic design of marketing collateral, social ads, landing pages and eBooks for a brand",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:52.740Z",
+   "usage": {
+    "input": 946,
+    "output": 67,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/healthpreneur/jobs/youtube-thumbnail-designer": {
+   "id": "himalayas:https://himalayas.app/companies/healthpreneur/jobs/youtube-thumbnail-designer",
+   "isDesignRole": true,
+   "primary": "brand-visual",
+   "secondary": null,
+   "reason": "Designing YouTube thumbnails and packaging for health clients' videos, visual marketing craft",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:53.868Z",
+   "usage": {
+    "input": 2274,
+    "output": 321,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/wrs-health/jobs/human-centered-design-engineer-416150668": {
+   "id": "himalayas:https://himalayas.app/companies/wrs-health/jobs/human-centered-design-engineer-416150668",
+   "isDesignRole": true,
+   "primary": "product",
+   "secondary": "research-service",
+   "reason": "Leads user research, prototyping and usability testing for EHR software used by clinicians",
+   "version": 4,
+   "model": "claude-haiku-5-5",
+   "classifiedAt": "2026-12-04T04:54:54.254Z",
+   "usage": {
+    "input": 2248,
+    "output": 317,
+    "cacheRead": 1906,
+    "cacheWrite": 0
+   }
   }
  },
  "runs": [
@@ -35946,6 +36922,20 @@
     "cacheWrite": 1906
    },
    "costUsd": 0.0009,
+   "note": "classification v4"
+  },
+  {
+   "at": "2026-12-04T04:54:54.254Z",
+   "model": "claude-haiku-5-5",
+   "postings": 61,
+   "failed": 0,
+   "usage": {
+    "input": 95851,
+    "output": 7460,
+    "cacheRead": 114360,
+    "cacheWrite": 1906
+   },
+   "costUsd": 0.0147,
    "note": "classification v4"
   }
  ]
