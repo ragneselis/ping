@@ -198,6 +198,46 @@
           "reason": "careers page could not be loaded (HTTP 404 for https://breakwater.tech/careers)"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T12:41:30.922Z",
+      "model": "claude-haiku-5-5",
+      "searches": 2,
+      "usage": {
+        "input": 22858,
+        "output": 2593,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "costUsd": 0.0236,
+      "added": [
+        {
+          "name": "Trimble",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://careers.trimble.com",
+          "reason": "no supported job system found on the careers page"
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Entain",
+          "reason": "gambling, betting or iGaming: Ping does not list them"
+        },
+        {
+          "name": "Tickmill",
+          "reason": "careers page could not be loaded (HTTP 404 for https://www.tickmill.com/careers)"
+        },
+        {
+          "name": "Jobbatical",
+          "reason": "job board"
+        },
+        {
+          "name": "Paxful",
+          "reason": "careers page could not be loaded (HTTP 403 for https://paxful.com/careers)"
+        }
+      ]
     }
   ]
 }

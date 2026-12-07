@@ -2093,5 +2093,15 @@
     "basedInEstonia": true,
     "addedAt": "2026-11-30",
     "addedBy": "discovery"
+  },
+  {
+    "name": "Trimble",
+    "careersUrl": "https://careers.trimble.com",
+    "careersLinkOnly": true,
+    "inEstonia": false,
+    "description": "US construction and geospatial technology firm with engineering staff in Estonia",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-07",
+    "addedBy": "discovery"
   }
 ]
