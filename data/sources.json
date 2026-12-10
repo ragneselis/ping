@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-07T05:33:51.029Z",
-  "totalInScope": 1760,
-  "duplicatesRemoved": 221,
-  "unique": 1539,
+  "fetchedAt": "2026-12-10T19:00:04.383Z",
+  "totalInScope": 1746,
+  "duplicatesRemoved": 224,
+  "unique": 1522,
   "sources": [
     {
       "source": "Remote OK",
       "sourceType": "board",
       "ok": true,
       "fetched": 175,
-      "candidates": 14,
-      "inScope": 14
+      "candidates": 19,
+      "inScope": 19
     },
     {
       "source": "We Work Remotely",
       "sourceType": "board",
       "ok": true,
-      "fetched": 242,
-      "candidates": 41,
-      "inScope": 41
+      "fetched": 270,
+      "candidates": 45,
+      "inScope": 45
     },
     {
       "source": "Himalayas",
       "sourceType": "board",
       "ok": true,
-      "fetched": 1412,
-      "candidates": 1296,
-      "inScope": 1296,
+      "fetched": 1402,
+      "candidates": 1286,
+      "inScope": 1286,
       "notes": "search queries: designer, product designer, ux designer, ui designer, design lead, design engineer, ux researcher, service designer, brand designer, graphic designer, visual designer, motion designer, art director, creative director, illustrator, industrial designer, game designer, level designer, technical artist"
     },
     {
@@ -41,9 +41,9 @@
       "source": "Arbeitnow",
       "sourceType": "board",
       "ok": true,
-      "fetched": 2310,
-      "candidates": 72,
-      "inScope": 62,
+      "fetched": 2294,
+      "candidates": 77,
+      "inScope": 63,
       "notes": "first 8 pages of the general feed (no server-side search)"
     },
     {
@@ -52,53 +52,53 @@
       "ok": true,
       "fetched": 100,
       "candidates": 100,
-      "inScope": 48,
+      "inScope": 50,
       "notes": "industrial design board, 10 RSS pages + job pages"
     },
     {
       "source": "Greenhouse",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 3892,
-      "candidates": 268,
-      "inScope": 147,
-      "notes": "all open roles per company: Figma 131, Airbnb 191, Stripe 752, Discord 32, Dropbox 78, Pinterest 145, GitLab 230, Duolingo 58, Asana 111, Miro 11, Wise 19, Veriff 9, Intercom 130, Monzo 66, N26 25, Typeform 6, Vercel 81, Oura 97, Smartly.io 75, RELEX 29, Housemarque 4, Mentimeter 17, Cognite 53, Wolt 200, Testlio 20, Nortal 24, Bondora 0, Inbank 13, Wrike 64, LHV UK 7, Supermetrics 9, Remedy 12, Solita 58, Truecaller 32, Trustpilot 48, Boku 13, Whalar 12, Yousician 0, Cambridge Consultants 85, On 117, Map Project Office 4, Landor 60, Interbrand 15, IDEO 9, AKQA 46, DEPT 203, Helsing 173, Canonical 318"
+      "fetched": 3866,
+      "candidates": 273,
+      "inScope": 140,
+      "notes": "all open roles per company: Figma 148, Airbnb 184, Stripe 729, Discord 29, Dropbox 94, Pinterest 132, GitLab 234, Duolingo 63, Asana 111, Miro 12, Wise 18, Veriff 9, Intercom 132, Monzo 69, N26 27, Typeform 6, Vercel 79, Oura 107, Smartly.io 68, RELEX 27, Housemarque 4, Mentimeter 17, Cognite 53, Wolt 207, Testlio 7, Nortal 26, Bondora 0, Inbank 11, Wrike 61, LHV UK 9, Supermetrics 8, Remedy 12, Solita 63, Truecaller 36, Trustpilot 46, Boku 13, Whalar 10, Yousician 1, Cambridge Consultants 85, On 101, Map Project Office 3, Landor 66, Interbrand 15, IDEO 9, AKQA 45, DEPT 199, Helsing 162, Canonical 319"
     },
     {
       "source": "Lever",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 129,
-      "candidates": 7,
-      "inScope": 4,
-      "notes": "all open roles per company: Spotify 110, Pipedrive 0, Omnisend 11, Tuum 1, NFQ 7"
+      "fetched": 21,
+      "candidates": 1,
+      "inScope": 1,
+      "notes": "all open roles per company: Spotify 0, Pipedrive 0, Omnisend 12, Tuum 1, NFQ 8"
     },
     {
       "source": "Ashby",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 1476,
-      "candidates": 78,
+      "fetched": 1479,
+      "candidates": 81,
       "inScope": 55,
-      "notes": "all open roles per company: Notion 177, Linear 30, Ramp 185, ElevenLabs 95, Supabase 83, Glia 24, Webflow 31, Restream 9, Supercell 27, Lovable 72, Legora 321, Hostinger 44, Surfshark 35, Zego 9, Katana 1, Gelato 3, Creem 2, Reaktor 12, Hoxhunt 15, Epidemic Sound 32, Trustly 45, Pleo 19, Too Good To Go 55, Corti 6, Eneba 27, Vesoma 23, Sereact 45, Tonies 17, Moss 32"
+      "notes": "all open roles per company: Notion 170, Linear 31, Ramp 189, ElevenLabs 88, Supabase 80, Glia 25, Webflow 26, Restream 9, Supercell 29, Lovable 79, Legora 328, Hostinger 41, Surfshark 35, Zego 9, Katana 0, Gelato 3, Creem 2, Reaktor 11, Hoxhunt 16, Epidemic Sound 32, Trustly 44, Pleo 23, Too Good To Go 56, Corti 7, Eneba 26, Vesoma 22, Sereact 49, Tonies 18, Moss 31"
     },
     {
       "source": "Teamtailor",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 930,
-      "candidates": 73,
-      "inScope": 65,
-      "notes": "all open roles per company: Adcash 2, Swedbank 45, Printful 35, Embark Studios 12, Oda 2, Schibsted 36, Lunar 25, Starship 4, Lightyear 3, Monese 4, Comodule 2, Montonio 0, Scoro 4, Fractory 7, Mintos 9, Luminor 54, Bob W 6, Futurice 4, Vincit 2, Siili 6, Qvik 3, Holvi 2, Kry 55, Tibber 10, Storytel 1, Hemnet 1, Anyfin 15, Detectify 3, Quinyx 11, Bannerflow 8, Vipps 7, reMarkable 20, Templafy 2, Pactum 4, Outfunnel 0, Swappie 1, Vivino 0, Above 4, Nofence 6, Justera Group 100, Kurppa Hosk 11, Bold Scandinavia 4, Teenage Engineering 2, Eleiko 3, Marshall Group 19, Huawei Sweden 26, Flokk 8, Voi 89, X Shore 14, Knightec Group 100, Narbutas 18, Milrem Robotics 3, Frankenburg Technologies 13, Genelec 1, Rokoko 1, Kempower 0, Inventas 0, Huawei R&D UK 59, Huawei Italia 15, Koto 25, Thorgate 0, Plummy Games 4"
+      "fetched": 953,
+      "candidates": 64,
+      "inScope": 56,
+      "notes": "all open roles per company: Adcash 3, Swedbank 65, Printful 31, Embark Studios 7, Oda 2, Schibsted 36, Lunar 23, Starship 4, Lightyear 3, Monese 5, Comodule 2, Montonio 0, Scoro 4, Fractory 7, Mintos 9, Luminor 61, Bob W 7, Futurice 5, Vincit 3, Siili 11, Qvik 3, Holvi 1, Kry 54, Tibber 10, Storytel 1, Hemnet 1, Anyfin 14, Detectify 3, Quinyx 11, Bannerflow 8, Vipps 7, reMarkable 20, Templafy 2, Pactum 4, Outfunnel 0, Swappie 1, Vivino 0, Above 4, Nofence 9, Justera Group 100, Kurppa Hosk 10, Bold Scandinavia 4, Teenage Engineering 2, Eleiko 2, Marshall Group 20, Huawei Sweden 25, Flokk 8, Voi 93, X Shore 14, Knightec Group 100, Narbutas 15, Milrem Robotics 4, Frankenburg Technologies 14, Genelec 1, Rokoko 1, Kempower 0, Inventas 0, Huawei R&D UK 57, Huawei Italia 16, Koto 25, Thorgate 0, Plummy Games 1"
     },
     {
       "source": "Workable",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 456,
+      "fetched": 462,
       "candidates": 15,
       "inScope": 14,
-      "notes": "all open roles per company: Modash 51, Skeleton Technologies 39, Kahoot 14, Xolo 5, Varjo 2, Nitor 10, Qminder 0, Teltonika 215, Aerones 28, Withings 35, Admirals 1, Creditstar Group 18, Trade Nation 38"
+      "notes": "all open roles per company: Modash 51, Skeleton Technologies 44, Kahoot 14, Xolo 3, Varjo 2, Nitor 10, Qminder 0, Teltonika 212, Aerones 31, Withings 37, Admirals 3, Creditstar Group 13, Trade Nation 42"
     },
     {
       "source": "Recruitee",
@@ -107,25 +107,25 @@
       "fetched": 22,
       "candidates": 6,
       "inScope": 5,
-      "notes": "all open roles per company: Sympower 2, Highcat 9, Nacar Design 8, Ensera Design 2, Uptime 1"
+      "notes": "all open roles per company: Sympower 2, Highcat 10, Nacar Design 7, Ensera Design 2, Uptime 1"
     },
     {
       "source": "SmartRecruiters",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 73,
-      "candidates": 4,
-      "inScope": 4,
-      "notes": "all open roles per company: Proekspert 0, Salomon 73"
+      "fetched": 63,
+      "candidates": 5,
+      "inScope": 5,
+      "notes": "all open roles per company: Proekspert 0, Salomon 63"
     },
     {
       "source": "Personio",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 41,
+      "fetched": 44,
       "candidates": 8,
       "inScope": 2,
-      "notes": "all open roles per company: Salv 1, Aivan 3, TwentyFour Industries 13, Phoenix Design 13, Fairphone 9, Cell Labs 1, eAgronom 1"
+      "notes": "all open roles per company: Salv 1, Aivan 3, TwentyFour Industries 15, Phoenix Design 13, Fairphone 10, Cell Labs 1, eAgronom 1"
     },
     {
       "source": "Teamdash",
@@ -134,16 +134,16 @@
       "fetched": 8,
       "candidates": 0,
       "inScope": 0,
-      "notes": "all open roles per company: Helmes 2, Cybernetica 6"
+      "notes": "all open roles per company: Helmes 3, Cybernetica 5"
     },
     {
       "source": "Own careers site",
       "sourceType": "ats",
       "ok": true,
-      "fetched": 183,
-      "candidates": 3,
-      "inScope": 3,
-      "notes": "all open roles per company: Bolt 183"
+      "fetched": 160,
+      "candidates": 5,
+      "inScope": 5,
+      "notes": "all open roles per company: Bolt 160"
     }
   ],
   "failedCompanies": []
