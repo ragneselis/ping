@@ -238,6 +238,46 @@
           "reason": "careers page could not be loaded (HTTP 403 for https://paxful.com/careers)"
         }
       ]
+    },
+    {
+      "at": "2026-12-14T18:32:56.396Z",
+      "model": "claude-haiku-5-5",
+      "searches": 1,
+      "usage": {
+        "input": 17155,
+        "output": 4144,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "costUsd": 0.0138,
+      "added": [
+        {
+          "name": "DUX",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://www.dux.ee",
+          "reason": "no supported job system found on the careers page"
+        },
+        {
+          "name": "Estonian Design Centre",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://www.disainikeskus.ee",
+          "reason": "no supported job system found on the careers page"
+        }
+      ],
+      "skipped": [
+        {
+          "name": "Wallester",
+          "reason": "careers page could not be loaded (HTTP 404 for https://wallester.com/careers)"
+        },
+        {
+          "name": "MeetFrank",
+          "reason": "job board"
+        }
+      ]
     }
   ]
 }

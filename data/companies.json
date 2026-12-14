@@ -2103,5 +2103,25 @@
     "basedInEstonia": false,
     "addedAt": "2026-12-07",
     "addedBy": "discovery"
+  },
+  {
+    "name": "DUX",
+    "careersUrl": "https://www.dux.ee",
+    "careersLinkOnly": true,
+    "inEstonia": true,
+    "description": "UX and UI design bureau in Tallinn's Noblessner area, working with clients on digital prod",
+    "basedInEstonia": true,
+    "addedAt": "2026-12-14",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "Estonian Design Centre",
+    "careersUrl": "https://www.disainikeskus.ee",
+    "careersLinkOnly": true,
+    "inEstonia": true,
+    "description": "Estonian national design promotion body running design programmes and UX and UI guidance.",
+    "basedInEstonia": true,
+    "addedAt": "2026-12-14",
+    "addedBy": "discovery"
   }
 ]
