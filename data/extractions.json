@@ -97324,6 +97324,4496 @@
     "cacheRead": 1179,
     "cacheWrite": 0
    }
+  },
+  "himalayas:https://himalayas.app/companies/imprint/jobs/staff-product-designer-5635989648": {
+   "id": "himalayas:https://himalayas.app/companies/imprint/jobs/staff-product-designer-5635989648",
+   "skills": [
+    "Product strategy",
+    "Interaction design",
+    "User research",
+    "Prototyping",
+    "Design systems",
+    "Usability testing",
+    "Accessibility",
+    "Stakeholder management",
+    "Storytelling",
+    "Mentoring"
+   ],
+   "tools": [
+    "Figma",
+    "Storybook",
+    "React",
+    "TypeScript"
+   ],
+   "experienceLevel": "staff/principal",
+   "yearsMin": 7,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Consumer fintech experience",
+    "Regulated workflows experience",
+    "Startup experience",
+    "Design tokens",
+    "AI-assisted design tools",
+    "Frontend technology familiarity"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:16.089Z",
+   "usage": {
+    "input": 3083,
+    "output": 201,
+    "cacheRead": 0,
+    "cacheWrite": 1179
+   }
+  },
+  "himalayas:https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo": {
+   "id": "himalayas:https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo",
+   "skills": [
+    "Email design",
+    "Graphic design",
+    "Template implementation",
+    "Popup design",
+    "Email marketing"
+   ],
+   "tools": [
+    "Klaviyo",
+    "Mailchimp",
+    "Stripo",
+    "Figma",
+    "Photoshop",
+    "Illustrator",
+    "Adobe Creative Suite"
+   ],
+   "experienceLevel": "junior",
+   "yearsMin": 1,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "6 months agency experience",
+    "Email marketing experience bonus",
+    "Fast turnaround 1-5 days",
+    "Practical task required"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:16.952Z",
+   "usage": {
+    "input": 781,
+    "output": 175,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/wolcen-studio/jobs/senior-lighting-artist": {
+   "id": "himalayas:https://himalayas.app/companies/wolcen-studio/jobs/senior-lighting-artist",
+   "skills": [
+    "Lighting design",
+    "Environment art",
+    "Art direction",
+    "Performance optimisation",
+    "Workflow innovation",
+    "Teamwork",
+    "Communication",
+    "Deadline management"
+   ],
+   "tools": [
+    "Unreal Engine",
+    "3ds Max",
+    "Blender",
+    "Maya"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Released games experience",
+    "Europe-based candidates only",
+    "Multicultural team",
+    "Independent work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.053Z",
+   "usage": {
+    "input": 928,
+    "output": 161,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/prelim/jobs/product-designer-6721536875": {
+   "id": "himalayas:https://himalayas.app/companies/prelim/jobs/product-designer-6721536875",
+   "skills": [
+    "Visual design",
+    "Design systems",
+    "Prototyping",
+    "User-centered design",
+    "Usability",
+    "Accessibility",
+    "Stakeholder collaboration",
+    "Systems thinking",
+    "Presentation",
+    "Communication"
+   ],
+   "tools": [],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Outstanding portfolio required",
+    "Consumer or enterprise product work",
+    "Comfort with ambiguity",
+    "Attention to design detail",
+    "End-to-end design ownership",
+    "Self-starting approach"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.123Z",
+   "usage": {
+    "input": 912,
+    "output": 182,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/xad-technologies/jobs/ux-ui-designer-digital-payments-wallet-fintech": {
+   "id": "himalayas:https://himalayas.app/companies/xad-technologies/jobs/ux-ui-designer-digital-payments-wallet-fintech",
+   "skills": [
+    "User research",
+    "Product thinking",
+    "Interaction design",
+    "Visual design",
+    "Prototyping",
+    "Usability testing",
+    "Information architecture",
+    "Design systems",
+    "Accessibility",
+    "Service blueprinting",
+    "Data-informed design",
+    "Stakeholder management"
+   ],
+   "tools": [
+    "Figma",
+    "FigJam"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": 5,
+   "education": "Bachelor's in Design, HCI, Psychology, Digital Product, Computer Science or related, or equivalent experience",
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Fintech domain preferred",
+    "Digital wallets experience preferred",
+    "Agile cross-functional teams",
+    "Mobile-first design",
+    "A/B testing familiarity",
+    "Remote working capabilities",
+    "Commercial awareness"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.248Z",
+   "usage": {
+    "input": 2139,
+    "output": 256,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/ironbird-creations/jobs/senior-level-designer": {
+   "id": "himalayas:https://himalayas.app/companies/ironbird-creations/jobs/senior-level-designer",
+   "skills": [
+    "Level design",
+    "Level scripting",
+    "Gameplay design",
+    "Game design",
+    "White boxing",
+    "Boss encounter design",
+    "Teamwork",
+    "Feedback giving and receiving",
+    "Scripting"
+   ],
+   "tools": [
+    "Unity",
+    "Pro Builder",
+    "Blender",
+    "Maya",
+    "Plastic",
+    "Houdini",
+    "Substance Painter",
+    "Photoshop",
+    "Jira",
+    "Confluence",
+    "Discord"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "3-4 completed projects alternative",
+    "Combat-focused games experience",
+    "Combat game experience preferred",
+    "Ownership from concept to execution",
+    "Level scripting triggers and events"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.260Z",
+   "usage": {
+    "input": 930,
+    "output": 228,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:stage-assistant-pm-design-dexperience-hackathons-innovation-f-h-9th-arrondissement-of-paris-75009-paris-140461": {
+   "id": "arbeitnow:stage-assistant-pm-design-dexperience-hackathons-innovation-f-h-9th-arrondissement-of-paris-75009-paris-140461",
+   "skills": [
+    "Experience design",
+    "Facilitation",
+    "Workshop design",
+    "Design thinking",
+    "Prototyping",
+    "Project management",
+    "Pitch coaching",
+    "Collective intelligence",
+    "Event organisation",
+    "Generative AI use cases"
+   ],
+   "tools": [
+    "Miro",
+    "Mural",
+    "Klaxoon",
+    "Canva",
+    "Figma",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Lovable"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Master 2 in design school, design-management double degree, or innovation engineering master",
+   "languages": [
+    "French",
+    "English"
+   ],
+   "other": [
+    "Passion for design thinking",
+    "Strong interpersonal skills",
+    "AI ecosystem interest",
+    "Creative motivation letter",
+    "6-month internship"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.302Z",
+   "usage": {
+    "input": 1772,
+    "output": 241,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/meazure-learning/jobs/sr-marketing-designer-events-lead": {
+   "id": "himalayas:https://himalayas.app/companies/meazure-learning/jobs/sr-marketing-designer-events-lead",
+   "skills": [
+    "Brand identity",
+    "Visual design",
+    "Storytelling",
+    "Project management",
+    "Stakeholder management",
+    "Vendor management",
+    "Event management",
+    "Print production",
+    "Campaign design",
+    "Sales enablement"
+   ],
+   "tools": [
+    "Adobe Illustrator",
+    "Adobe InDesign",
+    "Adobe Photoshop",
+    "Premiere Pro",
+    "After Effects",
+    "Microsoft PowerPoint",
+    "HubSpot",
+    "WordPress",
+    "Asana",
+    "HTML/CSS"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": "Bachelor's degree in graphic design, marketing, or related field (or equivalent experience)",
+   "languages": [],
+   "other": [
+    "Conference event marketing experience",
+    "Willingness to travel",
+    "Evenings and weekends availability",
+    "Remote United States",
+    "UI/UX knowledge a plus",
+    "Multi-vendor coordination",
+    "On-site event execution"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.570Z",
+   "usage": {
+    "input": 2101,
+    "output": 289,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software": {
+   "id": "himalayas:https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software",
+   "skills": [
+    "User research",
+    "Workflow design",
+    "Interaction design",
+    "Information architecture",
+    "Prototyping",
+    "UI design",
+    "Usability testing",
+    "Design systems",
+    "Stakeholder management",
+    "Laboratory process mapping"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": "Bachelor's or Master's in UX Design, Interaction Design, HCI, Human Factors, or related field",
+   "languages": [],
+   "other": [
+    "Life sciences UX experience",
+    "Qualitative research experience",
+    "Cross-functional collaboration",
+    "AI-powered design tools",
+    "Agile product development",
+    "Laboratory automation experience preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:17.887Z",
+   "usage": {
+    "input": 1795,
+    "output": 218,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:product-design-lead-44-featherstone-st-4th-floor-467736": {
+   "id": "arbeitnow:product-design-lead-44-featherstone-st-4th-floor-467736",
+   "skills": [
+    "User research",
+    "Rapid prototyping",
+    "Usability testing",
+    "Data visualisation",
+    "Conversational ui",
+    "Explainable ai",
+    "Design systems",
+    "Accessibility",
+    "Strategic thinking",
+    "Stakeholder management",
+    "Lean methodology",
+    "Agile methodology"
+   ],
+   "tools": [
+    "AI/LLM prototyping tools"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "B2B or enterprise portfolio required",
+    "AI or data-intensive product experience",
+    "Works closely with Engineering",
+    "Communication and influence skills"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.016Z",
+   "usage": {
+    "input": 1330,
+    "output": 203,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/spines/jobs/designer-illustrator": {
+   "id": "himalayas:https://himalayas.app/companies/spines/jobs/designer-illustrator",
+   "skills": [
+    "Illustration",
+    "Book cover design",
+    "Visual design",
+    "Conceptual design",
+    "Storytelling",
+    "Portfolio presentation",
+    "Collaboration"
+   ],
+   "tools": [
+    "AI tools"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Familiarity with publishing industry advantageous",
+    "Tight deadline delivery",
+    "Adaptable artistic style",
+    "Remote Argentina"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.041Z",
+   "usage": {
+    "input": 973,
+    "output": 165,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:motion-graphic-designer-berlin-89300": {
+   "id": "arbeitnow:motion-graphic-designer-berlin-89300",
+   "skills": [
+    "Performance creatives",
+    "Brand identity",
+    "Motion design",
+    "Templates and design systems",
+    "Video editing",
+    "Graphic design",
+    "Storytelling",
+    "Filming",
+    "AI workflows"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "InDesign",
+    "Premiere Pro",
+    "After Effects",
+    "Figma",
+    "Midjourney",
+    "Veo",
+    "Runway",
+    "Creatify",
+    "Claude"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": "Training or degree in graphic, communication or media design, or comparable qualification",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "other": [
+    "Portfolio required",
+    "High-output asset production",
+    "Digital, e-commerce or startup experience",
+    "Openness to shooting video",
+    "Hands-on ownership mindset",
+    "Paid ads experience",
+    "Filming experience a plus"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.366Z",
+   "usage": {
+    "input": 1780,
+    "output": 275,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-props-artist-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-props-artist-graphic-designer",
+   "skills": [
+    "Typography",
+    "Illustration",
+    "Graphic design",
+    "Composition",
+    "Color theory",
+    "Visual hierarchy",
+    "Vector illustration",
+    "Raster illustration",
+    "Lettering",
+    "Chat sticker design",
+    "Props design",
+    "Pattern design",
+    "Asset collection design",
+    "Mobile UI readability"
+   ],
+   "tools": [
+    "Adobe Photoshop",
+    "Adobe Illustrator"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Mobile game experience",
+    "Poker or casino experience",
+    "Solarpunk aesthetic familiarity",
+    "Generative AI tools",
+    "Fully remote",
+    "Full-time, start ASAP"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.437Z",
+   "usage": {
+    "input": 1492,
+    "output": 234,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:ux-ui-designer-e-commerce-cro-berlin-348584": {
+   "id": "arbeitnow:ux-ui-designer-e-commerce-cro-berlin-348584",
+   "skills": [
+    "Interaction design",
+    "Visual design",
+    "User flows",
+    "A/B testing",
+    "Conversion rate optimisation",
+    "Mobile UX",
+    "Prototyping",
+    "Data-informed design",
+    "AI workflows",
+    "Mentoring"
+   ],
+   "tools": [
+    "Figma",
+    "Shopify"
+   ],
+   "experienceLevel": "junior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Mobile UX sense",
+    "Multi-client prioritisation",
+    "Self-driven initiative",
+    "E-commerce experience advantage",
+    "Marketing understanding advantage",
+    "Remote work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.496Z",
+   "usage": {
+    "input": 3301,
+    "output": 201,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sps-commerce/jobs/director-creative-design": {
+   "id": "himalayas:https://himalayas.app/companies/sps-commerce/jobs/director-creative-design",
+   "skills": [
+    "Brand strategy",
+    "Design systems",
+    "Storytelling",
+    "Creative direction",
+    "Video storytelling",
+    "Event experience design",
+    "Mentoring",
+    "Stakeholder management",
+    "Presentation",
+    "Budget management",
+    "Workforce planning",
+    "Multi-channel design"
+   ],
+   "tools": [
+    "Microsoft Office"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 8,
+   "yearsMax": 10,
+   "education": "Bachelor's degree or equivalent combination of education and experience",
+   "languages": [],
+   "other": [
+    "Remote US or hybrid Minneapolis/Rogers",
+    "7+ years in-house brand or creative leadership",
+    "SaaS or technology company experience",
+    "Offshore team management",
+    "AI tools proficiency",
+    "Excellent written and verbal communication",
+    "Hiring and talent development experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.563Z",
+   "usage": {
+    "input": 2188,
+    "output": 254,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:mediengestalter-webdesign-e-commerce-berlin-71787": {
+   "id": "arbeitnow:mediengestalter-webdesign-e-commerce-berlin-71787",
+   "skills": [
+    "Visual design",
+    "Typography",
+    "Prototyping",
+    "Design systems",
+    "Storytelling",
+    "Mentoring",
+    "Usability testing",
+    "Data-informed design",
+    "Accessibility"
+   ],
+   "tools": [
+    "Figma",
+    "Photoshop",
+    "Illustrator",
+    "InDesign",
+    "Shopify"
+   ],
+   "experienceLevel": "junior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Ausbildung als Mediengestalter or similar background",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Eigenverantwortung and initiative",
+    "AI workflows",
+    "Experience with CRO and A/B testing preferred",
+    "Marketing understanding preferred",
+    "Remote work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:18.753Z",
+   "usage": {
+    "input": 3307,
+    "output": 219,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-manager-product-design-security-paris-435638": {
+   "id": "arbeitnow:senior-manager-product-design-security-paris-435638",
+   "skills": [
+    "Design leadership",
+    "Team coaching",
+    "Design systems",
+    "Interaction design",
+    "Visual design",
+    "Critique facilitation",
+    "Stakeholder management",
+    "Cross-functional collaboration",
+    "AI product design",
+    "Usability testing"
+   ],
+   "tools": [],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 10,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Security domain experience preferred",
+    "Information-dense interface portfolio",
+    "Zero-to-one launch experience",
+    "Hybrid workplace",
+    "Comfort with cloud infrastructure"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:19.405Z",
+   "usage": {
+    "input": 1674,
+    "output": 196,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/silverback-strategies/jobs/senior-motion-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/silverback-strategies/jobs/senior-motion-graphic-designer",
+   "skills": [
+    "Motion design",
+    "Graphic design",
+    "Visual design",
+    "Storytelling",
+    "Brand identity",
+    "Typography",
+    "Video editing",
+    "Photo editing",
+    "Compliance-aware design",
+    "Performance creative"
+   ],
+   "tools": [
+    "Figma",
+    "After Effects",
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Premiere",
+    "Illustrator"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Paid social portfolio required",
+    "Regulated industry experience",
+    "Matrixed stakeholder environment",
+    "Platform specs knowledge Meta TikTok YouTube",
+    "Brand guideline interpretation",
+    "Remote US based"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:19.659Z",
+   "usage": {
+    "input": 2786,
+    "output": 226,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:e-commerce-manager-schwerpunkt-design-cro-berlin-251106": {
+   "id": "arbeitnow:e-commerce-manager-schwerpunkt-design-cro-berlin-251106",
+   "skills": [
+    "Visual design",
+    "Design for conversion",
+    "A/B testing",
+    "Product thinking",
+    "Mentoring",
+    "Stakeholder management",
+    "Prototyping",
+    "Front-end coding",
+    "Data-informed design"
+   ],
+   "tools": [
+    "Figma",
+    "Illustrator",
+    "Shopify"
+   ],
+   "experienceLevel": "junior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Eigenverantwortung and initiative",
+    "AI workflow mindset",
+    "Manages multiple clients",
+    "Portfolio or design background",
+    "Remote work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:19.719Z",
+   "usage": {
+    "input": 2965,
+    "output": 184,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-content-designer-uk-london-55453": {
+   "id": "arbeitnow:senior-content-designer-uk-london-55453",
+   "skills": [
+    "Content design",
+    "Visual direction",
+    "Art direction",
+    "Information architecture",
+    "Content strategy",
+    "Design systems",
+    "Governance",
+    "Data-informed design",
+    "User research",
+    "Accessibility",
+    "Journey design",
+    "Copywriting"
+   ],
+   "tools": [
+    "Figma",
+    "FigJam"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Degree in English, Communications, HCI, UX Design or related field, or equivalent hands-on experience",
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Deep content design experience",
+    "Complex journey architecture",
+    "Early-phase UX advocacy",
+    "Data literacy",
+    "Permanent role",
+    "Hybrid work London",
+    "WCAG knowledge",
+    "Cross-functional stakeholder alignment"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:19.897Z",
+   "usage": {
+    "input": 3291,
+    "output": 247,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/boosta/jobs/motion-designer-embody-3882993897": {
+   "id": "himalayas:https://himalayas.app/companies/boosta/jobs/motion-designer-embody-3882993897",
+   "skills": [
+    "Motion design",
+    "Storytelling",
+    "Ad creatives",
+    "Visual design",
+    "Creativity"
+   ],
+   "tools": [
+    "Adobe After Effects",
+    "Adobe Photoshop",
+    "Kling",
+    "VEO",
+    "Higgsfield",
+    "Suno",
+    "ElevenLabs",
+    "Lovart",
+    "CapCut",
+    "Asana",
+    "Seadance",
+    "Wan",
+    "Flow",
+    "Magnific",
+    "Veed",
+    "HeyGen"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Strong communication",
+    "Open to feedback",
+    "Proactive and self-organized",
+    "Fast learner",
+    "Team player",
+    "Takes initiative",
+    "Delivers on time",
+    "Strategic thinking"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:19.909Z",
+   "usage": {
+    "input": 1484,
+    "output": 234,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sunco-com/jobs/graphic-designer-1701474941": {
+   "id": "himalayas:https://himalayas.app/companies/sunco-com/jobs/graphic-designer-1701474941",
+   "skills": [
+    "Visual design",
+    "Logo design",
+    "Brand identity",
+    "Style guide development",
+    "Design systems",
+    "Layout",
+    "Typography",
+    "Color theory",
+    "Visual hierarchy",
+    "Print production",
+    "Iconography",
+    "Social media design"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Illustrator",
+    "Photoshop",
+    "InDesign",
+    "Adobe XD",
+    "Figma"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Bachelor's degree in graphic design, visual communication, or related field",
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Amazon and Shopify PDP experience",
+    "Ecommerce creative experience",
+    "Performance marketing design",
+    "Basic UX and UI knowledge",
+    "Pacific Time overlap",
+    "Reliable internet and private workstation",
+    "Print vendor collaboration"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.082Z",
+   "usage": {
+    "input": 2651,
+    "output": 274,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sixfold/jobs/design-lead-ai-underwriter-p-c": {
+   "id": "himalayas:https://himalayas.app/companies/sixfold/jobs/design-lead-ai-underwriter-p-c",
+   "skills": [
+    "Product thinking",
+    "User research",
+    "Interaction design",
+    "Prototyping",
+    "Design systems",
+    "Usability testing",
+    "Stakeholder management",
+    "Mentoring",
+    "AI product design",
+    "Data-informed design",
+    "Information architecture",
+    "Service blueprinting"
+   ],
+   "tools": [
+    "Coding agents"
+   ],
+   "experienceLevel": "staff/principal",
+   "yearsMin": 10,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Lead-level AI B2B workflow experience",
+    "P&C underwriting experience preferred",
+    "Customer evidence-driven decisions",
+    "Systems-building mindset",
+    "Works within +/-3 hours of Eastern time",
+    "US work authorisation required"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.536Z",
+   "usage": {
+    "input": 2819,
+    "output": 220,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/cent-capital/jobs/product-designer-ux-researcher-intern": {
+   "id": "himalayas:https://himalayas.app/companies/cent-capital/jobs/product-designer-ux-researcher-intern",
+   "skills": [
+    "Prototyping",
+    "User research",
+    "Usability testing",
+    "Interaction design",
+    "Wireframing",
+    "User flows",
+    "Visual design",
+    "Data-informed design"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Self-taught welcome",
+    "No prior internship needed",
+    "Remote work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.603Z",
+   "usage": {
+    "input": 1225,
+    "output": 137,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/certara/jobs/senior-product-designer": {
+   "id": "himalayas:https://himalayas.app/companies/certara/jobs/senior-product-designer",
+   "skills": [
+    "Product design",
+    "Complex domain design",
+    "Interaction design",
+    "Design systems",
+    "Prototyping",
+    "Workflow automation design",
+    "Requirements refinement",
+    "Stakeholder collaboration",
+    "User problem definition",
+    "Design without user data"
+   ],
+   "tools": [
+    "Figma",
+    "Claude Code"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": "Bachelor's degree in design, human-computer interaction, or related field (or equivalent experience)",
+   "languages": [],
+   "other": [
+    "New product from concept to release",
+    "Enterprise, scientific, or regulated software experience",
+    "Not a UI-only designer",
+    "Not mobile, marketing, or website design",
+    "Comfort with ambiguity",
+    "Strong product partnership",
+    "Iterative development experience",
+    "AI prototyping experience or willingness to learn"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.779Z",
+   "usage": {
+    "input": 1825,
+    "output": 261,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/pack-com/jobs/digital-illustrator-igaming-asset-design-latam": {
+   "id": "himalayas:https://himalayas.app/companies/pack-com/jobs/digital-illustrator-igaming-asset-design-latam",
+   "skills": [
+    "Digital illustration",
+    "3D asset rendering",
+    "Game art",
+    "Lighting and shading",
+    "Texturing",
+    "Iconography",
+    "Style adaptability",
+    "Vector asset export",
+    "Gaming aesthetics",
+    "Motion design"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Procreate",
+    "Clip Studio Paint",
+    "Figma",
+    "Blender",
+    "Cinema4D",
+    "Spline",
+    "After Effects",
+    "Rive",
+    "Lottie"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Gaming culture knowledge",
+    "Loot-box mechanics familiarity",
+    "iGaming domain",
+    "Remote Argentina"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.845Z",
+   "usage": {
+    "input": 1451,
+    "output": 236,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:product-designer-london-54816": {
+   "id": "arbeitnow:product-designer-london-54816",
+   "skills": [
+    "UX research",
+    "Interaction design",
+    "Information architecture",
+    "Usability testing",
+    "Visual design",
+    "Design systems",
+    "Prototyping",
+    "Product thinking",
+    "Accessibility",
+    "Mentoring"
+   ],
+   "tools": [
+    "Figma",
+    "HTML/CSS",
+    "React"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Cross-functional collaboration",
+    "AI tools fluency",
+    "Hybrid London",
+    "Portfolio video walkthrough",
+    "Design system governance"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.937Z",
+   "usage": {
+    "input": 3083,
+    "output": 184,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/newlab/jobs/freelance-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/newlab/jobs/freelance-graphic-designer",
+   "skills": [
+    "Brand identity",
+    "Visual design",
+    "Print production",
+    "Illustration",
+    "Motion design",
+    "Video editing",
+    "Storytelling",
+    "3D modelling",
+    "Graphic design"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Figma",
+    "After Effects",
+    "Premiere Pro",
+    "Final Cut"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 4,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Strong graphic design portfolio",
+    "Motion or video samples",
+    "Remote work independence",
+    "Vendor file preparation",
+    "Cross-disciplinary cultural knowledge",
+    "Freelance part-time availability"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:20.991Z",
+   "usage": {
+    "input": 972,
+    "output": 206,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/ten-adams/jobs/associate-creative-director-art-direction-design": {
+   "id": "himalayas:https://himalayas.app/companies/ten-adams/jobs/associate-creative-director-art-direction-design",
+   "skills": [
+    "Art direction",
+    "Visual direction",
+    "Campaign platforms",
+    "Brand identity",
+    "Design systems",
+    "Typography",
+    "Composition",
+    "Photography direction",
+    "Illustration direction",
+    "Motion design",
+    "Concept development",
+    "Team direction",
+    "Mentoring",
+    "Client presentation"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Figma"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 7,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio of multi-channel campaigns",
+    "Healthcare industry focus",
+    "Print, digital, video production knowledge",
+    "Brand over personal style"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:21.616Z",
+   "usage": {
+    "input": 968,
+    "output": 204,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/pack-com/jobs/digital-illustrator-igaming-asset-design-eu": {
+   "id": "himalayas:https://himalayas.app/companies/pack-com/jobs/digital-illustrator-igaming-asset-design-eu",
+   "skills": [
+    "Digital illustration",
+    "3D asset rendering",
+    "Game art",
+    "Style adaptability",
+    "Iconography",
+    "Lighting and shading",
+    "Texturing",
+    "Motion design",
+    "UI asset creation",
+    "Vector export"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Procreate",
+    "Clip Studio Paint",
+    "Figma",
+    "Blender",
+    "Cinema4D",
+    "Spline",
+    "After Effects",
+    "Rive",
+    "Lottie"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Gaming culture knowledge",
+    "Loot-box mechanics familiarity",
+    "CS2 skin marketplace familiarity",
+    "Dark-mode UI experience",
+    "Layer file organisation",
+    "Remote work in Spain"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:21.703Z",
+   "usage": {
+    "input": 1448,
+    "output": 259,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/hero-software/jobs/senior-art-director-w-m-d": {
+   "id": "himalayas:https://himalayas.app/companies/hero-software/jobs/senior-art-director-w-m-d",
+   "skills": [
+    "Visual design",
+    "Art direction",
+    "Creative direction",
+    "Key visuals",
+    "Layouts",
+    "Typography",
+    "Brand identity",
+    "Photo direction",
+    "Design systems",
+    "Conceptual thinking",
+    "Design critique",
+    "Mentoring"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "AI tools"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "German",
+    "English",
+    "Dutch"
+   ],
+   "other": [
+    "Portfolio of campaigns from idea to execution",
+    "B2B or software product experience",
+    "Shoot experience preferred",
+    "German C1 minimum",
+    "Remote work experience",
+    "Strong written and verbal feedback"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:21.884Z",
+   "usage": {
+    "input": 2215,
+    "output": 221,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/focus-lab/jobs/brand-ui-designer": {
+   "id": "himalayas:https://himalayas.app/companies/focus-lab/jobs/brand-ui-designer",
+   "skills": [
+    "Brand identity",
+    "Visual design",
+    "Responsive web design",
+    "Ui kit construction",
+    "Design systems",
+    "Client presentation",
+    "Stakeholder management",
+    "Visual research",
+    "Typography",
+    "Brand guidelines",
+    "Auto layout",
+    "Components and variants",
+    "Variables and styles",
+    "Responsive design",
+    "File architecture",
+    "AI-enhanced design"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Illustrator",
+    "InDesign",
+    "Photoshop",
+    "Claude"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 4,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Figma file required",
+    "AI portfolio example required",
+    "B2B brand experience",
+    "Independent client leadership",
+    "Eastern Time overlap",
+    "Six-hour overlap for contractors",
+    "Remote US or international contractors"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:21.908Z",
+   "usage": {
+    "input": 3690,
+    "output": 271,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/dotyeti-design/jobs/assistant-art-director": {
+   "id": "himalayas:https://himalayas.app/companies/dotyeti-design/jobs/assistant-art-director",
+   "skills": [
+    "Branding",
+    "Marketing campaigns",
+    "Key visuals",
+    "Visual design",
+    "Brand identity",
+    "Stakeholder management",
+    "Presenting concepts",
+    "Attention to detail",
+    "Ideation",
+    "Brand consistency"
+   ],
+   "tools": [
+    "Figma",
+    "InDesign",
+    "Illustrator",
+    "Photoshop",
+    "AI workflows"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Startup experience preferred",
+    "Design agency experience preferred",
+    "Time zone Argentina",
+    "Flexible working hours",
+    "Leadership or senior design role",
+    "MSME and corporate clients experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:21.972Z",
+   "usage": {
+    "input": 1213,
+    "output": 220,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/everyday-massive/jobs/senior-graphic-designer": {
+   "id": "himalayas:https://himalayas.app/companies/everyday-massive/jobs/senior-graphic-designer",
+   "skills": [
+    "Visual design",
+    "Brand identity",
+    "Typography",
+    "Design systems",
+    "Accessibility",
+    "Storytelling",
+    "Motion design",
+    "Layout design",
+    "Communication design",
+    "Information design"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Figma"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Cross-format design work",
+    "Behaviour change experience",
+    "Collaborative fast-moving teams",
+    "Feedback-driven mindset",
+    "Learning and internal communications experience",
+    "Safety sector experience",
+    "Complex B2B environments"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:22.162Z",
+   "usage": {
+    "input": 1539,
+    "output": 203,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-motion-designer-m-w-d-fur-ubersetzungen-deutsch-englisch-fur": {
+   "id": "himalayas:https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-motion-designer-m-w-d-fur-ubersetzungen-deutsch-englisch-fur",
+   "skills": [
+    "Video editing",
+    "2D animation",
+    "Motion design",
+    "Visual storytelling",
+    "Footage research",
+    "Asset optimisation",
+    "Text and graphics adaptation",
+    "Voice-over editing",
+    "Source integration",
+    "Aesthetic sense"
+   ],
+   "tools": [
+    "Premiere Pro",
+    "After Effects",
+    "Blender"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Freelance contract",
+    "Documentary content interest",
+    "Self-directed and reliable",
+    "Team player",
+    "Remote work"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:22.276Z",
+   "usage": {
+    "input": 2093,
+    "output": 187,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/zoo-corporation/jobs/designer": {
+   "id": "himalayas:https://himalayas.app/companies/zoo-corporation/jobs/designer",
+   "skills": [
+    "Interaction design",
+    "Visual design",
+    "Design systems",
+    "Usability testing",
+    "User research",
+    "Prototyping",
+    "Storytelling",
+    "Typography",
+    "Brand identity",
+    "Motion design",
+    "Illustration",
+    "Wireframing"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "InDesign",
+    "After Effects"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 4,
+   "yearsMax": null,
+   "education": "Bachelor's degree in Design, Marketing, Engineering, or related field (or equivalent experience)",
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Technical product experience",
+    "AI tools for design workflows",
+    "Startup environment comfort",
+    "Remote US",
+    "Developer tools experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:22.806Z",
+   "usage": {
+    "input": 1994,
+    "output": 242,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/kirin/jobs/freelance-industrial-designer-9193978233": {
+   "id": "himalayas:https://himalayas.app/companies/kirin/jobs/freelance-industrial-designer-9193978233",
+   "skills": [
+    "Industrial design",
+    "Consumer hardware design",
+    "Form design",
+    "CMF",
+    "Design for manufacturing",
+    "Materials knowledge",
+    "Rendering",
+    "Sketching"
+   ],
+   "tools": [
+    "CAD"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Industrial design or related field",
+   "languages": [],
+   "other": [
+    "Consumer electronics experience",
+    "Small hardware experience",
+    "Works independently",
+    "Factory communication",
+    "Freelance availability"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.018Z",
+   "usage": {
+    "input": 691,
+    "output": 160,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/satellite-office/jobs/senior-graphic-brand-artist-creative-digital-content": {
+   "id": "himalayas:https://himalayas.app/companies/satellite-office/jobs/senior-graphic-brand-artist-creative-digital-content",
+   "skills": [
+    "Brand identity",
+    "Typography",
+    "Motion design",
+    "Storytelling",
+    "Visual design",
+    "Campaign development",
+    "Layout design",
+    "Print production",
+    "Social content creation",
+    "Photography art direction",
+    "Brand guidelines",
+    "Templates design"
+   ],
+   "tools": [
+    "Adobe Photoshop",
+    "Adobe Illustrator",
+    "Adobe InDesign",
+    "Premiere Pro",
+    "After Effects",
+    "Canva",
+    "Asana",
+    "Adobe Firefly"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": "Design qualification or equivalent professional experience",
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Premium Australian brand experience",
+    "Hospitality or entertainment experience",
+    "Australian advertising standards knowledge",
+    "Presentation skills",
+    "Manages competing briefs",
+    "Deadline-driven independent delivery"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.113Z",
+   "usage": {
+    "input": 792,
+    "output": 275,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/good-business-lab/jobs/design-consultant": {
+   "id": "himalayas:https://himalayas.app/companies/good-business-lab/jobs/design-consultant",
+   "skills": [
+    "Systems thinking",
+    "Design research",
+    "Service design",
+    "Product design",
+    "Workshop facilitation",
+    "Visual communication",
+    "Design writing",
+    "Prototyping",
+    "User research",
+    "Stakeholder management",
+    "Sketching",
+    "Storytelling"
+   ],
+   "tools": [],
+   "experienceLevel": "junior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Graduation in 2025 or 2026 from a design degree (product, service, new media, interaction, or strategic design management)",
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Cover letter required",
+    "Completed assignment required",
+    "Independent problem-solving",
+    "Interest in labour and livelihoods",
+    "Manufacturing or workers' community exposure",
+    "Remote, Delhi or Bangalore preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.176Z",
+   "usage": {
+    "input": 2185,
+    "output": 242,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/investengine/jobs/product-design-lead": {
+   "id": "himalayas:https://himalayas.app/companies/investengine/jobs/product-design-lead",
+   "skills": [
+    "Product design",
+    "Design systems",
+    "Interaction design",
+    "User research",
+    "Accessibility",
+    "Hypothesis-driven design",
+    "Design critique",
+    "Stakeholder management",
+    "Mentoring",
+    "Information architecture",
+    "Front-end coding",
+    "Data-informed design"
+   ],
+   "tools": [
+    "Storybook",
+    "GitHub"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Player-coach leadership",
+    "Practical AI design task",
+    "Experience in financial services",
+    "Regulated environment experience",
+    "Use AI daily",
+    "Remote within Europe"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.194Z",
+   "usage": {
+    "input": 1703,
+    "output": 206,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-15206": {
+   "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-15206",
+   "skills": [
+    "Product design",
+    "Interaction design",
+    "Visual design",
+    "User research",
+    "Design systems",
+    "Accessibility",
+    "Stakeholder management",
+    "Mobile interaction design",
+    "Data-informed design",
+    "Visual craft"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": 4,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Complex multi-step flow ownership",
+    "Native iOS/Android mobile experience",
+    "Fintech or regulated industry experience",
+    "Lending, payments, or KYC experience",
+    "Regular use of AI tools"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.340Z",
+   "usage": {
+    "input": 1958,
+    "output": 193,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/atomic-hr/jobs/senior-product-designer-web-mobile-govtech-saas": {
+   "id": "himalayas:https://himalayas.app/companies/atomic-hr/jobs/senior-product-designer-web-mobile-govtech-saas",
+   "skills": [
+    "0-to-1 product design",
+    "Information architecture",
+    "Data-dense interface design",
+    "Mobile design",
+    "Web design",
+    "Design systems",
+    "Design principles",
+    "Critique facilitation",
+    "Problem scoping",
+    "Accessibility",
+    "Portfolio"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Early-stage startup experience",
+    "B2B SaaS experience",
+    "Portfolio showing process and post-launch learning",
+    "Comfort with ambiguity",
+    "Overlap with US hours",
+    "Experience designing for field or government users",
+    "WCAG 2.1 AA experience preferred",
+    "AI product design experience preferred",
+    "Architecture, urban planning or engineering background preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.687Z",
+   "usage": {
+    "input": 1157,
+    "output": 246,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/the-global-talent-co/jobs/motion-graphics-designer-product-editorial": {
+   "id": "himalayas:https://himalayas.app/companies/the-global-talent-co/jobs/motion-graphics-designer-product-editorial",
+   "skills": [
+    "Motion graphics",
+    "Animation principles",
+    "Typography",
+    "Visual storytelling",
+    "Visual design",
+    "Brand identity"
+   ],
+   "tools": [
+    "Adobe After Effects",
+    "Adobe Premiere Pro",
+    "Figma",
+    "AI video production tools"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Product and editorial work",
+    "AI-enabled production workflow",
+    "Multiple projects in parallel",
+    "SaaS or legal tech experience nice to have"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.722Z",
+   "usage": {
+    "input": 991,
+    "output": 184,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/sourcewhale-ltd/jobs/senior-freelance-brand-digital-designer": {
+   "id": "himalayas:https://himalayas.app/companies/sourcewhale-ltd/jobs/senior-freelance-brand-digital-designer",
+   "skills": [
+    "Brand identity",
+    "Visual design",
+    "Website design",
+    "Design systems",
+    "Typography",
+    "Accessibility",
+    "Storytelling",
+    "Illustration",
+    "Motion design",
+    "Prototyping",
+    "Design QA",
+    "Visual hierarchy"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "B2B SaaS experience",
+    "UK or EU based",
+    "Freelance availability",
+    "Product imagery experience",
+    "Marketing campaign creative",
+    "Developer collaboration",
+    "Animation skills nice to have",
+    "AI-assisted design nice to have",
+    "Video storyboarding nice to have"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:23.866Z",
+   "usage": {
+    "input": 1213,
+    "output": 233,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/the-global-talent-co/jobs/senior-graphic-designer-graphic-design-project-coordination": {
+   "id": "himalayas:https://himalayas.app/companies/the-global-talent-co/jobs/senior-graphic-designer-graphic-design-project-coordination",
+   "skills": [
+    "Graphic design",
+    "Brand identity",
+    "Design systems",
+    "Project coordination",
+    "Attention to detail",
+    "UI principles",
+    "Stakeholder management"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Asana",
+    "AI-enabled design tools"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Strong portfolio required",
+    "Digital and print work",
+    "SaaS or legal tech experience nice to have",
+    "Figma components and auto layout",
+    "Structured process-driven environment"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.194Z",
+   "usage": {
+    "input": 995,
+    "output": 185,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/grupo-sbf/jobs/product-designer-pleno": {
+   "id": "himalayas:https://himalayas.app/companies/grupo-sbf/jobs/product-designer-pleno",
+   "skills": [
+    "Product design",
+    "Discovery",
+    "Delivery",
+    "Information architecture",
+    "Visual design",
+    "UX writing",
+    "User research",
+    "Usability testing",
+    "Workshop facilitation",
+    "Journey mapping",
+    "Accessibility",
+    "Co-creation",
+    "Service design"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Completed higher education (curso superior completo)",
+   "languages": [
+    "Portuguese"
+   ],
+   "other": [
+    "Agile team experience",
+    "Data-informed decisions",
+    "Design system usage",
+    "Product squad collaboration",
+    "Qualitative and quantitative research"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.254Z",
+   "usage": {
+    "input": 1453,
+    "output": 198,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/dripify/jobs/video-editor-motion-designer": {
+   "id": "himalayas:https://himalayas.app/companies/dripify/jobs/video-editor-motion-designer",
+   "skills": [
+    "Video editing",
+    "Motion design",
+    "Colour grading",
+    "Audio clean-up",
+    "Green-screen keying",
+    "Screen recording",
+    "Storytelling",
+    "Visual design",
+    "Thumbnail design",
+    "On-set coaching",
+    "Retention analysis",
+    "Attention to detail"
+   ],
+   "tools": [
+    "Premiere Pro",
+    "After Effects",
+    "DaVinci Resolve",
+    "Claude Motion",
+    "Higgsfield",
+    "Magnific",
+    "Adobe Podcast",
+    "Blender",
+    "Cinema 4D",
+    "YouTube Studio"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "YouTube channel experience",
+    "Ongoing series editing",
+    "AI tools daily use",
+    "B2 English or higher",
+    "Remote from Ukraine",
+    "B2B SaaS experience preferred",
+    "Channel growth numbers preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.350Z",
+   "usage": {
+    "input": 1347,
+    "output": 288,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/quartermaster/jobs/brand-designer": {
+   "id": "himalayas:https://himalayas.app/companies/quartermaster/jobs/brand-designer",
+   "skills": [
+    "Brand identity",
+    "Visual design",
+    "Design systems",
+    "Typography",
+    "Motion design",
+    "Storytelling",
+    "Mentoring",
+    "Prototyping"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Canva",
+    "PowerPoint",
+    "Keynote",
+    "Claude"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 4,
+   "yearsMax": 10,
+   "education": "Bachelor's in Graphic Design, Visual Communications, Fine Arts, or related field (or equivalent experience)",
+   "languages": [],
+   "other": [
+    "Brand design portfolio required",
+    "Shipped campaign work",
+    "Systems mindset",
+    "Claude AI workflow experience",
+    "Onsite Arlington VA",
+    "Maritime or defense brand experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.508Z",
+   "usage": {
+    "input": 1340,
+    "output": 238,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:architecture-design-lead-emea-london-413913": {
+   "id": "arbeitnow:architecture-design-lead-emea-london-413913",
+   "skills": [
+    "Design standards",
+    "Spatial design",
+    "Concept development",
+    "Stakeholder management",
+    "Team management",
+    "Project management",
+    "Creative design",
+    "Design management"
+   ],
+   "tools": [
+    "Revit",
+    "AutoCAD",
+    "SketchUp"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 8,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Building codes knowledge",
+    "European regulations knowledge",
+    "Managing external consultants",
+    "Attention to detail",
+    "Tight deadline management"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.821Z",
+   "usage": {
+    "input": 860,
+    "output": 165,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/wilcore-technologies-inc/jobs/service-designer": {
+   "id": "himalayas:https://himalayas.app/companies/wilcore-technologies-inc/jobs/service-designer",
+   "skills": [
+    "Service blueprinting",
+    "Change management",
+    "Process improvement",
+    "Stakeholder management",
+    "Service design",
+    "Automation identification",
+    "Kpi monitoring",
+    "Feedback loop design",
+    "Documentation",
+    "Workflow optimization"
+   ],
+   "tools": [
+    "CRM"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 10,
+   "yearsMax": null,
+   "education": "Bachelor's degree in a relevant field",
+   "languages": [],
+   "other": [
+    "Federal Public Trust clearance",
+    "US work authorisation",
+    "Continental US residence",
+    "Eastern Time meeting availability",
+    "Federal health domain",
+    "Contract contingent role",
+    "Designing end-to-end services",
+    "Remote US position"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.868Z",
+   "usage": {
+    "input": 1449,
+    "output": 213,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/virtuos/jobs/senior-pve-level-designer-aaa": {
+   "id": "himalayas:https://himalayas.app/companies/virtuos/jobs/senior-pve-level-designer-aaa",
+   "skills": [
+    "Level design",
+    "Game systems design",
+    "Storytelling",
+    "Mentoring"
+   ],
+   "tools": [
+    "Unreal Engine"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "AAA game production experience",
+    "Cross-disciplinary collaboration",
+    "Remote (Ukraine)"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:24.974Z",
+   "usage": {
+    "input": 197,
+    "output": 124,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/bjak/jobs/malaysia-creative-director-7484046999": {
+   "id": "himalayas:https://himalayas.app/companies/bjak/jobs/malaysia-creative-director-7484046999",
+   "skills": [
+    "Brand identity",
+    "Brand strategy",
+    "Creative direction",
+    "Storytelling",
+    "Campaign development",
+    "Branding",
+    "Typography",
+    "Digital content strategy",
+    "Stakeholder management",
+    "Team leadership",
+    "Mentoring"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Figma",
+    "Canva"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 4,
+   "yearsMax": 6,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Malaysia hybrid 3 days",
+    "Fintech experience bonus",
+    "E-commerce experience bonus",
+    "Agency or fast-growth preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:25.459Z",
+   "usage": {
+    "input": 1328,
+    "output": 207,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/emerald-zebra/jobs/lead-product-designer-fintech-remote": {
+   "id": "himalayas:https://himalayas.app/companies/emerald-zebra/jobs/lead-product-designer-fintech-remote",
+   "skills": [
+    "Design systems",
+    "Visual design",
+    "Product thinking",
+    "User research",
+    "Usability testing",
+    "Interaction design",
+    "Stakeholder management",
+    "Mentoring",
+    "Data-informed design",
+    "Prototyping",
+    "Service blueprinting",
+    "Accessibility"
+   ],
+   "tools": [],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Led design team",
+    "Live product modernisation portfolio",
+    "Trading or financial product experience",
+    "Web or desktop application design",
+    "Jobs to be done approach",
+    "0-to-1 product work",
+    "Loyalty or gamification asset",
+    "Experimentation infrastructure asset",
+    "Commercial and engineering influence"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:25.635Z",
+   "usage": {
+    "input": 1322,
+    "output": 227,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/quilr-inc/jobs/brand-designer": {
+   "id": "himalayas:https://himalayas.app/companies/quilr-inc/jobs/brand-designer",
+   "skills": [
+    "Visual design",
+    "Brand identity",
+    "Typography",
+    "Motion design",
+    "Illustration",
+    "Data visualization",
+    "Iconography",
+    "Storytelling",
+    "Campaign design",
+    "Layout",
+    "Print production",
+    "Responsive design",
+    "Templates design system",
+    "Concept development"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Illustrator",
+    "Photoshop",
+    "After Effects",
+    "Premiere",
+    "HTML/CSS",
+    "Webflow",
+    "Framer",
+    "Midjourney",
+    "Runway",
+    "Firefly"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Degree in graphic, communication, interaction or motion design, or equivalent self-taught portfolio",
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Exceptional visual taste",
+    "Creative leadership",
+    "Generative AI workflow experience plus",
+    "Front-end sense plus",
+    "Rigor and speed under deadlines",
+    "Remote or SF Bay Area",
+    "Path to full-time conversion"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:25.765Z",
+   "usage": {
+    "input": 1659,
+    "output": 315,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/jerry/jobs/head-of-creative-2530704715": {
+   "id": "himalayas:https://himalayas.app/companies/jerry/jobs/head-of-creative-2530704715",
+   "skills": [
+    "Video creative",
+    "Scriptwriting",
+    "Concepting",
+    "Editing",
+    "Performance creative",
+    "Creative direction",
+    "Team building",
+    "Hiring",
+    "Mentoring",
+    "Testing frameworks",
+    "Hook and angle development",
+    "Brand quality",
+    "AI workflows",
+    "Creative strategy",
+    "Multi-product launches"
+   ],
+   "tools": [
+    "TikTok Ads",
+    "Meta Ads",
+    "YouTube Ads",
+    "CTV",
+    "Generative AI tools",
+    "AI agents"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 8,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Player-coach leadership",
+    "Performance agency or growth team experience",
+    "Portfolio required",
+    "Measured performance metrics focus",
+    "Multi-product creative range",
+    "Launching new product from zero",
+    "Remote US",
+    "Insurance or consumer finance interest"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:25.830Z",
+   "usage": {
+    "input": 3481,
+    "output": 273,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/array-marketing/jobs/creative-industrial-designer": {
+   "id": "himalayas:https://himalayas.app/companies/array-marketing/jobs/creative-industrial-designer",
+   "skills": [
+    "Industrial design",
+    "Conceptualization",
+    "Visualization",
+    "Design for production",
+    "Presentation",
+    "Client presentation",
+    "Form and proportion",
+    "Manufacturing awareness",
+    "Collaboration",
+    "Portfolio"
+   ],
+   "tools": [
+    "SolidWorks",
+    "Rhino",
+    "Adobe Illustrator",
+    "Photoshop",
+    "InDesign",
+    "KeyShot",
+    "SOLIDWORKS Visualize"
+   ],
+   "experienceLevel": "junior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Work samples required",
+    "Remote USA Eastern Time",
+    "AI-enabled design tools",
+    "Occasional Toronto office visits"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:25.995Z",
+   "usage": {
+    "input": 2398,
+    "output": 224,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:freelancer-ux-ui-designer-design-engineer-amsterdam-234552": {
+   "id": "arbeitnow:freelancer-ux-ui-designer-design-engineer-amsterdam-234552",
+   "skills": [
+    "Interaction design",
+    "User research",
+    "Prototyping",
+    "Design systems",
+    "Usability testing",
+    "Data-informed design",
+    "Front-end coding",
+    "Information architecture"
+   ],
+   "tools": [
+    "Figma",
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Vercel",
+    "Claude Code",
+    "Cursor",
+    "v0",
+    "Sanity",
+    "Contentful",
+    "Payload"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 2,
+   "yearsMax": 4,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio with live links required",
+    "Shipped web work",
+    "Conversion-driven e-commerce experience",
+    "Startup experience",
+    "CRO and A/B testing",
+    "Headless CMS setup",
+    "Analytics and tracking scripts",
+    "DNS and domain management"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:26.018Z",
+   "usage": {
+    "input": 1399,
+    "output": 239,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/jerry/jobs/creative-director-growth": {
+   "id": "himalayas:https://himalayas.app/companies/jerry/jobs/creative-director-growth",
+   "skills": [
+    "Video creative direction",
+    "Performance creative",
+    "Scriptwriting",
+    "Video editing",
+    "Creative team leadership",
+    "Hiring and talent development",
+    "Systems design",
+    "Testing frameworks",
+    "Creative strategy",
+    "Hook and angle development",
+    "Team building",
+    "Cross-product creative"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "TikTok Ads",
+    "Meta Ads",
+    "YouTube Ads"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 8,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Player-coach leadership experience",
+    "Portfolio of performance video",
+    "Proven paid channel results",
+    "Multi-product creative experience",
+    "AI generative tools fluency",
+    "Startup or product launch experience",
+    "Remote US residence required",
+    "Full-time salaried role"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:26.343Z",
+   "usage": {
+    "input": 3483,
+    "output": 258,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems": {
+   "id": "himalayas:https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
+   "skills": [
+    "Design systems",
+    "Information architecture",
+    "Interaction design",
+    "Prototyping",
+    "Information design",
+    "Data-informed design",
+    "Accessibility",
+    "Visual design",
+    "Stakeholder management",
+    "Product thinking",
+    "Technical writing",
+    "Design tokens"
+   ],
+   "tools": [
+    "Claude",
+    "Figma",
+    "Tailwind",
+    "CSS variables"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "AI-native workflow",
+    "Design system ownership 2+ years",
+    "B2B security or privacy background",
+    "Work from United States",
+    "Dashboard and data-heavy UI experience",
+    "PDF report design experience",
+    "Radix headless components familiarity",
+    "Motion and data visualization"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:26.857Z",
+   "usage": {
+    "input": 2905,
+    "output": 241,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "greenhouse:whalar:6290589004": {
+   "id": "greenhouse:whalar:6290589004",
+   "skills": [
+    "Storytelling",
+    "Motion graphics",
+    "Animated typography",
+    "Sound design",
+    "Color correction",
+    "Grading",
+    "Social-first editing",
+    "High-retention editing",
+    "Creator culture",
+    "Presentation skills",
+    "Stakeholder management",
+    "Project management"
+   ],
+   "tools": [
+    "Adobe Premiere Pro",
+    "After Effects",
+    "DaVinci Resolve",
+    "Photoshop"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 6,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Editing portfolio required",
+    "Social media passion",
+    "Hybrid work London",
+    "Entrepreneurial mindset",
+    "Multi-project organisation",
+    "Platform-specific delivery standards"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:26.888Z",
+   "usage": {
+    "input": 2061,
+    "output": 222,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/compsych/jobs/senior-product-designer": {
+   "id": "himalayas:https://himalayas.app/companies/compsych/jobs/senior-product-designer",
+   "skills": [
+    "Product design",
+    "Design leadership",
+    "UX design",
+    "User research",
+    "Journey mapping",
+    "Service blueprinting",
+    "Prototyping",
+    "Storytelling",
+    "Mentoring",
+    "Design systems",
+    "Accessibility",
+    "Mobile design"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "AI tool fluency",
+    "LLM capabilities knowledge",
+    "Agile delivery experience",
+    "Behavioral health or regulated industry",
+    "WCAG 2.2 knowledge",
+    "Portfolio required",
+    "Design crit participation",
+    "Mission-driven mindset"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:26.993Z",
+   "usage": {
+    "input": 2072,
+    "output": 212,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/atlassian/jobs/principal-product-designer-service-collection": {
+   "id": "himalayas:https://himalayas.app/companies/atlassian/jobs/principal-product-designer-service-collection",
+   "skills": [
+    "Systems design",
+    "Interaction design",
+    "Visual design",
+    "Prototyping",
+    "Research synthesis",
+    "Mentoring",
+    "Accessibility",
+    "Stakeholder management",
+    "Design systems",
+    "Product thinking"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "experienceLevel": "staff/principal",
+   "yearsMin": 12,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Cross-functional leadership",
+    "Influence senior leaders",
+    "AI-native product experience",
+    "SaaS commerce mechanics",
+    "Design community contributions"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:27.218Z",
+   "usage": {
+    "input": 2121,
+    "output": 181,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:werkstudent-grafikdesign-visual-content-berlin-377070": {
+   "id": "arbeitnow:werkstudent-grafikdesign-visual-content-berlin-377070",
+   "skills": [
+    "Visual design",
+    "Graphic design",
+    "Layout design",
+    "Creative testing",
+    "Paid social creatives",
+    "Video editing",
+    "Infographic design",
+    "Brand identity",
+    "Social media planning",
+    "Communication"
+   ],
+   "tools": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "InDesign",
+    "Premiere Pro",
+    "CapCut",
+    "Meta Business Suite",
+    "Later",
+    "Buffer"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Enrolled as full-time student at a German university",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Werkstudent position",
+    "Hybrid work Berlin",
+    "Full-time student enrolment required",
+    "Advertising regulation experience",
+    "Hands-on mentality",
+    "Stakeholder communication"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:27.317Z",
+   "usage": {
+    "input": 2090,
+    "output": 262,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:vp-of-design-geneva-london-england-united-kingdom-475201": {
+   "id": "arbeitnow:vp-of-design-geneva-london-england-united-kingdom-475201",
+   "skills": [
+    "Design leadership",
+    "Design strategy",
+    "Design systems",
+    "User research",
+    "UX/UI design",
+    "Service design",
+    "Brand identity",
+    "Visual design",
+    "Motion design",
+    "Stakeholder management",
+    "Mentoring",
+    "Prototyping",
+    "Usability testing",
+    "Accessibility"
+   ],
+   "tools": [],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 15,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "In-house experience at global tech company",
+    "Agency experience welcome",
+    "Scaling design organisations",
+    "Privacy-first design mindset",
+    "Executive-level influence"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:27.570Z",
+   "usage": {
+    "input": 2382,
+    "output": 200,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:pflichtpraktikum-im-bereich-grafikdesign-stuttgart-159320": {
+   "id": "arbeitnow:pflichtpraktikum-im-bereich-grafikdesign-stuttgart-159320",
+   "skills": [
+    "Visual design",
+    "Layout design",
+    "Conversion optimisation",
+    "Brand identity",
+    "Trend research",
+    "Feedback management",
+    "Attention to detail",
+    "Creative design",
+    "Stakeholder management"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "InDesign"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Enrolled student in graphic design or related field",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Enrolled student required",
+    "Amazon e-commerce knowledge nice-to-have",
+    "Hybrid work",
+    "Strong deadline adherence"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:27.713Z",
+   "usage": {
+    "input": 1522,
+    "output": 214,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/movement-strategy/jobs/senior-art-director": {
+   "id": "himalayas:https://himalayas.app/companies/movement-strategy/jobs/senior-art-director",
+   "skills": [
+    "Creative concepting",
+    "Social-first design",
+    "Visual direction",
+    "Copywriting",
+    "Campaign storytelling",
+    "Creative leadership",
+    "Presentation",
+    "Retail and lifestyle creative",
+    "Cross-functional collaboration",
+    "Project management",
+    "Feedback and mentoring",
+    "Craft and attention to detail"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "Premiere",
+    "After Effects"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": 8,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Social agency experience required",
+    "Portfolio required",
+    "Fully remote work",
+    "Retail or lifestyle experience preferred",
+    "Temp-to-perm",
+    "Pacific time zone hours"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.082Z",
+   "usage": {
+    "input": 2948,
+    "output": 245,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "greenhouse:asana:8318733": {
+   "id": "greenhouse:asana:8318733",
+   "skills": [
+    "Interaction design",
+    "Interface design",
+    "Design systems",
+    "People management",
+    "Coaching",
+    "Human-centered design",
+    "User research",
+    "Stakeholder management",
+    "Cross-functional collaboration",
+    "Product strategy",
+    "Mentoring",
+    "Data-informed design"
+   ],
+   "tools": [],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Complex web application experience",
+    "Native mobile experience",
+    "Curiosity about AI tools",
+    "Cross-time-zone collaboration",
+    "Hands-on design practice",
+    "Candid feedback mindset"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.231Z",
+   "usage": {
+    "input": 2053,
+    "output": 202,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/walmart-com/jobs/usa-senior-design-researcher": {
+   "id": "himalayas:https://himalayas.app/companies/walmart-com/jobs/usa-senior-design-researcher",
+   "skills": [
+    "User research",
+    "Usability testing",
+    "Stakeholder management",
+    "Storytelling",
+    "Data-informed design",
+    "Information architecture",
+    "Accessibility",
+    "Design thinking",
+    "Qualitative research",
+    "Quantitative research"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": "Bachelor's degree in UI/UX, design, computer science, IT, or related area (or 5 years' experience in lieu)",
+   "languages": [],
+   "other": [
+    "Market research experience",
+    "Business analysis experience",
+    "Vaccination evidence or accommodation",
+    "Retail industry experience preferred",
+    "WCAG 2.2 AA knowledge preferred",
+    "Master's degree preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.240Z",
+   "usage": {
+    "input": 2252,
+    "output": 230,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/here-now-health/jobs/product-manager-designer": {
+   "id": "himalayas:https://himalayas.app/companies/here-now-health/jobs/product-manager-designer",
+   "skills": [
+    "Product thinking",
+    "Interaction design",
+    "Prototyping",
+    "Copywriting",
+    "Design systems",
+    "Data-informed design",
+    "Front-end coding",
+    "Accessibility",
+    "Stakeholder management",
+    "AI product design"
+   ],
+   "tools": [
+    "Figma",
+    "Linear",
+    "Webflow",
+    "Slack"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": 5,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Healthcare experience preferred",
+    "Medicaid or behavioral health",
+    "Portfolio with product UI required",
+    "Ticket and spec writing",
+    "Daily AI tool use",
+    "Background check required",
+    "Private quiet workspace",
+    "Child welfare experience preferred"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.319Z",
+   "usage": {
+    "input": 1878,
+    "output": 218,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/necsws/jobs/senior-user-researcher-12-week-contract": {
+   "id": "himalayas:https://himalayas.app/companies/necsws/jobs/senior-user-researcher-12-week-contract",
+   "skills": [
+    "User research",
+    "Stakeholder management",
+    "Multidisciplinary collaboration",
+    "Health contexts"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "GDS experience required",
+    "Right to work UK",
+    "Vetting and references",
+    "Occupational health checks",
+    "DBS check possible",
+    "Remote UK",
+    "Start 4th January",
+    "12 week contract"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.527Z",
+   "usage": {
+    "input": 1153,
+    "output": 148,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/five9/jobs/conversational-designer-ai-services": {
+   "id": "himalayas:https://himalayas.app/companies/five9/jobs/conversational-designer-ai-services",
+   "skills": [
+    "Conversation design",
+    "Prompt engineering",
+    "NLU dialogue design",
+    "Voice experience design",
+    "Conversational testing",
+    "LLM evaluation",
+    "UX writing",
+    "Tool and action design",
+    "Knowledge grounding",
+    "Transcript analysis"
+   ],
+   "tools": [
+    "Google Dialogflow",
+    "Amazon Lex"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": 5,
+   "education": "Bachelor's degree in a relevant discipline or equivalent practical experience",
+   "languages": [],
+   "other": [
+    "Conversational AI experience required",
+    "Customer-facing application experience",
+    "Contact center or CCaaS experience",
+    "Production LLM or agentic experience",
+    "RAG or knowledge-based experience",
+    "Multilingual conversational design",
+    "High-volume customer service experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.596Z",
+   "usage": {
+    "input": 2540,
+    "output": 254,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-designer-london-419333": {
+   "id": "arbeitnow:senior-designer-london-419333",
+   "skills": [
+    "Art direction",
+    "Visual design",
+    "Typography",
+    "Brand identity",
+    "Motion design",
+    "Mentoring",
+    "Stakeholder management",
+    "Storytelling",
+    "Composition",
+    "Colour theory"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "InDesign",
+    "Photoshop",
+    "Illustrator",
+    "Figma"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Agency or studio experience required",
+    "Portfolio required",
+    "Conceptual thinking",
+    "Multi-media portfolio",
+    "Briefing stage involvement"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.616Z",
+   "usage": {
+    "input": 1871,
+    "output": 196,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-creative-team-london-178037": {
+   "id": "arbeitnow:senior-creative-team-london-178037",
+   "skills": [
+    "Copywriting",
+    "Art direction",
+    "Campaign concepting",
+    "Storytelling",
+    "Visual design",
+    "Mentoring",
+    "Client presentation",
+    "Case study writing",
+    "Medium-neutral thinking"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Shared portfolio required",
+    "Proven award-winning campaign track record",
+    "Copywriter and art director pair",
+    "Hybrid working London",
+    "Pitch and new business experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:28.780Z",
+   "usage": {
+    "input": 1912,
+    "output": 173,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:product-designer-berlin-168287": {
+   "id": "arbeitnow:product-designer-berlin-168287",
+   "skills": [
+    "Interaction design",
+    "Visual design",
+    "Design systems",
+    "Prototyping",
+    "Conversion design",
+    "Data-informed design",
+    "User research",
+    "Usability testing",
+    "Brand identity",
+    "Web design",
+    "Motion design",
+    "Lifecycle design"
+   ],
+   "tools": [
+    "Figma",
+    "Claude"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "German"
+   ],
+   "other": [
+    "Startup or scale-up experience",
+    "Portfolio required",
+    "A/B testing and analytics",
+    "Marketing design experience",
+    "Health or femtech background",
+    "Works with PM and engineers"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:29.178Z",
+   "usage": {
+    "input": 1177,
+    "output": 192,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:remote-senior-vfx-artist-netherlands-172432": {
+   "id": "arbeitnow:remote-senior-vfx-artist-netherlands-172432",
+   "skills": [
+    "Real-time VFX",
+    "Visual effects design",
+    "Effects implementation",
+    "Optimization",
+    "Animation",
+    "Physics simulation",
+    "Fluid simulation",
+    "Destruction VFX",
+    "Technical art"
+   ],
+   "tools": [
+    "Unreal Engine",
+    "Niagara",
+    "Houdini",
+    "PopcornFX"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Demo reel required",
+    "Game industry experience",
+    "Proprietary engine experience",
+    "Low-end hardware optimization",
+    "B2 English level",
+    "EU/UK remote, EU time zones",
+    "Strategy games player experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:29.388Z",
+   "usage": {
+    "input": 700,
+    "output": 218,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:junior-grafikdesigner-in-vollzeit-hamburg-169306": {
+   "id": "arbeitnow:junior-grafikdesigner-in-vollzeit-hamburg-169306",
+   "skills": [
+    "Visual design",
+    "Graphic design",
+    "Image editing",
+    "Campaign creatives",
+    "Layout design",
+    "Corporate design",
+    "Attention to detail",
+    "Teamwork",
+    "Self-discipline",
+    "Learning agility"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "Lightroom",
+    "Canva"
+   ],
+   "experienceLevel": "junior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Abgeschlossenes Studium, Ausbildung, or self-taught",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Agency experience preferred",
+    "Online marketing knowledge preferred",
+    "Handwerk industry knowledge preferred",
+    "Consulting knowledge preferred",
+    "Portfolio required"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:29.662Z",
+   "usage": {
+    "input": 2084,
+    "output": 239,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-webdesigner-vollzeit-hamburg-190594": {
+   "id": "arbeitnow:senior-webdesigner-vollzeit-hamburg-190594",
+   "skills": [
+    "Web design",
+    "UX/UI design",
+    "Graphic design",
+    "Corporate design",
+    "Performance optimisation",
+    "Online marketing",
+    "Campaign design",
+    "Quality assurance",
+    "Project management"
+   ],
+   "tools": [
+    "WordPress",
+    "Webflow",
+    "Onepage"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": "Completed degree or vocational training in web design/media design, or self-taught with proven experience",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Agency experience preferred",
+    "Corporate design adherence",
+    "Self-driven project ownership",
+    "Process optimisation mindset",
+    "Works under performance pressure"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:29.806Z",
+   "usage": {
+    "input": 2468,
+    "output": 214,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:werkstudentin-website-webdesign-marketing-tech-munich-146464": {
+   "id": "arbeitnow:werkstudentin-website-webdesign-marketing-tech-munich-146464",
+   "skills": [
+    "Webdesign",
+    "Website building",
+    "Landing page design",
+    "Conversion optimisation",
+    "Usability",
+    "Information architecture",
+    "Visual design",
+    "Layout",
+    "Mobile responsive design",
+    "Form setup",
+    "Tracking setup",
+    "Marketing automation",
+    "Documentation",
+    "Accessibility"
+   ],
+   "tools": [
+    "Webflow",
+    "Onepage",
+    "WordPress",
+    "Elementor",
+    "Figma",
+    "Canva",
+    "HTML/CSS",
+    "JavaScript",
+    "Google Tag Manager",
+    "Google Analytics",
+    "Google Ads",
+    "Meta Pixel",
+    "Zapier",
+    "Make",
+    "Brevo",
+    "Pipedrive"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Ongoing studies in media, design, marketing, communication, business, computer science, web development or comparable field",
+   "languages": [
+    "German"
+   ],
+   "other": [
+    "Werkstudent role",
+    "Munich office presence weekly",
+    "15-20 hours per week",
+    "Portfolio of websites or landing pages",
+    "Cookie consent testing",
+    "API and webhook experience a plus"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:29.872Z",
+   "usage": {
+    "input": 3071,
+    "output": 330,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:senior-grafikdesigner-in-vollzeit-hamburg-448561": {
+   "id": "arbeitnow:senior-grafikdesigner-in-vollzeit-hamburg-448561",
+   "skills": [
+    "Visual design",
+    "Brand identity",
+    "Storytelling",
+    "Typography",
+    "Corporate design",
+    "Layout design",
+    "Social media design",
+    "Image editing",
+    "Animation"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "Lightroom",
+    "Canva",
+    "MacBook"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": "Abgeschlossenes Studium or Ausbildung, or self-taught",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Agency experience required",
+    "Portfolio required",
+    "Expert-level Adobe skills",
+    "Detail-oriented",
+    "Online marketing knowledge a plus",
+    "Trades industry knowledge a plus",
+    "Self-organised project management",
+    "Process optimisation mindset"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:29.928Z",
+   "usage": {
+    "input": 2109,
+    "output": 251,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:grafikdesigner-in-vollzeit-hamburg-61170": {
+   "id": "arbeitnow:grafikdesigner-in-vollzeit-hamburg-61170",
+   "skills": [
+    "Visual design",
+    "Brand identity",
+    "Storytelling",
+    "Typography"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "Lightroom",
+    "Canva"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Abgeschlossenes Studium or Ausbildung, or self-taught",
+   "languages": [
+    "German",
+    "English"
+   ],
+   "other": [
+    "Agency or freelance experience",
+    "Corporate design implementation",
+    "Attention to detail",
+    "Self-directed project management",
+    "Online marketing knowledge nice-to-have",
+    "Trade or consulting knowledge nice-to-have"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:30.188Z",
+   "usage": {
+    "input": 2043,
+    "output": 213,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:grafikdesigner-in-remote-frankfurt-am-main-12198": {
+   "id": "arbeitnow:grafikdesigner-in-remote-frankfurt-am-main-12198",
+   "skills": [
+    "Visual design",
+    "Graphic design",
+    "Print design",
+    "Corporate design",
+    "Branding",
+    "Campaign concept development",
+    "Attention to detail"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "Photoshop",
+    "Illustrator",
+    "Lightroom",
+    "InDesign"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Completed studies or vocational training, or self-taught",
+   "languages": [
+    "German"
+   ],
+   "other": [
+    "Agency or freelance experience",
+    "Several years of professional experience",
+    "Works independently",
+    "Meets deadlines",
+    "Online marketing knowledge nice to have",
+    "Coaching or consulting knowledge nice to have"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:30.318Z",
+   "usage": {
+    "input": 1741,
+    "output": 217,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/necsws/jobs/senior-ux-designer-12-week-contract": {
+   "id": "himalayas:https://himalayas.app/companies/necsws/jobs/senior-ux-designer-12-week-contract",
+   "skills": [
+    "User research",
+    "Usability testing",
+    "Interaction design",
+    "Accessibility",
+    "Prototyping",
+    "Agile delivery",
+    "Wireframing",
+    "User journeys"
+   ],
+   "tools": [
+    "Figma",
+    "Heroku",
+    "GOV.UK Prototype Kit",
+    "HTML/CSS"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "GDS experience required",
+    "NHS or GOV.UK projects",
+    "12-week remote contract",
+    "UK right to work",
+    "Vetting and references required",
+    "DBS check possible"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:30.525Z",
+   "usage": {
+    "input": 1221,
+    "output": 188,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/gp-strategies-corporation/jobs/creative-director-ca-usa-sales-training": {
+   "id": "himalayas:https://himalayas.app/companies/gp-strategies-corporation/jobs/creative-director-ca-usa-sales-training",
+   "skills": [
+    "Learning strategy",
+    "Instructional design",
+    "Sales enablement",
+    "Performance consulting",
+    "Storytelling",
+    "Stakeholder management",
+    "Creative direction",
+    "Learning analytics",
+    "Executive presentation",
+    "Video production",
+    "Mobile learning",
+    "Gen AI content development"
+   ],
+   "tools": [
+    "Adobe Creative Suite",
+    "PowerPoint"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Bachelor's degree in Learning & Development, Education, Instructional Design, Marketing, Communications, Business, or related",
+   "languages": [],
+   "other": [
+    "Automotive sales training experience preferred",
+    "Large-scale transformation experience",
+    "Client-facing environment experience",
+    "Influence without authority",
+    "Hands-on content creation"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:30.694Z",
+   "usage": {
+    "input": 2133,
+    "output": 251,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:stage-assistant-ai-art-director-f-h-paris-440952": {
+   "id": "arbeitnow:stage-assistant-ai-art-director-f-h-paris-440952",
+   "skills": [
+    "Art direction",
+    "Visual design",
+    "Photography",
+    "Video production",
+    "Moodboarding",
+    "Concept development",
+    "Generative AI",
+    "Composition and lighting",
+    "Attention to detail",
+    "Portfolio"
+   ],
+   "tools": [
+    "Midjourney",
+    "Runway",
+    "Kling",
+    "Magnific"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Student at an art, design or art direction school",
+   "languages": [
+    "French"
+   ],
+   "other": [
+    "Portfolio required",
+    "6-month internship",
+    "Luxury and beauty sensibility",
+    "Curiosity about AI tools",
+    "Visual culture"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:30.888Z",
+   "usage": {
+    "input": 3180,
+    "output": 193,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/senior-vfx-artist": {
+   "id": "himalayas:https://himalayas.app/companies/keywords-studios-plc/jobs/senior-vfx-artist",
+   "skills": [
+    "Real-time vfx",
+    "Visual effects",
+    "Fx concept art",
+    "Motion timing",
+    "Performance optimization",
+    "Technical art",
+    "Destruction vfx",
+    "Cross-disciplinary collaboration"
+   ],
+   "tools": [
+    "Unreal Engine",
+    "Niagara",
+    "Houdini",
+    "PopcornFX"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio or demo reel required",
+    "Real-time VFX for proprietary engines",
+    "Low-end machine optimization",
+    "B2 English level",
+    "EU time zone required",
+    "Strategy games experience a plus"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:30.994Z",
+   "usage": {
+    "input": 831,
+    "output": 210,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "arbeitnow:remote-product-designer-18890": {
+   "id": "arbeitnow:remote-product-designer-18890",
+   "skills": [
+    "Interaction design",
+    "Visual design",
+    "Design systems",
+    "Information architecture",
+    "Prototyping",
+    "Usability testing",
+    "Front-end coding",
+    "Service blueprinting"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "ITAR export eligibility required",
+    "US citizen or lawful permanent resident",
+    "Command-and-control experience valued",
+    "Aerospace or defense software valued",
+    "Complex dashboard design",
+    "Self-directed decision making",
+    "Rapid iteration with engineering"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:31.235Z",
+   "usage": {
+    "input": 1857,
+    "output": 196,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/aftership/jobs/design-lead-design-platform-ai-experiences": {
+   "id": "himalayas:https://himalayas.app/companies/aftership/jobs/design-lead-design-platform-ai-experiences",
+   "skills": [
+    "Design systems",
+    "Interaction design",
+    "Prototyping",
+    "Usability testing",
+    "Accessibility",
+    "Information architecture",
+    "Mentoring",
+    "Storytelling",
+    "Product thinking",
+    "AI product design"
+   ],
+   "tools": [
+    "Figma",
+    "React",
+    "TypeScript",
+    "CSS"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 10,
+   "yearsMax": null,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "B2B SaaS experience",
+    "Complex B2B workflows",
+    "Enterprise admin experience",
+    "Time zone overlap US",
+    "Written async leadership",
+    "MCP Apps experience",
+    "Mandarin a plus"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:31.514Z",
+   "usage": {
+    "input": 3184,
+    "output": 211,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/eversana/jobs/creative-director-pharmaceutical-experience-required-art": {
+   "id": "himalayas:https://himalayas.app/companies/eversana/jobs/creative-director-pharmaceutical-experience-required-art",
+   "skills": [
+    "Creative direction",
+    "Leadership",
+    "Team management",
+    "Pitching",
+    "Presentation",
+    "Concept development",
+    "Pharmaceutical marketing",
+    "Drug launch",
+    "Brand strategy",
+    "Mentoring"
+   ],
+   "tools": [],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 12,
+   "yearsMax": null,
+   "education": "Bachelor's degree",
+   "languages": [],
+   "other": [
+    "Pharmaceutical marketing experience required",
+    "Portfolio required",
+    "Therapeutic clients experience",
+    "Management and supervisory skills",
+    "Digital, print and trade marketing",
+    "Healthcare marketing knowledge"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:31.548Z",
+   "usage": {
+    "input": 2180,
+    "output": 200,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator": {
+   "id": "himalayas:https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator",
+   "skills": [
+    "2D game animation",
+    "Character animation",
+    "Rigging",
+    "UI motion",
+    "Screen transitions",
+    "Micro-animations",
+    "Turntable rendering",
+    "Layered artwork preparation",
+    "AI animation workflow",
+    "Video production"
+   ],
+   "tools": [
+    "Spine",
+    "After Effects",
+    "Figma",
+    "Rive",
+    "Blender",
+    "Marmoset",
+    "Cinema 4D"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": 3,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Spine and UI motion portfolio",
+    "Mobile F2P game experience",
+    "Shooter or MOBA experience",
+    "AI video generation experience",
+    "Short paid project",
+    "Remote worldwide",
+    "Part-time hourly contract",
+    "Holiday period availability"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.085Z",
+   "usage": {
+    "input": 822,
+    "output": 246,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/streamline-studios/jobs/3d-animator": {
+   "id": "himalayas:https://himalayas.app/companies/streamline-studios/jobs/3d-animator",
+   "skills": [
+    "3D animation",
+    "Character animation",
+    "Facial animation",
+    "Environmental effects",
+    "Game animation",
+    "Motion capture",
+    "Retargeting",
+    "Animation optimization",
+    "Physics and anatomy",
+    "Production pipeline"
+   ],
+   "tools": [
+    "Maya",
+    "Blender",
+    "Unreal Engine"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Production-ready proficiency",
+    "Freelance contract basis",
+    "Remote project-based work",
+    "Basics of tooling scripting",
+    "Engine integration and gameplay"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.195Z",
+   "usage": {
+    "input": 850,
+    "output": 191,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/wrs-health/jobs/human-centered-design-engineer-5504130884": {
+   "id": "himalayas:https://himalayas.app/companies/wrs-health/jobs/human-centered-design-engineer-5504130884",
+   "skills": [
+    "Human-centered design",
+    "User research",
+    "Usability testing",
+    "Prototyping",
+    "Journey mapping",
+    "Service blueprinting",
+    "Accessibility",
+    "Interaction design",
+    "Ideation workshops",
+    "Design systems",
+    "AI product design",
+    "Mentoring"
+   ],
+   "tools": [
+    "Figma",
+    "Sketch",
+    "Adobe XD",
+    "Agile/Scrum tools"
+   ],
+   "experienceLevel": "mid",
+   "yearsMin": 3,
+   "yearsMax": 6,
+   "education": "Bachelor's or Master's in Human-Centered Design, Human-Factors Engineering, Interaction Design, Cognitive Psychology, or related field",
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio or case studies required",
+    "Enterprise or regulated-industry experience",
+    "EHR or health IT experience preferred",
+    "WCAG and Section 508 knowledge",
+    "ONC Safety-Enhanced Design knowledge",
+    "US business hours availability",
+    "HIPAA-safe research practices"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.334Z",
+   "usage": {
+    "input": 2248,
+    "output": 305,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "greenhouse:dept:8474091": {
+   "id": "greenhouse:dept:8474091",
+   "skills": [
+    "Visual design",
+    "Design systems",
+    "Brand identity",
+    "Interaction design",
+    "User research",
+    "Stakeholder management",
+    "Mentoring",
+    "Storytelling",
+    "Accessibility",
+    "Prototyping"
+   ],
+   "tools": [
+    "Figma",
+    "Hubspot",
+    "Google Suite",
+    "Slack"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": "Bachelor's degree in Design, Visual Arts, or related field, or equivalent professional experience",
+   "languages": [],
+   "other": [
+    "4+ years dedicated leadership experience",
+    "Global brand experience",
+    "Public speaking and presentation skills",
+    "Complex client stakeholder management",
+    "Figma components, variants, auto layout mastery"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.350Z",
+   "usage": {
+    "input": 2351,
+    "output": 232,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ux-researcher-uxr-2-112026": {
+   "id": "himalayas:https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ux-researcher-uxr-2-112026",
+   "skills": [
+    "User research",
+    "Usability testing",
+    "Journey mapping",
+    "Service blueprinting",
+    "Personas",
+    "Stakeholder management",
+    "Mentoring",
+    "Information architecture"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": 3,
+   "yearsMax": 6,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Enterprise or B2B research experience",
+    "US-based users experience",
+    "Healthcare domain experience",
+    "Continuous discovery practice",
+    "Ecosystem mapping",
+    "Ambiguous brief handling"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.451Z",
+   "usage": {
+    "input": 1054,
+    "output": 172,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/technical-artist": {
+   "id": "himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/technical-artist",
+   "skills": [
+    "Shader development",
+    "Art tools and pipelines",
+    "Mobile optimization",
+    "VFX implementation",
+    "Gameplay integration",
+    "Debugging",
+    "Asset integration",
+    "Performance optimization",
+    "Pipeline development",
+    "C# scripting",
+    "Shader graph",
+    "Live-service games"
+   ],
+   "tools": [
+    "Unity",
+    "Unity URP",
+    "Shader Graph"
+   ],
+   "experienceLevel": "unspecified",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Professional Technical Artist experience",
+    "At least one shipped game",
+    "Remote work ability",
+    "Strong communication skills",
+    "Brazil based",
+    "Free-to-play mobile experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.455Z",
+   "usage": {
+    "input": 1136,
+    "output": 214,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "himalayas:https://himalayas.app/companies/scalejet/jobs/creative-director-5153410077": {
+   "id": "himalayas:https://himalayas.app/companies/scalejet/jobs/creative-director-5153410077",
+   "skills": [
+    "Creative direction",
+    "Performance creative strategy",
+    "Brand identity",
+    "Conversion optimisation",
+    "Direct-response advertising",
+    "Creative testing",
+    "Team leadership",
+    "Visual storytelling",
+    "Video production",
+    "Photography direction",
+    "Copywriting",
+    "Customer journey mapping"
+   ],
+   "tools": [
+    "Meta Ads",
+    "TikTok Ads",
+    "YouTube",
+    "Amazon",
+    "Shopify"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Senior creative leadership experience",
+    "Ecommerce or DTC background",
+    "Performance-focused portfolio",
+    "Data interpretation ability",
+    "Multidisciplinary team leadership",
+    "Agency and freelancer management",
+    "Physical consumer products experience",
+    "Email marketing platform experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:32.903Z",
+   "usage": {
+    "input": 3149,
+    "output": 264,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking": {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
+   "skills": [
+    "Interaction design",
+    "Visual design",
+    "Product thinking",
+    "Stakeholder management",
+    "Strategy",
+    "Prototyping",
+    "End-to-end product design",
+    "Brand identity"
+   ],
+   "tools": [],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio required",
+    "Consumer product experience",
+    "Shipping customer-facing products",
+    "No banking experience required",
+    "Cross-functional collaboration",
+    "Leadership facilitation"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:33.287Z",
+   "usage": {
+    "input": 1523,
+    "output": 164,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "lemanoosh:https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/": {
+   "id": "lemanoosh:https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/",
+   "skills": [
+    "Sketching",
+    "Visual design",
+    "Concept development",
+    "Product design",
+    "Rendering",
+    "Form development",
+    "Presentation"
+   ],
+   "tools": [
+    "Rhinoceros",
+    "Blender",
+    "Adobe Creative Suite",
+    "KeyShot",
+    "CAD"
+   ],
+   "experienceLevel": "intern",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "4 semesters or more of Industrial Design / Product Design",
+   "languages": [],
+   "other": [
+    "Portfolio required as PDF",
+    "Initiative and responsibility",
+    "Teamwork and collaboration",
+    "Minimum 6 month commitment"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:33.426Z",
+   "usage": {
+    "input": 727,
+    "output": 189,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth": {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
+   "skills": [
+    "Growth design",
+    "Activation",
+    "Onboarding",
+    "Retention",
+    "Experimentation",
+    "Product analytics",
+    "Prototyping",
+    "Interaction design",
+    "Product vision",
+    "Mentoring"
+   ],
+   "tools": [
+    "Figma",
+    "Claude Code"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": "Bachelor's degree or equivalent experience in a relevant field",
+   "languages": [],
+   "other": [
+    "Portfolio of shipped product design work",
+    "Product analytics fluency",
+    "Experiment design and interpretation",
+    "Cross-functional alignment with product, engineering, data science",
+    "Enterprise/B2B SaaS experience",
+    "Product-led growth experience",
+    "SQL querying",
+    "Front-end coding HTML/CSS/JS",
+    "AI-powered workflow experience",
+    "Hybrid policy 25% in office"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:33.582Z",
+   "usage": {
+    "input": 2869,
+    "output": 269,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "lemanoosh:https://lemanoosh.com/jobs/senior-cmf-designer-3/": {
+   "id": "lemanoosh:https://lemanoosh.com/jobs/senior-cmf-designer-3/",
+   "skills": [
+    "CMF design",
+    "Colour strategy",
+    "Material development",
+    "Presentation design",
+    "Technical documentation",
+    "Supplier management",
+    "Stakeholder communication",
+    "Ideation",
+    "Trend analysis",
+    "Commercial awareness",
+    "Organisation"
+   ],
+   "tools": [
+    "VRED",
+    "Adobe Photoshop",
+    "Adobe Illustrator",
+    "Grasshopper"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 6,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Automotive industry experience",
+    "Luxury automotive brand experience",
+    "Production paint development knowledge",
+    "International travel",
+    "Tier 1 and Tier 2 supplier engagement",
+    "Portfolio required"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:34.034Z",
+   "usage": {
+    "input": 1579,
+    "output": 223,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "teamtailor:koto.teamtailor.com:87d8c4c6-ddcc-4026-996f-0097f76f1b4b": {
+   "id": "teamtailor:koto.teamtailor.com:87d8c4c6-ddcc-4026-996f-0097f76f1b4b",
+   "skills": [
+    "Brand identity",
+    "Creative direction",
+    "Mentoring",
+    "Stakeholder management",
+    "Storytelling",
+    "Presentation design",
+    "Workshop facilitation",
+    "Team leadership",
+    "Time management",
+    "Art direction"
+   ],
+   "tools": [
+    "Figma",
+    "InDesign",
+    "Illustrator",
+    "Photoshop",
+    "Pitch"
+   ],
+   "experienceLevel": "lead/manager",
+   "yearsMin": null,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "In-person London studio",
+    "Willingness to travel globally",
+    "Client-facing work",
+    "Directing photographers and animators",
+    "Strategy team collaboration"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:34.107Z",
+   "usage": {
+    "input": 1289,
+    "output": 196,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer": {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer",
+   "skills": [
+    "Product design",
+    "Ui design",
+    "Ux design",
+    "Prototyping",
+    "Mobile design patterns",
+    "Design systems",
+    "Quality assurance",
+    "Cross-functional collaboration",
+    "Concept design",
+    "Motion design"
+   ],
+   "tools": [
+    "Figma",
+    "Claude",
+    "Adobe Creative Suite"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": 7,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "Mobile app experience preferred",
+    "USA only",
+    "iOS and Android patterns",
+    "Remote friendly"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:34.190Z",
+   "usage": {
+    "input": 2023,
+    "output": 183,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "wwr:https://weworkremotely.com/remote-jobs/cortex-senior-product-designer": {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/cortex-senior-product-designer",
+   "skills": [
+    "End-to-end product design",
+    "User research",
+    "Prototyping",
+    "Usability testing",
+    "Interaction design",
+    "Design systems",
+    "Front-end coding",
+    "Stakeholder management",
+    "Visual design",
+    "Accessibility"
+   ],
+   "tools": [
+    "Figma",
+    "FigJam",
+    "Claude"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 4,
+   "yearsMax": 6,
+   "education": null,
+   "languages": [
+    "English"
+   ],
+   "other": [
+    "Portfolio required",
+    "B2B or enterprise SaaS experience",
+    "Startup experience",
+    "Fast-paced environment comfort",
+    "US work authorisation required",
+    "Developer tools or platform experience"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:34.190Z",
+   "usage": {
+    "input": 2179,
+    "output": 195,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
+  },
+  "remoteok:1138851": {
+   "id": "remoteok:1138851",
+   "skills": [
+    "Design systems",
+    "Front-end coding",
+    "Accessibility",
+    "Prototyping",
+    "Motion design",
+    "Typography",
+    "Interaction design",
+    "Visual design",
+    "Mentoring",
+    "Information architecture"
+   ],
+   "tools": [
+    "React",
+    "TypeScript",
+    "CSS",
+    "Tailwind",
+    "Storybook",
+    "Chromatic",
+    "Biome",
+    "oxlint",
+    "ESLint",
+    "Go"
+   ],
+   "experienceLevel": "senior",
+   "yearsMin": 5,
+   "yearsMax": null,
+   "education": null,
+   "languages": [],
+   "other": [
+    "Portfolio of shipped work",
+    "AI coding agent experience",
+    "Lint rules and custom checks",
+    "Visual regression testing",
+    "Developer tools experience",
+    "WCAG and ARIA knowledge",
+    "Open source contributions"
+   ],
+   "model": "claude-haiku-5-5",
+   "extractedAt": "2026-12-14T05:34:35.290Z",
+   "usage": {
+    "input": 1800,
+    "output": 859,
+    "cacheRead": 1179,
+    "cacheWrite": 0
+   }
   }
  },
  "runs": [
@@ -97625,6 +102115,19 @@
     "cacheWrite": 1179
    },
    "costUsd": 0.0259
+  },
+  {
+   "at": "2026-12-14T05:34:35.290Z",
+   "model": "claude-haiku-5-5",
+   "postings": 103,
+   "failed": 0,
+   "usage": {
+    "input": 190937,
+    "output": 23230,
+    "cacheRead": 120258,
+    "cacheWrite": 1179
+   },
+   "costUsd": 0.0321
   }
  ]
 }
