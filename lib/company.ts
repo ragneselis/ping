@@ -76,6 +76,7 @@ const GAMBLING = [
   "Coolbet", "Games Global", "Kindred", "Kindred Group", "Entain", "Paf", "Optibet", "Olybet", "Unibet", "Bet365",
   "Flutter", "Betway", "Yolo Group", "Kambi", "LeoVegas", "Pragmatic Play", "Skywind", "Gaming Innovation Group",
   "Push Gaming", "Hacksaw Gaming", "Light & Wonder", "Novibet", "Tipico", "Betsafe", "Bragg Gaming", "Stake",
+  "All41 Studios", "All For One Studios",
 ];
 const GAMBLING_KEYS = new Set(GAMBLING.map((n) => companySlug(n)));
 /** Words that mark a company as gambling in its own name ("Something Casino", "BetCo"). */

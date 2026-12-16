@@ -1,6 +1,11 @@
 export const USER_AGENT = "PingJobTest/0.1 (job board prototype for design students at EKA)";
 
 export async function getText(url: string, timeoutMs = 30000): Promise<string> {
+  return (await getPage(url, timeoutMs)).text;
+}
+
+/** Like getText, plus the address the page finally came from after redirects. */
+export async function getPage(url: string, timeoutMs = 30000): Promise<{ text: string; finalUrl: string }> {
   // Rate limited (429): wait as the server asks (or back off 5s, 10s, 20s, 40s) and try again.
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, {
@@ -13,7 +18,7 @@ export async function getText(url: string, timeoutMs = 30000): Promise<string> {
       continue;
     }
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-    return res.text();
+    return { text: await res.text(), finalUrl: res.url || url };
   }
 }
 

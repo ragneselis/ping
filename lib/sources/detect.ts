@@ -12,7 +12,7 @@
  *    slugs from the company name are tried on every system, and a guessed board only counts when at
  *    least one of its roles is located in Estonia (so a namesake company elsewhere is never added).
  */
-import { getText } from "../http";
+import { getPage } from "../http";
 import { BOARDS, companySlug, type Ats } from "../company";
 import type { RawPosting } from "../types";
 import { FETCHERS } from "./ats";
@@ -78,6 +78,21 @@ export type Detection =
 
 const IN_ESTONIA = /\b(estonia|eesti|tallinn|tartu)\b/i;
 
+/** The site a URL belongs to: "careers.acme.com" -> "acme.com", "www.acme.co.uk" -> "acme.co.uk", "dux.ee" -> "dux.ee". */
+export function siteOf(url: string): string {
+  try {
+    const labels = new URL(url).host.toLowerCase().replace(/^www\./, "").split(".");
+    const n = labels.length > 2 && /^(co|com|org|net|ac|gov|edu)$/.test(labels.at(-2)!) ? 3 : 2;
+    return labels.slice(-n).join(".");
+  } catch {
+    return "";
+  }
+}
+
+/** Hosts of job systems, Ping-readable or not: a careers page may redirect to them, and they never identify a company. */
+export const JOB_SYSTEM_HOST =
+  /(^|\.)(greenhouse\.io|ashbyhq\.com|lever\.co|gem\.com|teamtailor\.com|workable\.com|recruitee\.com|smartrecruiters\.com|personio\.(de|com)|myworkdayjobs\.com|teamdash\.com|bamboohr\.com|breezy\.hr|jobvite\.com|icims\.com|comeet\.com|pinpointhq\.com|homerun\.co|join\.com|rippling\.com|jazzhr\.com|applytojob\.com|bullhornstaffing\.com|successfactors\.(com|eu)|taleo\.net|oracle\.com|eightfold\.ai|dover\.com|jobs\.ashbyhq\.com|cv\.ee|cvkeskus\.ee|linkedin\.com)$/;
+
 /** Slugs a company's board is likely to use: "Bob W" -> bobw, bob-w; "Fusebox Games" -> fuseboxgames, fusebox-games, fusebox. */
 export function slugGuesses(name: string): string[] {
   const dashed = companySlug(name);
@@ -109,7 +124,15 @@ async function detectFromPage(careersUrl: string): Promise<Detection> {
   const candidates: { b: Board; via: string }[] = boardsIn(careersUrl).map((b) => ({ b, via: "careers URL" }));
   let html = "";
   try {
-    html = await getText(careersUrl, 20000);
+    const page = await getPage(careersUrl, 20000);
+    html = page.text;
+    // A careers page that ends up on another site, not a job board (an expired or hijacked domain): nothing to link to.
+    const moved = boardsIn(page.finalUrl);
+    const finalHost = new URL(page.finalUrl).host.toLowerCase();
+    if (!candidates.length && !moved.length && siteOf(page.finalUrl) !== siteOf(careersUrl) && !JOB_SYSTEM_HOST.test(finalHost)) {
+      return { ok: false, reason: `careers page redirects to another site (${finalHost})` };
+    }
+    for (const b of moved) if (!candidates.some((c) => c.b.ats === b.ats && c.b.slug === b.slug)) candidates.push({ b, via: "careers page redirect" });
   } catch (e: any) {
     if (!candidates.length) return { ok: false, reason: `careers page could not be loaded (${String(e?.message ?? e).slice(0, 80)})` };
   }

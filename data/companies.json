@@ -2125,26 +2125,6 @@
     "addedBy": "discovery"
   },
   {
-    "name": "All41 Studios",
-    "careersUrl": "https://www.all41studios.com/careers",
-    "careersLinkOnly": true,
-    "inEstonia": true,
-    "description": "Game studio with a Tallinn team building narrative and game design",
-    "basedInEstonia": true,
-    "addedAt": "2026-12-16",
-    "addedBy": "discovery"
-  },
-  {
-    "name": "SpotOn Connections",
-    "careersUrl": "https://www.spotonconnections.com/careers",
-    "careersLinkOnly": true,
-    "inEstonia": false,
-    "description": "Connections and digital services firm with Estonian office hiring designers",
-    "basedInEstonia": false,
-    "addedAt": "2026-12-16",
-    "addedBy": "discovery"
-  },
-  {
     "name": "Zynga",
     "careersUrl": "https://job-boards.greenhouse.io/zyngacareers",
     "ats": "greenhouse",

@@ -29,7 +29,8 @@
  *   npm run discover -- --dry-run   # find and check, print what would be added, write nothing
  *
  * Skipped, with the reason logged: recruiters and job boards, gambling, betting and iGaming companies,
- * companies already on the list (same name, company domain or board), careers pages that do not load, boards
+ * companies already on the list (same name, company domain or board), careers pages that do not load or
+ * that redirect to another site that is not a job board (an expired or hijacked domain), boards
  * with no role Ping would show (ATS pass), and anything over a weekly cap.
  * A company is marked based in Estonia only when the model says so AND its board has a role located in
  * Estonia, because that flag makes every one of its postings count as open to Estonia.
@@ -47,7 +48,7 @@ import { costUsd } from "../lib/extraction";
 import { CLASSIFY_MODEL, CLASSIFY_SYSTEM, ClassificationSchema, classifyPrompt } from "../lib/classification";
 import { designCandidate } from "../lib/classify";
 import { inScope, normalize } from "../lib/normalize";
-import { boardsIn, detectBoard, readBoard, type Board, type Detection } from "../lib/sources/detect";
+import { JOB_SYSTEM_HOST, boardsIn, detectBoard, siteOf as siteOfUrl, type Board, type Detection } from "../lib/sources/detect";
 import { ATS_HOSTS, atsQueries } from "../lib/discovery";
 import { htmlToText } from "../lib/text";
 import type { Job, RawPosting, Usage } from "../lib/types";
@@ -211,9 +212,9 @@ const hostOf = (url: string) => {
   }
 };
 /** A company's own domain, for duplicate checks: "careers.acme.com" and "www.acme.com" are both "acme.com". */
-const siteOf = (url: string) => hostOf(url).replace(/^(careers|jobs|join|work|apply)\./, "");
+const siteOf = (url: string) => siteOfUrl(/^https?:\/\//.test(url) ? url : `https://${url}`);
 /** Hosts that belong to a job system, not to a company: never a duplicate signal. */
-const SHARED_HOST = /(greenhouse\.io|ashbyhq\.com|lever\.co|gem\.com|teamtailor\.com|workable\.com|recruitee\.com|smartrecruiters\.com|personio\.(de|com)|myworkdayjobs\.com|teamdash\.com)$/;
+const SHARED_HOST = JOB_SYSTEM_HOST;
 const boardKey = (b: Pick<Board, "ats" | "slug">) => `${b.ats}:${b.slug.toLowerCase()}`;
 const IN_ESTONIA = /\b(estonia|eesti|tallinn|tartu)\b/i;
 const rolesInEstonia = (postings: RawPosting[]) => postings.some((p) => IN_ESTONIA.test([p.location, ...(p.regionHints ?? [])].join(" ")));
@@ -276,9 +277,9 @@ async function estoniaPass(known: Known, checkedBefore: string[]): Promise<PassR
     const careersUrl = /^https?:\/\//.test(c.careersUrl) ? c.careersUrl : `https://${c.careersUrl}`;
     const description = cleanDescription(c.description);
     const d = await detectBoard(careersUrl, c.name);
-    // A careers page that does not load cannot even be linked: skip. One that loads but has no board Ping
+    // A careers page that does not load, or ends up on another site, cannot even be linked: skip. One that loads but has no board Ping
     // can read joins the list as careers link only, so Discover still shows the company.
-    if (!d.ok && /could not be loaded/.test(d.reason)) { skip(d.reason); continue; }
+    if (!d.ok && /could not be loaded|redirects to another site/.test(d.reason)) { skip(d.reason); continue; }
     if (d.ok && known.boards.has(boardKey(d.board))) { skip("board already on the list"); continue; }
     // Based in Estonia only with evidence on the board itself (see the header).
     const inEstonia = d.ok && rolesInEstonia(d.postings);
@@ -372,7 +373,13 @@ async function atsPass(known: Known, store: { runs: DiscoveryRun[] }): Promise<P
   const byHost = ATS_HOSTS.map((h) => [...found.entries()].filter(([, f]) => f.host === h.host));
   const ordered: typeof byHost[number] = [];
   for (let i = 0; i < Math.max(0, ...byHost.map((l) => l.length)); i++) for (const list of byHost) if (list[i]) ordered.push(list[i]);
-  const fresh = ordered.filter(([key]) => {
+  const knownOnHost = (ats: string) => [...known.boards].filter((k) => k.startsWith(`${ats}:`)).map((k) => k.slice(ats.length + 1));
+  const fresh = ordered.filter(([key, f]) => {
+    // A company's test board ("onrunningsandbox"), or a second board whose slug extends one on the list: not a new company.
+    if (/(sandbox|test|demo|staging)/i.test(f.board.slug)) { r.skipped.push({ name: key, reason: "a test board, not a live careers board", pass: "ats-search", board: key }); console.log(`  skip  ${key}: a test board, not a live careers board`); return false; }
+    const slug = f.board.slug.toLowerCase();
+    const stem = knownOnHost(f.board.ats).find((k) => slug.startsWith(k) && /^-?(careers?|jobs|inc|hq|group|global|eu|europe|uk|us|team|talent|recruiting|\d+)$/.test(slug.slice(k.length)));
+    if (stem && !known.boards.has(key)) { r.skipped.push({ name: key, reason: `a second board of ${f.board.ats}:${stem}, which is on the list`, pass: "ats-search", board: key }); console.log(`  skip  ${key}: a second board of ${f.board.ats}:${stem}, which is on the list`); return false; }
     if (known.boards.has(key)) { r.skipped.push({ name: key, reason: "board already on the list", pass: "ats-search", board: key }); console.log(`  skip  ${key}: board already on the list`); return false; }
     if (skippedBoards.has(key)) { console.log(`  skip  ${key}: skipped in a recent run, not checked again yet`); return false; }
     return true;
