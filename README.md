@@ -10,7 +10,7 @@ Ping collects current design roles from job boards and company career pages, sor
 2. **Classification** (`npm run extract`): a small language model decides for each new posting whether it is design work, picks its direction, and extracts what it asks for (skills, tools, level, years). Results are cached by posting id, so each run only pays for new postings.
 3. **Refresh**: a GitHub Actions workflow (`.github/workflows/refresh.yml`) runs every Monday and Thursday at 03:47 UTC, with a backup schedule an hour later and a Vercel cron after that on the same days, in case GitHub delays or skips it: fetch, classify, stamp the run time, commit the data to `main` (which redeploys the site on Vercel), then send the email digest to subscribers who are due.
 
-4. **Weekly discovery**: on Mondays (`.github/workflows/weekly-discovery.yml`) a small language model with web search looks for companies in Estonia that hire designers; the ones whose job board Ping can read are added to the list (`npm run discover -- --dry-run` shows what it would add). `npm run detect -- <careers url>` checks one company by hand.
+4. **Weekly discovery**: on Mondays (`.github/workflows/weekly-discovery.yml`) a small language model with web search looks for companies in Estonia that hire designers, and a second pass searches Greenhouse, Ashby, Lever and Gem job pages for design roles (each pass with its own weekly cap); the ones whose job board Ping can read are added to the list, from the second pass only with a design role Ping would show (`npm run discover -- --dry-run` shows what it would add). `npm run detect -- <careers url>` checks one company by hand.
 
 The data lives as JSON in `data/`; the site reads it at request time.
 

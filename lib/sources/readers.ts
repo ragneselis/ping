@@ -1,5 +1,5 @@
 /**
- * Readers for companies whose careers sites are not on one of the eight boards in ats.ts, but which
+ * Readers for companies whose careers sites are not on one of the nine boards in ats.ts, but which
  * serve their jobs to every visitor in a structured form. Each returns RawPostings like the board
  * fetchers, so the jobs go through the same normalising, scope, dedupe, classification, requirements
  * and failure guards (scripts/fetch.ts). Checked before adding (docs/COMPANIES.md): robots.txt allows

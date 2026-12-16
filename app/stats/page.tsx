@@ -259,15 +259,28 @@ export default async function StatsPage() {
               <Fact label="Next run">{when(p.nextRun)}</Fact>
             </dl>
           </Panel>
-          <Panel title="Weekly discovery" description="Mondays at 03:00 UTC: Claude Haiku with web search looks for companies in Estonia that hire designers. Readable job boards are added as readable, the rest as careers link only; both show on Discover.">
+          <Panel title="Weekly discovery" description="Mondays at 03:00 UTC, two passes with their own weekly caps. Estonia: Claude Haiku with web search looks for companies in Estonia that hire designers; readable job boards are added as readable, the rest as careers link only. ATS search: site: searches on Greenhouse, Ashby, Lever and Gem job pages for design roles; a board is added only when Ping can read it and it has a design role Ping would show.">
             <dl className="grid gap-3 text-sm sm:grid-cols-[10rem_minmax(0,1fr)]">
               <Fact label="Last run">{d.latest ? when(d.latest.at) : "Not run yet"}</Fact>
               <Fact label="Added this week">
-                {d.addedThisWeek.length ? d.addedThisWeek.map((c) => `${c.name}${c.careersLinkOnly ? " (careers link only)" : ""}`).join(", ") : "None"}
+                {d.addedThisWeek.length
+                  ? d.addedThisWeek
+                      .map((c) => {
+                        const via = d.latest?.added.find((a) => a.name === c.name)?.foundVia;
+                        return `${c.name}${c.careersLinkOnly ? " (careers link only)" : via ? ` (via ${via})` : ""}`;
+                      })
+                      .join(", ")
+                  : "None"}
               </Fact>
               <Fact label="Cost">
                 {d.latest ? `$${d.latest.costUsd.toFixed(4)} last run (${n(d.latest.searches)} ${d.latest.searches === 1 ? "search" : "searches"}), $${d.costAll.toFixed(2)} in all` : "Nothing yet"}
               </Fact>
+              {d.latest?.passes &&
+                Object.entries(d.latest.passes).map(([pass, p]) => (
+                  <Fact key={pass} label={pass === "estonia" ? "Estonia pass" : "ATS search pass"}>
+                    {p.error ? `Failed: ${p.error}` : `${n(p.added)} added, ${n(p.skipped)} skipped, ${n(p.searches)} ${p.searches === 1 ? "search" : "searches"}, $${p.costUsd.toFixed(4)}`}
+                  </Fact>
+                ))}
               <Fact label="Companies">
                 {n(d.tracked)} on the list, {n(d.inEstonia)} on Discover (in Estonia), {n(d.linkOnly)} careers link only, {n(d.basedInEstonia)} based in Estonia, {n(d.byDiscovery)} found by discovery
               </Fact>
@@ -276,9 +289,9 @@ export default async function StatsPage() {
               <div className="mt-5 grid gap-2">
                 <p className="label-mono text-muted-foreground">Skipped last run</p>
                 <ul className="grid gap-1.5 text-sm">
-                  {d.latest.skipped.map((s) => (
-                    <li key={s.name} className="min-w-0">
-                      <span className="font-medium">{s.name}</span>
+                  {skippedSummary(d.latest.skipped).map((s, i) => (
+                    <li key={i} className="min-w-0">
+                      <span className="font-medium">{s.names}</span>
                       <span className="text-muted-foreground">: {s.reason}</span>
                     </li>
                   ))}
@@ -332,6 +345,26 @@ export default async function StatsPage() {
       </Section>
     </>
   );
+}
+
+/**
+ * The last run's skips, one row per company, except that the ATS search's many look-alike skips (already on
+ * the list, no design role, over the cap) are grouped by reason, with a count and a few of their names.
+ */
+function skippedSummary(skipped: { name: string; reason: string; pass?: string }[]): { names: string; reason: string }[] {
+  const rows: { names: string; reason: string }[] = [];
+  const groups = new Map<string, string[]>();
+  for (const s of skipped) {
+    if (s.pass !== "ats-search") rows.push({ names: s.name, reason: s.reason });
+    else {
+      const reason = `ATS search, ${s.reason.replace(/^readable \(\d+ open roles?\), but /, "")}`;
+      (groups.get(reason) ?? groups.set(reason, []).get(reason)!).push(s.name);
+    }
+  }
+  for (const [reason, names] of groups) {
+    rows.push({ names: names.length > 4 ? `${n(names.length)} boards (${names.slice(0, 4).join(", ")} and more)` : names.join(", "), reason });
+  }
+  return rows;
 }
 
 function Fact({ label, children }: { label: string; children: ReactNode }) {

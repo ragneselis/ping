@@ -2,7 +2,7 @@
 
 Every company Ping knows is in one list, `data/companies.json` (schema `CompanySchema` in `lib/company.ts`; see "Companies and discovery" in [DEVELOPMENT.md](DEVELOPMENT.md)). Each entry is one of two kinds:
 
-- **Readable**: Ping reads its jobs every Monday and Thursday, from one of the eight public job boards (Greenhouse, Lever, Ashby, Teamtailor, Workable, Recruitee, SmartRecruiters, Personio) or one of the readers in `lib/sources/readers.ts` (Workday, Teamdash, or a site's own careers page).
+- **Readable**: Ping reads its jobs every Monday and Thursday, from one of the nine public job boards (Greenhouse, Lever, Ashby, Teamtailor, Workable, Recruitee, SmartRecruiters, Personio, Gem) or one of the readers in `lib/sources/readers.ts` (Workday, Teamdash, or a site's own careers page).
 - **Careers link only** (`careersLinkOnly: true`): Ping cannot read its jobs, so Discover shows the company with a link to its careers page.
 
 Companies with designers in Estonia (`inEstonia: true`: headquartered there, or a real team in Tallinn or Tartu) are listed on Discover, each with a one-line `description`.
@@ -14,7 +14,7 @@ To check a company: `npm run detect -- "Name=https://their.site/careers"`. It fi
 Ping is a job site for students and does not list gambling, betting or iGaming companies: casino and betting operators, slot and casino game studios, and their suppliers. The names are in `GAMBLING` in `lib/company.ts` (matched however the name is spelled), plus any company whose own name says casino, betting, sportsbook, iGaming, gambling, lottery, poker or slots.
 
 - Their postings are dropped from every source when jobs are fetched and when the data is read, so they never reach Jobs, Discover, Market insights or the email digest.
-- Weekly discovery skips them and logs the reason (the model flags them as gambling too).
+- Weekly discovery skips them in both passes and logs the reason (the model flags them as gambling too).
 - Removed from the list on 2026-11-21: Relax Gaming, Sisu Group, Studioworks, Playtech and Betsson. Coolbet, Evolution and Games Global were found in research and never added.
 
 ## Own careers sites: checked 2026-11-21
@@ -44,4 +44,11 @@ Cleveron, Clevon, Toggl, Lingvist, ESTO, Funderbeam, Insly, Ampler Bikes, Auve T
 
 Also left out during research: Yolo Group (pausing operations), Ready Player Me (site did not respond), Torerro (registered in Malta, no listings), Wallester (lists jobs only on CV.ee, no careers page). Agencies without a careers page at all: Kontuur Leo Burnett, Tank, Identity, Division, and probably Rakett and Taevas Ogilvy. Game studios without one: Galaxy4Games, Placeholder Gameworks, Interactive Fate.
 
-The weekly discovery (`scripts/discover.ts`) records its own additions and skipped candidates, with reasons, in `data/discovery.json`; /stats shows the latest run.
+## Weekly discovery
+
+`scripts/discover.ts` runs every Monday in two passes, each with its own weekly caps so neither crowds out the other. It records every addition and every skipped candidate, with the reason, in `data/discovery.json` (`pass` says which pass, `foundVia` which hosted job pages an ATS search find came from); /stats shows the latest run.
+
+- **Estonia pass:** web search for companies in Estonia that hire designers. At most 5 added and 8 searches a week. Readable boards are added as readable, other careers pages as careers link only.
+- **ATS search pass** (since 2026-12-16): `site:` searches on the hosted job pages of Greenhouse (`job-boards.greenhouse.io`), Ashby (`jobs.ashbyhq.com`), Lever (`jobs.lever.co`) and Gem (`jobs.gem.com`), each with a group of design role terms (product, brand and visual, game, design engineering and AI, research and service, industrial; `lib/discovery.ts`), two groups per host a week, rotating. Board slugs come only from the result URLs. A board not on the list is read with the detector and added only if Ping can read it AND it has a current role Ping would show: a design title in scope (remote, or on-site/hybrid in Europe) that the classification prompt confirms as design work. Boards whose design roles are open to Estonia or in Europe go first. Recruiters, job boards (Clera and Jobgether were caught in the first test) and gambling are skipped. These companies are usually not in Estonia: they go on Jobs, and on Discover only if their board has a role located in Estonia. At most 5 added, 8 searches and 40 new boards read a week; a skipped board is not checked again for four weeks (recruiters, job boards and gambling never).
+- **Gem** (added 2026-12-16): its boards are read through the public job board API behind jobs.gem.com (`api.gem.com/job_board/v0/<board>/job_posts/`, unauthenticated, the same shape as Greenhouse's, 404 for an unknown board).
+- **Zynga** is not on the gambling list: it is a mobile game publisher (Take-Two) whose casino titles are social games without real money. The model flagged it as gambling in one test run and not in another; the rule follows `GAMBLING` in `lib/company.ts`, so add it there if that changes.

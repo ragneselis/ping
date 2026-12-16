@@ -16,7 +16,8 @@
     "detect": "tsx scripts/detect.ts",
     "discover": "tsx --env-file-if-exists=.env.local scripts/discover.ts",
     "check:align": "playwright test",
-    "check:guard": "tsx --test tests/guard.test.ts"
+    "check:guard": "tsx --test tests/guard.test.ts",
+    "check:discovery": "tsx --test tests/discovery.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.11.0",

@@ -3,7 +3,7 @@
  * Shared by the weekly discovery (scripts/discover.ts) and by hand checks (npm run detect -- <url>).
  *
  * 1. Patterns: the careers URL itself, then the page's HTML (links, iframes, embed scripts) is
- *    searched for the public board addresses of the eight supported systems.
+ *    searched for the public board addresses of the nine supported systems.
  * 2. Teamtailor careers sites on their own domain only show "teamtailor" in their assets; then the
  *    page's host is the slug.
  * 3. A match counts only when the real fetcher (lib/sources/ats.ts) reads the board without an error.
@@ -37,6 +37,8 @@ const PATTERNS: { ats: Ats; re: RegExp; eu?: (m: RegExpMatchArray) => boolean }[
   { ats: "smartrecruiters", re: /(?:careers|jobs)\.smartrecruiters\.com\/([a-z0-9_-]+)/i },
   { ats: "smartrecruiters", re: /api\.smartrecruiters\.com\/v1\/companies\/([a-z0-9_-]+)/i },
   { ats: "personio", re: /([a-z0-9-]+)\.jobs\.personio\.(?:de|com)/i },
+  { ats: "gem", re: /jobs\.gem\.com\/([a-z0-9_-]+)/i },
+  { ats: "gem", re: /api\.gem\.com\/job_board\/v0\/([a-z0-9_-]+)/i },
 ];
 
 /** Slugs that are parts of the systems themselves, not a company's board. */
@@ -71,7 +73,7 @@ export async function readBoard(b: Board): Promise<{ ok: true; roles: number; po
 }
 
 export type Detection =
-  | { ok: true; board: Board; roles: number; via: string }
+  | { ok: true; board: Board; roles: number; postings: RawPosting[]; via: string }
   | { ok: false; reason: string };
 
 const IN_ESTONIA = /\b(estonia|eesti|tallinn|tartu)\b/i;
@@ -84,12 +86,12 @@ export function slugGuesses(name: string): string[] {
 }
 
 /** Try likely slugs on every system; keep the first readable board with a role located in Estonia. */
-async function guessBoard(name: string): Promise<{ b: Board; roles: number } | null> {
+async function guessBoard(name: string): Promise<{ b: Board; roles: number; postings: RawPosting[] } | null> {
   for (const slug of slugGuesses(name)) {
     for (const ats of BOARDS) {
       if (ats === "smartrecruiters") continue; // its API answers every slug, even unknown ones
       const r = await readBoard({ ats, slug });
-      if (r.ok && r.postings.some((p) => IN_ESTONIA.test([p.location, ...(p.regionHints ?? [])].join(" ")))) return { b: { ats, slug }, roles: r.roles };
+      if (r.ok && r.postings.some((p) => IN_ESTONIA.test([p.location, ...(p.regionHints ?? [])].join(" ")))) return { b: { ats, slug }, roles: r.roles, postings: r.postings };
     }
   }
   return null;
@@ -100,7 +102,7 @@ export async function detectBoard(careersUrl: string, name?: string): Promise<De
   const found = await detectFromPage(careersUrl);
   if (found.ok || !name) return found;
   const guess = await guessBoard(name);
-  return guess ? { ok: true, board: guess.b, roles: guess.roles, via: "board name guessed, roles in Estonia" } : found;
+  return guess ? { ok: true, board: guess.b, roles: guess.roles, postings: guess.postings, via: "board name guessed, roles in Estonia" } : found;
 }
 
 async function detectFromPage(careersUrl: string): Promise<Detection> {
@@ -120,7 +122,7 @@ async function detectFromPage(careersUrl: string): Promise<Detection> {
   const errors: string[] = [];
   for (const c of candidates.slice(0, 4)) {
     const r = await readBoard(c.b);
-    if (r.ok) return { ok: true, board: c.b, roles: r.roles, via: c.via };
+    if (r.ok) return { ok: true, board: c.b, roles: r.roles, postings: r.postings, via: c.via };
     errors.push(`${c.b.ats}/${c.b.slug}: ${r.error.slice(0, 60)}`);
   }
   return { ok: false, reason: `board found but not readable (${errors.join("; ")})` };

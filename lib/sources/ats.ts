@@ -215,8 +215,29 @@ async function personio(name: string, slug: string): Promise<RawPosting[]> {
   });
 }
 
+/* Gem: the public job board API behind jobs.gem.com (the same shape as Greenhouse's). An unknown board answers 404. */
+async function gem(name: string, slug: string): Promise<RawPosting[]> {
+  const d = await getJson<any[]>(`https://api.gem.com/job_board/v0/${slug}/job_posts/`, 60000);
+  return d.map((j) => {
+    const loc = j.location?.name ?? "";
+    const offices = (j.offices ?? []).map((o: any) => o.location?.name ?? o.name).filter(Boolean).join(", ");
+    return {
+      sourceId: `gem:${slug}:${j.id}`,
+      title: j.title,
+      company: name,
+      location: loc || offices,
+      remote: wp(j.location_type) ?? wp(loc),
+      regionHints: [loc, offices],
+      postedAt: toIso(j.first_published_at ?? j.created_at),
+      url: j.absolute_url,
+      descriptionHtml: j.content ?? "",
+      descriptionText: j.content_plain,
+    } satisfies RawPosting;
+  });
+}
+
 export const FETCHERS: Record<Ats, (name: string, slug: string, eu?: boolean) => Promise<RawPosting[]>> = {
-  greenhouse, lever, ashby, teamtailor, workable, recruitee, smartrecruiters, personio, workday, teamdash, custom,
+  greenhouse, lever, ashby, teamtailor, workable, recruitee, smartrecruiters, personio, gem, workday, teamdash, custom,
 };
 
 /** A company whose board could not be read today: its postings from the last good run are kept (scripts/fetch.ts). */

@@ -36,6 +36,10 @@ jobs:
       - name: Guard tests
         run: npm run check:guard
 
+      # The weekly discovery's ATS search queries and the board patterns it reads results with.
+      - name: Discovery tests
+        run: npm run check:discovery
+
       - name: Install Chromium and WebKit
         run: npx playwright install --with-deps chromium webkit
 

@@ -5,8 +5,8 @@
  */
 import { z } from "zod";
 
-/** The eight public job boards (detect.ts can find these from a careers page). */
-export const BOARDS = ["greenhouse", "lever", "ashby", "teamtailor", "workable", "recruitee", "smartrecruiters", "personio"] as const;
+/** The nine public job boards (detect.ts can find these from a careers page). */
+export const BOARDS = ["greenhouse", "lever", "ashby", "teamtailor", "workable", "recruitee", "smartrecruiters", "personio", "gem"] as const;
 /** Everything Ping can read: the boards, plus the readers in lib/sources/readers.ts. */
 export const ATS = [...BOARDS, "workday", "teamdash", "custom"] as const;
 export type Ats = (typeof ATS)[number];
@@ -19,6 +19,7 @@ export const ATS_LABEL: Record<Ats, string> = {
   recruitee: "Recruitee",
   smartrecruiters: "SmartRecruiters",
   personio: "Personio",
+  gem: "Gem",
   workday: "Workday",
   teamdash: "Teamdash",
   custom: "Own careers site",
@@ -104,6 +105,8 @@ export function boardUrl(ats: Ats, slug: string, eu = false): string {
       return `https://careers.smartrecruiters.com/${slug}`;
     case "personio":
       return `https://${host(`${slug}.jobs.personio.de`)}/`;
+    case "gem":
+      return `https://jobs.gem.com/${slug}`;
     case "workday": {
       const [hostPart, site] = slug.split("/");
       return `https://${hostPart}.myworkdayjobs.com/${site}`;

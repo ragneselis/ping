@@ -1,9 +1,10 @@
 name: Weekly discovery
 
 # Mondays at 03:00 UTC, before the Monday refresh (03:47), and by hand.
-# Claude Haiku with web search looks for companies in Estonia that hire designers and are not on
-# data/companies.json yet; only companies whose job board Ping can actually read are added
-# (scripts/discover.ts, at most 5 a week). The next refresh then reads their boards like any other.
+# Two passes (scripts/discover.ts), each with its own weekly cap of 5 added: Claude Haiku with web
+# search looks for companies in Estonia that hire designers, and site: searches on Greenhouse, Ashby,
+# Lever and Gem job pages find boards with design roles Ping would show. Companies already on
+# data/companies.json are skipped. The next refresh then reads the new boards like any other.
 on:
   schedule:
     - cron: "0 3 * * 1"

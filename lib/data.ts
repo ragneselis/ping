@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { CompanySchema, companySlug, isGambling, type Company } from "./company";
-import type { Classification, ClassifiedJob, Extraction, Job, SourceReport } from "./types";
+import type { Classification, ClassifiedJob, Extraction, Job, SourceReport, Usage } from "./types";
 
 const dir = path.join(process.cwd(), "data");
 
@@ -26,13 +26,16 @@ export function loadSources() {
   } | null>("sources.json", null);
 }
 
+/** One weekly discovery run (written by scripts/discover.ts). `passes`, `pass`, `foundVia` and `board` from 2026-12-16 on. */
 export interface DiscoveryRun {
   at: string;
   model: string;
   searches: number;
+  usage?: Usage;
   costUsd: number;
-  added: { name: string; ats: string; slug: string; roles: number; careersUrl: string; reason?: string }[];
-  skipped: { name: string; reason: string }[];
+  passes?: Record<"estonia" | "ats-search", { searches: number; costUsd: number; added: number; skipped: number; error?: string }>;
+  added: { name: string; ats: string; slug: string; roles: number; careersUrl: string; reason?: string; pass?: "estonia" | "ats-search"; foundVia?: string; designRole?: string }[];
+  skipped: { name: string; reason: string; pass?: "estonia" | "ats-search"; board?: string }[];
 }
 
 /** The weekly discovery runs (scripts/discover.ts), oldest first. */
