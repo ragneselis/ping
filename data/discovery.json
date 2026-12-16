@@ -278,6 +278,532 @@
           "reason": "job board"
         }
       ]
+    },
+    {
+      "at": "2026-12-16T16:58:56.722Z",
+      "model": "claude-haiku-5-5",
+      "searches": 11,
+      "usage": {
+        "input": 160966,
+        "output": 6271,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "costUsd": 0.1292,
+      "passes": {
+        "estonia": {
+          "searches": 3,
+          "costUsd": 0.0353,
+          "added": 2,
+          "skipped": 10
+        },
+        "ats-search": {
+          "searches": 8,
+          "costUsd": 0.0939,
+          "added": 5,
+          "skipped": 63
+        }
+      },
+      "added": [
+        {
+          "name": "All41 Studios",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://www.all41studios.com/careers",
+          "reason": "no supported job system found on the careers page",
+          "pass": "estonia"
+        },
+        {
+          "name": "SpotOn Connections",
+          "ats": "careers link only",
+          "slug": "",
+          "roles": 0,
+          "careersUrl": "https://www.spotonconnections.com/careers",
+          "reason": "no supported job system found on the careers page",
+          "pass": "estonia"
+        },
+        {
+          "name": "Zynga",
+          "ats": "greenhouse",
+          "slug": "zyngacareers",
+          "roles": 33,
+          "careersUrl": "https://job-boards.greenhouse.io/zyngacareers",
+          "pass": "ats-search",
+          "foundVia": "job-boards.greenhouse.io",
+          "designRole": "Senior Meta Designer - NaturalMotion Games (game, London, UK; Remote, UK)"
+        },
+        {
+          "name": "2K",
+          "ats": "greenhouse",
+          "slug": "2k",
+          "roles": 69,
+          "careersUrl": "https://job-boards.greenhouse.io/2k",
+          "pass": "ats-search",
+          "foundVia": "job-boards.greenhouse.io",
+          "designRole": "Principal Mission Designer (game, Brighton, England, United Kingdom)"
+        },
+        {
+          "name": "Ashby",
+          "ats": "ashby",
+          "slug": "ashby",
+          "roles": 61,
+          "careersUrl": "https://jobs.ashbyhq.com/ashby",
+          "pass": "ats-search",
+          "foundVia": "jobs.ashbyhq.com",
+          "designRole": "Staff Design Engineer - EU (design-engineer, Portugal, Spain, Italy, Switzerland, Croatia, Ireland, Stockholm, Romania, Barcelona, Berlin, Sweden, Estonia)"
+        },
+        {
+          "name": "HASH",
+          "ats": "gem",
+          "slug": "hash",
+          "roles": 17,
+          "careersUrl": "https://jobs.gem.com/hash",
+          "pass": "ats-search",
+          "foundVia": "jobs.gem.com",
+          "designRole": "Product Designer (UX/UI) (product, Berlin, Germany)"
+        },
+        {
+          "name": "SharkNinja",
+          "ats": "greenhouse",
+          "slug": "sharkninjaoperatingllc",
+          "roles": 173,
+          "careersUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc",
+          "pass": "ats-search",
+          "foundVia": "job-boards.greenhouse.io",
+          "designRole": "Digital Designer (brand-visual, Leeds, United Kingdom)"
+        }
+      ],
+      "skipped": [
+        {
+          "name": "BOND",
+          "reason": "careers page could not be loaded (HTTP 404 for https://www.bond.fi/careers)",
+          "pass": "estonia"
+        },
+        {
+          "name": "CV Keskus",
+          "reason": "job board",
+          "pass": "estonia"
+        },
+        {
+          "name": "CV-Online Estonia",
+          "reason": "job board",
+          "pass": "estonia"
+        },
+        {
+          "name": "iLogos Game Studios",
+          "reason": "gambling, betting or iGaming: Ping does not list them",
+          "pass": "estonia"
+        },
+        {
+          "name": "AMATIC Industries",
+          "reason": "gambling, betting or iGaming: Ping does not list them",
+          "pass": "estonia"
+        },
+        {
+          "name": "VARCUS Solutions",
+          "reason": "careers page could not be loaded (HTTP 404 for https://www.varcus.com/careers)",
+          "pass": "estonia"
+        },
+        {
+          "name": "Magic Media",
+          "reason": "careers page could not be loaded (fetch failed)",
+          "pass": "estonia"
+        },
+        {
+          "name": "Learnlight",
+          "reason": "careers page could not be loaded (HTTP 404 for https://www.learnlight.com/careers)",
+          "pass": "estonia"
+        },
+        {
+          "name": "Foxys IT Services",
+          "reason": "recruiter",
+          "pass": "estonia"
+        },
+        {
+          "name": "Reiterate",
+          "reason": "careers page could not be loaded (fetch failed)",
+          "pass": "estonia"
+        },
+        {
+          "name": "ashby:ramp",
+          "reason": "board already on the list",
+          "pass": "ats-search",
+          "board": "ashby:ramp"
+        },
+        {
+          "name": "greenhouse:ideo",
+          "reason": "board already on the list",
+          "pass": "ats-search",
+          "board": "greenhouse:ideo"
+        },
+        {
+          "name": "greenhouse:oura",
+          "reason": "board already on the list",
+          "pass": "ats-search",
+          "board": "greenhouse:oura"
+        },
+        {
+          "name": "abaka-ai",
+          "reason": "board found but not readable (ashby/abaka-ai: HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/a)",
+          "pass": "ats-search",
+          "board": "ashby:abaka-ai"
+        },
+        {
+          "name": "skywarditsolutions",
+          "reason": "readable (1 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "lever:skywarditsolutions"
+        },
+        {
+          "name": "overlay",
+          "reason": "readable (3 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:overlay"
+        },
+        {
+          "name": "turtlerockstudios",
+          "reason": "readable (2 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:turtlerockstudios"
+        },
+        {
+          "name": "decagon",
+          "reason": "readable (88 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "ashby:decagon"
+        },
+        {
+          "name": "bellese",
+          "reason": "readable (1 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "lever:bellese"
+        },
+        {
+          "name": "osskin-com",
+          "reason": "readable (1 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:osskin-com"
+        },
+        {
+          "name": "frontcareers",
+          "reason": "readable (5 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "ashby:frontcareers"
+        },
+        {
+          "name": "nominal",
+          "reason": "readable (81 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:nominal"
+        },
+        {
+          "name": "thatsnomoonentertainment",
+          "reason": "readable (3 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:thatsnomoonentertainment"
+        },
+        {
+          "name": "ironsite-ai",
+          "reason": "readable (0 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:ironsite-ai"
+        },
+        {
+          "name": "mobentertainment",
+          "reason": "readable (4 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:mobentertainment"
+        },
+        {
+          "name": "bikky",
+          "reason": "readable (4 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:bikky"
+        },
+        {
+          "name": "azragames",
+          "reason": "readable (1 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:azragames"
+        },
+        {
+          "name": "eagle",
+          "reason": "readable (8 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "ashby:eagle"
+        },
+        {
+          "name": "drivemode",
+          "reason": "readable (12 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "lever:drivemode"
+        },
+        {
+          "name": "the-swift-group",
+          "reason": "readable (106 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:the-swift-group"
+        },
+        {
+          "name": "highdive",
+          "reason": "readable (10 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:highdive"
+        },
+        {
+          "name": "withpace",
+          "reason": "readable (40 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "ashby:withpace"
+        },
+        {
+          "name": "prosper",
+          "reason": "readable (9 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "lever:prosper"
+        },
+        {
+          "name": "ornn",
+          "reason": "readable (9 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:ornn"
+        },
+        {
+          "name": "digitalextremes",
+          "reason": "readable (2 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:digitalextremes"
+        },
+        {
+          "name": "criteo",
+          "reason": "board found but not readable (lever/criteo: HTTP 404 for https://api.lever.co/v0/postings/criteo?mode=js)",
+          "pass": "ats-search",
+          "board": "lever:criteo"
+        },
+        {
+          "name": "hark",
+          "reason": "readable (76 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:hark"
+        },
+        {
+          "name": "ravenna",
+          "reason": "readable (7 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "ashby:ravenna"
+        },
+        {
+          "name": "nominal",
+          "reason": "readable (0 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "lever:nominal"
+        },
+        {
+          "name": "auger",
+          "reason": "readable (20 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:auger"
+        },
+        {
+          "name": "fi",
+          "reason": "readable (5 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "lever:fi"
+        },
+        {
+          "name": "albacore",
+          "reason": "readable (16 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "gem:albacore"
+        },
+        {
+          "name": "andurilindustries",
+          "reason": "readable (2609 open roles), but no design title in Ping's scope (remote, or on-site/hybrid in Europe)",
+          "pass": "ats-search",
+          "board": "greenhouse:andurilindustries"
+        },
+        {
+          "name": "pasito",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:pasito"
+        },
+        {
+          "name": "influur",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:influur"
+        },
+        {
+          "name": "spellbrush",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "gem:spellbrush"
+        },
+        {
+          "name": "simplisafe",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "greenhouse:simplisafe"
+        },
+        {
+          "name": "oxman",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:oxman"
+        },
+        {
+          "name": "momenti-inc",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:momenti-inc"
+        },
+        {
+          "name": "fetch",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "gem:fetch"
+        },
+        {
+          "name": "puffco",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "greenhouse:puffco"
+        },
+        {
+          "name": "finvari",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:finvari"
+        },
+        {
+          "name": "thepeoplebrand",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:thepeoplebrand"
+        },
+        {
+          "name": "linktree",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "gem:linktree"
+        },
+        {
+          "name": "laskoproducts",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "greenhouse:laskoproducts"
+        },
+        {
+          "name": "top-hat",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:top-hat"
+        },
+        {
+          "name": "vesync",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:vesync"
+        },
+        {
+          "name": "bilt",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "gem:bilt"
+        },
+        {
+          "name": "bjakcareer",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:bjakcareer"
+        },
+        {
+          "name": "silverbackstrategies",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:silverbackstrategies"
+        },
+        {
+          "name": "obviant",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:obviant"
+        },
+        {
+          "name": "princeton10",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:princeton10"
+        },
+        {
+          "name": "onrunningsandbox",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "greenhouse:onrunningsandbox"
+        },
+        {
+          "name": "tavus",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:tavus"
+        },
+        {
+          "name": "spacex",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "greenhouse:spacex"
+        },
+        {
+          "name": "openart",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:openart"
+        },
+        {
+          "name": "agentio",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:agentio"
+        },
+        {
+          "name": "shapes",
+          "reason": "weekly cap of 40 boards checked by the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:shapes"
+        },
+        {
+          "name": "Clera",
+          "reason": "recruiter",
+          "pass": "ats-search",
+          "board": "ashby:clera"
+        },
+        {
+          "name": "Jobgether",
+          "reason": "recruiter",
+          "pass": "ats-search",
+          "board": "lever:jobgether"
+        },
+        {
+          "name": "Trigger.dev",
+          "reason": "weekly cap of 5 for the ATS search reached",
+          "pass": "ats-search",
+          "board": "ashby:triggerdev"
+        },
+        {
+          "name": "Blink UX",
+          "reason": "weekly cap of 5 for the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:blinkux"
+        },
+        {
+          "name": "Treering",
+          "reason": "weekly cap of 5 for the ATS search reached",
+          "pass": "ats-search",
+          "board": "lever:treering"
+        }
+      ]
     }
   ]
 }

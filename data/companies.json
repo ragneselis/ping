@@ -2123,5 +2123,80 @@
     "basedInEstonia": true,
     "addedAt": "2026-12-14",
     "addedBy": "discovery"
+  },
+  {
+    "name": "All41 Studios",
+    "careersUrl": "https://www.all41studios.com/careers",
+    "careersLinkOnly": true,
+    "inEstonia": true,
+    "description": "Game studio with a Tallinn team building narrative and game design",
+    "basedInEstonia": true,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "SpotOn Connections",
+    "careersUrl": "https://www.spotonconnections.com/careers",
+    "careersLinkOnly": true,
+    "inEstonia": false,
+    "description": "Connections and digital services firm with Estonian office hiring designers",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "Zynga",
+    "careersUrl": "https://job-boards.greenhouse.io/zyngacareers",
+    "ats": "greenhouse",
+    "slug": "zyngacareers",
+    "inEstonia": false,
+    "description": "Mobile and social games developer, a label of Take-Two Interactive.",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "2K",
+    "careersUrl": "https://job-boards.greenhouse.io/2k",
+    "ats": "greenhouse",
+    "slug": "2k",
+    "inEstonia": false,
+    "description": "Video game publisher behind NBA 2K and other titles, part of Take-Two Interactive.",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "Ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/ashby",
+    "ats": "ashby",
+    "slug": "ashby",
+    "inEstonia": true,
+    "description": "Recruiting software platform for talent acquisition teams.",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "HASH",
+    "careersUrl": "https://jobs.gem.com/hash",
+    "ats": "gem",
+    "slug": "hash",
+    "inEstonia": false,
+    "description": "Open-source platform for building knowledge graphs to automate business processes.",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
+  },
+  {
+    "name": "SharkNinja",
+    "careersUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc",
+    "ats": "greenhouse",
+    "slug": "sharkninjaoperatingllc",
+    "inEstonia": false,
+    "description": "Global product design company making Shark and Ninja household appliances.",
+    "basedInEstonia": false,
+    "addedAt": "2026-12-16",
+    "addedBy": "discovery"
   }
 ]
