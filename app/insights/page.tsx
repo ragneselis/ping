@@ -290,7 +290,7 @@ export default async function InsightsPage({
                 <>
                   Minimum years, where stated (
                   {i.statedYears.toLocaleString("en-GB")} of{" "}
-                  {i.withRequirements.toLocaleString("en-GB")} postings). Treat
+                  {i.postings.toLocaleString("en-GB")} postings). Treat
                   it as a wish list, not a wall.
                 </>
               }
