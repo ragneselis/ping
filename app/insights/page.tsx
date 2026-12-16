@@ -32,14 +32,16 @@ import {
 } from "@/lib/categories";
 import { CATEGORY_LABEL, type Category } from "@/lib/types";
 import { IconText } from "@/components/icon-text";
+import { PeriodFilter } from "@/components/period-filter";
 import {
   categoryComparison,
-  formatUpdated,
   getDataset,
   insightFor,
   isEarlySignal,
   parseFilters,
+  periodJobs,
 } from "@/lib/view";
+import { PERIOD_PHRASE, insightsQuery, parsePeriod, youngPing } from "@/lib/period";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
@@ -57,9 +59,17 @@ export default async function InsightsPage({
 }: {
   searchParams: Promise<Search>;
 }) {
-  const { category } = parseFilters(await searchParams);
-  const { jobs, updatedAt, boards, companyFeeds, lastRun } = getDataset();
+  const sp = await searchParams;
+  const { category } = parseFilters(sp);
+  const period = parsePeriod(sp.period);
+  const live = period === "week";
+  const { jobs: liveJobs, lastRun } = getDataset();
+  // The period's postings: today's live ones (This week), or every archived one open at any point in it.
+  const { jobs, since } = periodJobs(period);
+  const young = since ? youngPing(period, since, new Date()) : null;
+  const phrase = live ? "" : PERIOD_PHRASE[period];
   const scope = category ? jobs.filter((j) => j.primary === category) : jobs;
+  const liveInCategory = category ? liveJobs.filter((j) => j.primary === category).length : liveJobs.length;
   const i = insightFor(scope, 10);
   const comparison = categoryComparison(jobs);
   const early = !!category && isEarlySignal(scope.length);
@@ -75,7 +85,7 @@ export default async function InsightsPage({
   const readout: ReadoutItem[] = [
     {
       value: i.postings.toLocaleString("en-GB"),
-      label: "Design jobs live",
+      label: live ? "Design jobs live" : "Design jobs seen",
       href: filterHref("") || "/",
     },
     early
@@ -122,13 +132,14 @@ export default async function InsightsPage({
       <Band aria-label="Introduction" inner="grid gap-5 pb-10">
         <HeroTiles variant="insights" />
         <h1 className="max-w-[28ch]">
-          What today&rsquo;s design roles <Accent>ask for</Accent>
+          What {live && <>today&rsquo;s </>}design roles <Accent>ask for</Accent>
         </h1>
         <p className="max-w-[60ch] text-lg leading-relaxed text-muted-foreground">
-          Ping counted the skills, tools and experience every current posting
-          asks for, by direction.
+          {live
+            ? "Ping counted the skills, tools and experience every current posting asks for, by direction."
+            : `Ping counted the skills, tools and experience every posting open ${phrase} asked for, by direction.`}
         </p>
-        <DataNote lastRun={lastRun} roles={jobs.length} />
+        <DataNote lastRun={lastRun} roles={liveJobs.length} />
       </Band>
 
       {/* ---------- One direction (or all) ---------- */}
@@ -152,7 +163,8 @@ export default async function InsightsPage({
                 nativeButton={false}
                 render={<FilterLink href={`/?category=${category}`} />}
               >
-                See the {i.postings} {lowerFirst(CATEGORY_META[category].short)}{" "}
+                See the {liveInCategory}
+                {live ? "" : " live"} {lowerFirst(CATEGORY_META[category].short)}{" "}
                 jobs
                 <ArrowRight data-icon="inline-end" />
               </Button>
@@ -168,7 +180,7 @@ export default async function InsightsPage({
           )}
           <TabRow as="nav" label="Direction" activeKey={category}>
             <DirectionLink
-              href="/insights"
+              href={insightsQuery("", period)}
               active={!category}
               label="All directions"
               count={jobs.length}
@@ -176,7 +188,7 @@ export default async function InsightsPage({
             {comparison.map((c) => (
               <DirectionLink
                 key={c.category}
-                href={`/insights?category=${c.category}`}
+                href={insightsQuery(c.category, period)}
                 active={category === c.category}
                 label={CATEGORY_META[c.category].short}
                 category={c.category}
@@ -184,7 +196,15 @@ export default async function InsightsPage({
               />
             ))}
           </TabRow>
+          <PeriodFilter period={period} />
         </div>
+
+        {/* A period that reaches back before Ping's first data: say so, then show what there is. */}
+        {young && (
+          <Panel titleAs="p" title={young.title} className="max-w-prose">
+            <p className="text-base text-muted-foreground">{young.body}</p>
+          </Panel>
+        )}
 
         <Readout items={readout} rules note={REACH_DEFINITION} />
 
@@ -296,8 +316,9 @@ export default async function InsightsPage({
         <div className="grid gap-2">
           <h2 id="compare-heading">Which directions are busiest</h2>
           <p className="max-w-prose text-muted-foreground">
-            How many roles each direction has right now, and how many a graduate
-            can realistically go for.{" "}
+            {live
+              ? "How many roles each direction has right now, and how many a graduate can realistically go for."
+              : `How many roles each direction had ${phrase}, and how many a graduate could realistically go for.`}{" "}
             {CATEGORY_META[comparison[0].category].short} leads on volume,
             followed by{" "}
             {lowerFirst(CATEGORY_META[comparison[1].category].short)}.
@@ -310,7 +331,7 @@ export default async function InsightsPage({
               reach: c.withinReach,
               rest: c.postings - c.withinReach,
               color: categoryColor(c.category),
-              href: `/insights?category=${c.category}`,
+              href: insightsQuery(c.category, period),
             }))}
           />
         </Panel>
@@ -322,7 +343,7 @@ export default async function InsightsPage({
               <Panel
                 revealIndex={n % 3}
                 subgrid
-                href={`/insights?category=${c.category}#asks-heading`}
+                href={`${insightsQuery(c.category, period)}#asks-heading`}
                 accent={categoryColor(c.category)}
                 lead={
                   <CategoryDot category={c.category} className="size-2.5" />

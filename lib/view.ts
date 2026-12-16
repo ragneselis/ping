@@ -5,7 +5,8 @@
 import { CATEGORY_META, REACH_YEARS } from "@/lib/categories";
 import { statSync } from "node:fs";
 import path from "node:path";
-import { loadClassifiedJobs, loadCompanies, loadSources, tally, tallyKey, loadRun } from "./data";
+import { loadArchive, loadArchivedJobs, loadClassifiedJobs, loadCompanies, loadSources, tally, tallyKey, loadRun } from "./data";
+import { periodDays, type Period } from "./period";
 import { byNewest, compareFit, resolveSort, type Sort } from "./sort";
 import { companySlug, isReadable } from "./company";
 import { CATEGORIES, type Category, type ClassifiedJob, type Extraction } from "./types";
@@ -407,6 +408,35 @@ export function insightFor(jobs: ClassifiedJob[], top = 10): Insight {
     openToEstonia: jobs.filter((j) => j.openToEstonia).length,
     withinReach: jobs.filter(isWithinReach).length,
   };
+}
+
+/* ---------- Market insights over a period ---------- */
+
+let archiveCache: { key: string; jobs: (ClassifiedJob & { lastSeen: string })[]; since: string | null } | null = null;
+
+/**
+ * The postings a Market insights period counts. This week: today's live postings (getDataset), as
+ * always. Any other period: every archived design posting open at any point in it, that is last seen
+ * on or after its start (All time: every one). `since` is Ping's first data (the archive's first run).
+ */
+export function periodJobs(period: Period, now = new Date()): { jobs: ClassifiedJob[]; since: Date | null } {
+  const dir = path.join(process.cwd(), "data");
+  const key = ["archive.json", "companies.json"].map((f) => {
+    try {
+      return statSync(path.join(dir, f)).mtimeMs;
+    } catch {
+      return 0;
+    }
+  }).join("|");
+  if (archiveCache?.key !== key) {
+    const archive = loadArchive();
+    archiveCache = { key, jobs: loadArchivedJobs(archive), since: archive?.since ?? null };
+  }
+  const since = archiveCache.since ? new Date(archiveCache.since) : null;
+  if (period === "week") return { jobs: getDataset().jobs, since };
+  const days = periodDays(period);
+  const from = days ? new Date(now.getTime() - days * 86_400_000).toISOString() : "";
+  return { jobs: archiveCache.jobs.filter((j) => j.lastSeen >= from), since };
 }
 
 export function categoryComparison(jobs: ClassifiedJob[]) {

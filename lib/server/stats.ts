@@ -2,6 +2,7 @@
  * Everything /stats shows, read in one place. Server only; only app/stats/page.tsx calls it (behind
  * the password, see middleware.ts).
  */
+import { PERIODS } from "@/lib/period";
 import { CATEGORY_META } from "@/lib/categories";
 import { loadClassifications, loadCompanies, loadDiscovery, loadExtractions, loadRun, loadSources } from "@/lib/data";
 import { LEVEL_VALUES, type Frequency, type Prefs } from "@/lib/subscription";
@@ -44,9 +45,11 @@ const countryName = (code: string) => {
 
 const PAGE_NAME: Record<string, string> = { "/": "Jobs", "/discover": "Discover", "/insights": "Market insights", "/privacy": "Privacy" };
 const LEVEL_NAME: Record<string, string> = { reach: "Within reach", mid: "Mid", senior: "Senior" };
-const FILTER_NAME: Record<string, string> = { category: "Direction", level: "Level", estonia: "Location", remote: "Work setup", sort: "Sort" };
+const FILTER_NAME: Record<string, string> = { category: "Direction", level: "Level", estonia: "Location", remote: "Work setup", sort: "Sort", period: "Insights period" };
 const filterValueName = (filter: string, value: string) =>
-  filter === "category"
+  filter === "period"
+    ? PERIODS.find((p) => p.value === value)?.label ?? value
+    : filter === "category"
     ? CATEGORY_META[value as Category]?.short ?? value
     : filter === "level"
       ? LEVEL_NAME[value] ?? value

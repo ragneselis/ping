@@ -28,6 +28,7 @@ export const FILTER_VALUES: Record<string, readonly string[]> = {
   estonia: ["1"],
   remote: ["remote", "hybrid", "onsite"],
   sort: ["best", "newest", "roles"],
+  period: ["month", "3m", "6m", "all"],
 };
 
 /** A search as it is counted: lower case, letters, digits and spaces only, at most 40 characters. */

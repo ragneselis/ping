@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
+import type { Archive } from "./archive";
 import { CompanySchema, companySlug, isGambling, type Company } from "./company";
 import type { Classification, ClassifiedJob, Extraction, Job, SourceReport, Usage } from "./types";
 
@@ -86,20 +87,54 @@ export function loadClassifications(): ClassificationStore {
  * Postings from companies based in Estonia (data/companies.json) are always open to Estonia.
  */
 export function loadClassifiedJobs(store = loadExtractions(), cls = loadClassifications()): ClassifiedJob[] {
-  // Postings from companies headquartered in Estonia always count as open to Estonia, whichever
-  // source listed them (their board, or a job board re-listing it).
-  const estonian = new Set(loadCompanies().filter((c) => c.basedInEstonia).map((c) => companySlug(c.name)));
+  const join = joiner();
   return loadJobs()
-    // Gambling, betting and iGaming companies are never listed (also dropped at fetch time).
-    .filter((j) => !isGambling(j.company))
-    .map((j) => (estonian.has(companySlug(j.company)) ? { ...j, openToEstonia: true } : j))
-    .map((j) => {
-      const c = cls.results[j.id] ?? null;
-      const e = c?.isDesignRole ? store.results[j.id] ?? null : null;
-      const seniority = j.seniority === "unspecified" && e && e.experienceLevel !== "unspecified" ? (e.experienceLevel as Job["seniority"]) : j.seniority;
-      return { ...j, seniority, titleSeniority: j.seniority, primary: c?.primary ?? null, secondary: c?.secondary ?? null, classification: c, extraction: e };
-    })
-    .filter((j) => !j.classification || j.classification.isDesignRole);
+    .map((j) => join(j, cls.results[j.id] ?? null, store.results[j.id] ?? null))
+    .filter((j): j is ClassifiedJob => !!j && (!j.classification || j.classification.isDesignRole));
+}
+
+/**
+ * The shared join for live and archived postings: drops gambling companies (also dropped at fetch time),
+ * counts every posting of a company headquartered in Estonia as open to Estonia (whichever source listed
+ * it), keeps requirements only for design roles, and lets the model's level fill a title that says none.
+ */
+function joiner() {
+  const estonian = new Set(loadCompanies().filter((c) => c.basedInEstonia).map((c) => companySlug(c.name)));
+  return (j: Job, c: Classification | null, ex: Extraction | null): ClassifiedJob | null => {
+    if (isGambling(j.company)) return null;
+    if (estonian.has(companySlug(j.company))) j = { ...j, openToEstonia: true };
+    const e = c?.isDesignRole ? ex : null;
+    const seniority = j.seniority === "unspecified" && e && e.experienceLevel !== "unspecified" ? (e.experienceLevel as Job["seniority"]) : j.seniority;
+    return { ...j, seniority, titleSeniority: j.seniority, primary: c?.primary ?? null, secondary: c?.secondary ?? null, classification: c, extraction: e };
+  };
+}
+
+/** The posting archive (data/archive.json, lib/archive.ts), or null before the first one is written. */
+export function loadArchive(): Archive | null {
+  return read<Archive | null>("archive.json", null);
+}
+
+/**
+ * Every archived design posting as a ClassifiedJob, through the same join as live postings, with when it
+ * was first and last seen. Only the fields Market insights counts are filled (no description, URL or
+ * location text); use it for counting, never for job cards.
+ */
+export function loadArchivedJobs(archive = loadArchive()): (ClassifiedJob & { firstSeen: string; lastSeen: string })[] {
+  if (!archive) return [];
+  const join = joiner();
+  return archive.postings.flatMap((a) => {
+    const job: Job = {
+      id: a.id, title: a.title, company: a.co, location: "", remote: "unknown", regions: [], openToEstonia: a.ee ?? null,
+      seniority: a.lvl, postedAt: null, source: "", sourceType: "ats", alsoListedOn: [], url: "", description: "",
+    };
+    const c = { id: a.id, isDesignRole: true, primary: a.cat, secondary: a.cat2 ?? null } as Classification;
+    const e = {
+      id: a.id, skills: a.skills ?? [], tools: a.tools ?? [], experienceLevel: a.xlvl ?? "unspecified", yearsMin: a.yrs ?? null,
+      yearsMax: null, education: null, languages: [], other: [],
+    } as unknown as Extraction;
+    const j = join(job, c, a.skills || a.tools || a.xlvl || a.yrs !== undefined ? e : null);
+    return j ? [{ ...j, firstSeen: a.first, lastSeen: a.last }] : [];
+  });
 }
 
 /** Normalised key used to count items as the same skill or tool ("Design systems" = "design-systems"). */

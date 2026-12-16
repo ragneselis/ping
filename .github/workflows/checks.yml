@@ -40,6 +40,10 @@ jobs:
       - name: Discovery tests
         run: npm run check:discovery
 
+      # The posting archive behind the Market insights period filter, and the period copy.
+      - name: Archive tests
+        run: npm run check:archive
+
       - name: Install Chromium and WebKit
         run: npx playwright install --with-deps chromium webkit
 
