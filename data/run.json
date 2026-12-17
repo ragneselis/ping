@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-14T05:34:35.543Z",
+  "lastRun": "2026-12-17T05:34:28.758Z",
   "lastStatus": "success",
   "trigger": "vercel-cron",
-  "nextRun": "2026-12-17T03:47:00.000Z",
+  "nextRun": "2026-12-21T03:47:00.000Z",
   "schedule": "Monday and Thursday, cron \"47 3 * * 1,4\" (UTC), with backups",
   "failedSources": [],
   "history": [
@@ -74,6 +74,11 @@
     {
       "at": "2026-12-14T05:34:35.543Z",
       "startedAt": "2026-12-14T05:31:53Z",
+      "trigger": "vercel-cron"
+    },
+    {
+      "at": "2026-12-17T05:34:28.758Z",
+      "startedAt": "2026-12-17T05:31:48Z",
       "trigger": "vercel-cron"
     }
   ]
